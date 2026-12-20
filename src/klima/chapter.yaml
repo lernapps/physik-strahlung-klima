@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wärmestrahlung und Klima
+summary: Warme Körper strahlen. Du bilanzierst Sonne und Erde, stellst den CO₂-Gehalt ein und siehst, was Kippelemente sind.
+pages: [recap-waerme]

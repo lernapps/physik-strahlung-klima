@@ -1,0 +1,183 @@
+<script setup lang="ts">
+// Aufgaben an der Spektrum-Leiste. Die Logik steht in SpektrumAufgabe.ts. Die Komponente ist nur die Eingabe der
+// Aufgabe: Sie zeigt die Leiste, das Wellenbild oder die Liste und sendet die Antwort mit `answer`; „Prüfen“, die
+// Rückmeldung und „Neue Aufgabe“ kommen vom Explainer.
+import { computed, ref, watch } from "vue";
+import Spektrum from "./Spektrum.vue";
+import { frageText, generate, liesZahl } from "./SpektrumAufgabe.ts";
+
+const props = defineProps<{
+  /** sensor: Sensor wählen; messen: Wellenlänge am Lineal; faktor: wievielmal länger; energie: wievielmal mehr Energie; ordnen: Quellen sortieren. */
+  art: "sensor" | "messen" | "faktor" | "energie" | "ordnen";
+  /** Die Frage über der Zeichnung. Die Zahlen stehen in der Zeichnung, nicht hier. */
+  frage: string;
+  /** Die Nummer der Aufgabe, die der Explainer gibt. */
+  seed: number;
+  /** Ob der Explainer die Antwort geprüft hat. */
+  checked: boolean;
+}>();
+const emit = defineEmits<{ answer: [string | number | string[] | undefined] }>();
+
+const task = computed(() => generate(props.seed, props));
+const text = ref("");
+const gewaehlt = ref<string[]>([]);
+const option = ref<string | undefined>(undefined);
+watch(
+  () => props.seed,
+  () => {
+    text.value = "";
+    gewaehlt.value = [];
+    option.value = undefined;
+  },
+);
+
+function eingabe(e: Event): void {
+  text.value = (e.target as HTMLInputElement).value;
+  emit("answer", liesZahl(text.value));
+}
+function waehle(id: string): void {
+  option.value = id;
+  emit("answer", id);
+}
+function antippen(id: string): void {
+  if (gewaehlt.value.includes(id) || props.checked) return;
+  gewaehlt.value = [...gewaehlt.value, id];
+  emit("answer", gewaehlt.value.length === task.value.optionen.length ? gewaehlt.value : undefined);
+}
+function zuruecksetzen(): void {
+  gewaehlt.value = [];
+  emit("answer", undefined);
+}
+const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
+</script>
+
+<template>
+  <div class="spektrum-aufgabe">
+    <p>{{ frageText(task, props) }}</p>
+
+    <Spektrum
+      v-if="art === 'sensor'"
+      name="Die Bereiche der Strahlung, kurze Wellen oben. Eine Quelle ist markiert."
+      art="baender"
+      :marken="task.marken"
+      ohne-wert
+    />
+    <Spektrum
+      v-else-if="art === 'messen'"
+      name="Ein Wellenbild über einem Lineal in cm. Die Berge der Welle sind mit Punkten markiert."
+      art="welle"
+      :welle="task.welle!"
+    />
+    <Spektrum
+      v-else-if="art === 'faktor' || art === 'energie'"
+      name="Die Skala der Wellenlänge. Zwei Marken, A und B, liegen auf Strichen der Skala."
+      art="skala"
+      :marken="task.marken"
+      ohne-wert
+    />
+
+    <fieldset v-if="art === 'sensor'" class="optionen">
+      <legend>Welcher Sensor?</legend>
+      <label v-for="o in task.optionen" :key="o.id" class="option">
+        <input
+          type="radio"
+          name="sensor"
+          :value="o.id"
+          :checked="option === o.id"
+          :disabled="checked"
+          @change="waehle(o.id)"
+        />
+        <span>{{ o.name }}</span>
+      </label>
+    </fieldset>
+
+    <label v-else-if="art !== 'ordnen'" class="zahl">
+      <span>Deine Antwort ({{ einheit }})</span>
+      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="checked" @input="eingabe" />
+    </label>
+
+    <div v-else class="ordnen">
+      <p class="rand">Tippe die Quellen in der gefragten Reihenfolge an.</p>
+      <ol class="gewaehlt" aria-label="Deine Reihenfolge">
+        <li v-for="id in gewaehlt" :key="id">{{ task.optionen.find((o) => o.id === id)?.name }}</li>
+      </ol>
+      <div class="knoepfe">
+        <button
+          v-for="o in task.optionen"
+          :key="o.id"
+          type="button"
+          class="knopf"
+          :disabled="gewaehlt.includes(o.id) || checked"
+          @click="antippen(o.id)"
+        >
+          {{ o.name }}
+        </button>
+      </div>
+      <button type="button" class="knopf zurueck" :disabled="gewaehlt.length === 0 || checked" @click="zuruecksetzen">
+        Neu ordnen
+      </button>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.spektrum-aufgabe {
+  display: grid;
+  gap: 0.75rem;
+}
+.optionen {
+  display: grid;
+  gap: 0.375rem;
+  border: 1px solid var(--page-border);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+}
+.option input {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.zahl {
+  display: grid;
+  gap: 0.25rem;
+  max-width: 16rem;
+}
+.zahl input {
+  min-height: 2.75rem;
+}
+.knoepfe {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.knopf {
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--page-border);
+  border-radius: 0.5rem;
+  background: var(--page-surface);
+  color: var(--page-text);
+  font: inherit;
+}
+.knopf:disabled {
+  opacity: 0.5;
+}
+.zurueck {
+  justify-self: start;
+}
+.gewaehlt {
+  margin: 0;
+  padding-left: 1.5rem;
+  min-height: 1.5rem;
+}
+.rand {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--page-muted);
+}
+</style>

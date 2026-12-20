@@ -142,3 +142,28 @@ test("entzerren hält den Abstand und die Reihenfolge ein", () => {
   expect(rand[2]).toBeLessThanOrEqual(300);
   expect(rand[0]! + 20).toBeLessThanOrEqual(rand[1]!);
 });
+
+test("Echtzeit: die Temperatur läuft in der Zeit der Uhr von der alten zur neuen und bleibt dann stehen", async () => {
+  const { LAUF_MS, laufT, leistungText } = await import("./Strahlung.ts");
+  expect(laufT(300, 600, 0)).toBe(300);
+  expect(laufT(300, 600, LAUF_MS / 2)).toBe(450);
+  expect(laufT(300, 600, LAUF_MS)).toBe(600);
+  expect(laufT(300, 600, 10 * LAUF_MS)).toBe(600);
+  expect(leistungText(524.2)).toBe("524");
+  expect(leistungText(6.4e7)).toBe("6,4 · 10⁷");
+});
+
+test("paarPlaetze: die Wörter vorher und nachher überlappen sich nie und bleiben im Bild", async () => {
+  const { paarPlaetze } = await import("./Strahlung.ts");
+  const breite = 56;
+  for (let xv = 20; xv <= 340; xv += 4)
+    for (let xn = 20; xn <= 340; xn += 4) {
+      const p = paarPlaetze(xv, xn, breite);
+      if (p.vorher.reihe === p.nachher.reihe)
+        expect(Math.abs(p.vorher.x - p.nachher.x) >= breite, `${xv} ${xn}`).toBe(true);
+      for (const q of [p.vorher, p.nachher]) {
+        expect(q.x - breite / 2).toBeGreaterThanOrEqual(4 - 1e-9);
+        expect(q.x + breite / 2).toBeLessThanOrEqual(356 + 1e-9);
+      }
+    }
+});

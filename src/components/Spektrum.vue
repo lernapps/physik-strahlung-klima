@@ -95,7 +95,7 @@ const beschriftungen = computed(() => {
       name: m.name,
       lambda: m.lambda,
       ziel: y(m.lambda),
-      h: props.ohneWert ? 16 : 30,
+      h: props.ohneWert ? 16 : 33,
     })),
     ...sensorKlammern.value.map((k) => ({
       art: "sensor" as const,
@@ -105,6 +105,9 @@ const beschriftungen = computed(() => {
       h: 16,
       x: k.x,
     })),
+    ...(props.regler
+      ? [{ art: "regler" as const, name: "dein Wert", lambda: reglerLambda.value, ziel: y(reglerLambda.value), h: 16 }]
+      : []),
   ];
   const hoch = Math.max(16, ...liste.map((l) => l.h));
   const ys = entzerren(
@@ -143,10 +146,10 @@ const CM = 20;
 const LX = 12;
 const lineal = computed(() => {
   const w = props.welle ?? { laenge: 2, start: 0.5, zahl: 3 };
-  const breite = w.zahl * w.laenge * CM;
+  const breite = (w.start + (w.zahl - 1) * w.laenge + w.laenge / 2) * CM;
   // der erste Berg steht bei `start` cm: die Sinuskurve hat ihren Gipfel eine Viertelperiode nach der Phase
   const phase = LX + w.start * CM - (w.laenge * CM) / 4;
-  const berge = Array.from({ length: w.zahl + 1 }, (_, i) => LX + (w.start + i * w.laenge) * CM);
+  const berge = Array.from({ length: w.zahl }, (_, i) => LX + (w.start + i * w.laenge) * CM);
   return { w, breite, phase, berge };
 });
 const teilstriche = Array.from({ length: 33 }, (_, i) => i * 0.5);
@@ -178,7 +181,7 @@ const beschreibung = computed(() => {
 
     <!-- ohne Maßstab: die Bereiche als Liste, kurze Wellen oben -->
     <div v-if="art === 'baender'" class="liste-rahmen" aria-hidden="false">
-      <p class="rand">kürzere Wellen, mehr Energie je Teilchen ↑</p>
+      <p class="rand">kürzere Wellen<template v-if="energie">, mehr Energie je Teilchen</template> ↑</p>
       <ol class="baender">
         <li v-for="z in zeilen" :key="z.band.id" :class="['band', z.band.id === 'sichtbar' ? 'fenster' : 'nur']">
           <span class="bname"
@@ -186,7 +189,7 @@ const beschreibung = computed(() => {
           >
           <span class="inhalt">
             <span v-for="m in z.marken" :key="m.name" class="marke">
-              <span aria-hidden="true">{{ aktiv.length === 0 || istErfasst(m.lambda) ? "●" : "○" }}</span>
+              <span aria-hidden="true">{{ aktiv.length === 0 ? "◆" : istErfasst(m.lambda) ? "●" : "○" }}</span>
               {{ m.name }}{{ markeText(m.lambda) }}
             </span>
             <span v-for="s in z.sensoren" :key="s.id" class="sensor"
@@ -195,7 +198,7 @@ const beschreibung = computed(() => {
           </span>
         </li>
       </ol>
-      <p class="rand">↓ längere Wellen, weniger Energie je Teilchen</p>
+      <p class="rand">↓ längere Wellen<template v-if="energie">, weniger Energie je Teilchen</template></p>
     </div>
 
     <!-- mit Skala: Zehnerpotenzen der Wellenlänge -->
@@ -231,23 +234,24 @@ const beschreibung = computed(() => {
       </g>
       <g v-for="(l, i) in beschriftungen" :key="i">
         <template v-if="l.art === 'marke'">
-          <circle cx="192" :cy="y(l.lambda)" r="3.5" class="punkt" />
-          <polyline :points="`195,${y(l.lambda)} 198,${l.y} 204,${l.y}`" class="leit" />
-          <text x="207" :y="l.y + (ohneWert ? 4 : -1)" class="text fett">{{ l.name }}</text>
-          <text v-if="!ohneWert" x="207" :y="l.y + 13" class="text">{{ laenge(l.lambda) }}</text>
+          <circle cx="184" :cy="y(l.lambda)" r="3.5" class="punkt" />
+          <polyline :points="`188,${y(l.lambda)} 192,${l.y} 197,${l.y}`" class="leit" />
+          <text x="200" :y="l.y + (ohneWert ? 4 : -3)" class="text">{{ l.name }}</text>
+          <text v-if="!ohneWert" x="200" :y="l.y + 14" class="text">{{ laenge(l.lambda) }}</text>
+        </template>
+        <template v-else-if="l.art === 'regler'">
+          <circle cx="184" :cy="l.ziel" r="5" class="regler-punkt" />
+          <polyline :points="`190,${l.ziel} 193,${l.y} 197,${l.y}`" class="leit" />
+          <text x="200" :y="l.y + 4" class="text fett">dein Wert</text>
         </template>
         <template v-else>
-          <polyline :points="`${(l as { x: number }).x},${l.ziel} 198,${l.y} 204,${l.y}`" class="leit gestrichelt" />
-          <text x="207" :y="l.y + 4" class="text">▤ {{ l.name }}</text>
+          <polyline :points="`${(l as { x: number }).x},${l.ziel} 192,${l.y} 197,${l.y}`" class="leit gestrichelt" />
+          <text x="200" :y="l.y + 4" class="text">▤ {{ l.name }}</text>
         </template>
       </g>
-      <g v-if="regler">
-        <circle cx="192" :cy="y(reglerLambda)" r="5" class="regler-punkt" />
-        <text x="207" :y="y(reglerLambda) + 4" class="text fett">dein Wert</text>
-      </g>
       <g v-if="energie">
-        <text x="352" :y="OBEN + 8" text-anchor="end" class="text">mehr Energie ↑</text>
-        <text x="352" :y="H - OBEN" text-anchor="end" class="text">weniger Energie ↓</text>
+        <text x="68" y="12" class="text">mehr Energie ↑</text>
+        <text x="68" :y="H - 3" class="text">weniger Energie ↓</text>
       </g>
     </svg>
 
@@ -380,7 +384,7 @@ const beschreibung = computed(() => {
 }
 .skala .text,
 .lineal .text {
-  font-size: 13px;
+  font-size: 14px;
   fill: currentColor;
 }
 .fett {

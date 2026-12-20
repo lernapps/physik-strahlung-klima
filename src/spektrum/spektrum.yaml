@@ -1,0 +1,133 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Spektrum ordnen
+description: "Das elektromagnetische Spektrum nach der Wellenlänge ordnen und sagen, welche Strahlung mehr Energie je Teilchen trägt."
+competencies: [elektromagnetisches-spektrum]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ausprobieren
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du das Spektrum der Strahlung nach der Wellenlänge ordnen. Du kennst die Skala der
+          Leiste und weißt, dass jeder Strich der Faktor 10 ist. Hier stehen alle Bereiche und einige Geräte auf der
+          Skala. Stelle den Regler auf ein Gerät und lies Bereich und Wellenlänge ab.
+      - type: vue-component
+        id: leiste-spektrum
+        component: Spektrum
+        props:
+          name: Die Skala der Wellenlänge von 1 pm bis 1 km mit allen Bereichen und acht Geräten, kurze Wellen oben.
+          art: skala
+          geraete: [radiosender, handy, radar, mensch, fernbedienung, sonne, sonnenbrand, zahnarzt]
+          energie: true
+          regler: true
+        nojs: |
+          Die Skala der Wellenlänge von 1 pm bis 1 km, kurze Wellen oben. Röntgen (Zahnarzt) liegt bei 20 pm,
+          die Sonnenbrand-UV bei 300 nm, das Sonnenlicht bei 500 nm, die TV-Fernbedienung bei 940 nm, der Mensch
+          bei 9,4 µm, das Autoradar bei 4 mm, das Handy bei 17 cm und der UKW-Radiosender bei 3 m.
+  - type: section
+    id: erklaerung
+    title: Von Gamma bis Radio
+    blocks:
+      - type: table
+        caption: Die Bereiche von kurzen zu langen Wellen
+        header: [Bereich, Wellenlänge, Beispiel]
+        rows:
+          - ["Gamma", "unter 0,01 nm", "Kobalt-60"]
+          - ["Röntgen", "0,01 bis 10 nm", "Zahnarzt"]
+          - ["Ultraviolett", "10 bis 380 nm", "Sonnenbrand"]
+          - ["sichtbar", "380 bis 780 nm", "Licht"]
+          - ["nahes Infrarot", "0,78 bis 1,4 µm", "Fernbedienung"]
+          - ["Wärme-Infrarot", "1,4 µm bis 1 mm", "Körperwärme"]
+          - ["Mikrowellen", "1 mm bis 1 m", "Handy und WLAN"]
+          - ["Radiowellen", "über 1 m", "UKW-Radio"]
+      - type: text
+        text: |
+          Die Grenzen sind Absprachen, keine Naturgrenzen. Alle Bereiche sind Strahlung derselben Art, sie
+          unterscheiden sich in der Wellenlänge. Im luftleeren Raum sind alle gleich schnell, mit
+          Lichtgeschwindigkeit (rund 300 000 km/s).
+
+          Strahlung kommt in kleinen Portionen, den **Teilchen der Strahlung** (Photonen). Wie viel **Energie je
+          Teilchen** eine Strahlung trägt, hängt von der Wellenlänge ab: Je kürzer die Welle, desto mehr Energie. Halb
+          so lang heißt doppelt so viel Energie, ein Zehntel so lang heißt zehnmal so viel. Auf der Leiste steht oben
+          die Strahlung mit viel Energie je Teilchen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Wellenlänge und Energie je Teilchen verhalten sich umgekehrt: kurze Welle, viel Energie. Das Tempo
+              ändert sich dabei nicht. Eine Röntgenwelle ist nicht schneller als eine Radiowelle.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: quellen-ordnen
+        component: SpektrumAufgabe
+        props:
+          art: ordnen
+          frage: Ordne vier Quellen.
+        examples:
+          accepted:
+            - { answer: [radiosender, mikrowelle, radar, mensch], seed: 1 }
+          rejected:
+            - { answer: [mensch, radar, mikrowelle, radiosender], seed: 1 }
+      - type: generated
+        id: energie-faktor
+        given:
+          p: { pick: 1, from: { data: wellenpaare } }
+        task:
+          text: "Strahlung A hat eine Wellenlänge von {{p.a}} µm, Strahlung B von {{p.b}} µm. Wievielmal so viel Energie je Teilchen hat B wie A?"
+        answer: { value: "p.f", compare: { number: { format: decimal, decimals: 2, tolerance: 0.01 } } }
+        mistakes:
+          - {
+              value: "p.b / p.a",
+              message: "Du hast durch die längere Welle geteilt. Die kürzere Welle trägt mehr Energie je Teilchen, nicht weniger.",
+            }
+          - {
+              value: "p.a - p.b",
+              message: "Du hast die Längen abgezogen. Die Energie ändert sich mit dem Verhältnis der Wellenlängen, nicht mit ihrem Unterschied.",
+            }
+        hint: "Halb so lang heißt doppelte Energie. Welcher Bruch der beiden Längen passt dazu?"
+        steps:
+          - 'B ist kürzer als A, trägt also mehr Energie je Teilchen. Der Faktor ist das Verhältnis der Wellenlängen: $\frac{{{p.a}}}{{{p.b}}} = {{answer}}$.'
+      - type: ordering
+        id: bereiche-ordnen
+        text: Ordne die Bereiche nach der Wellenlänge, die kürzeste zuerst.
+        items: [Röntgen, Ultraviolett, sichtbares Licht, nahes Infrarot, Mikrowellen]
+        explanation: Auf der Leiste stehen oben die kurzen Wellen. Von Röntgen bis zu den Mikrowellen werden sie immer länger.
+      - type: single-choice
+        id: tempo-strahlung
+        text: Eine Röntgenwelle und eine Radiowelle laufen durch den luftleeren Raum. Was stimmt?
+        options:
+          - text: Beide sind gleich schnell, sie unterscheiden sich in Wellenlänge und Energie.
+            correct: true
+            info: Alle Strahlung dieser Art läuft im luftleeren Raum mit Lichtgeschwindigkeit.
+          - text: Die Röntgenwelle ist schneller, denn sie trägt mehr Energie je Teilchen.
+            correct: false
+            info: Mehr Energie heißt nicht mehr Tempo. Das Tempo ist für alle Wellenlängen gleich.
+          - text: Die Radiowelle ist schneller, denn sie hat die längere Welle.
+            correct: false
+            info: Die Länge der Welle hat keinen Einfluss auf das Tempo im luftleeren Raum.
+          - text: Die Röntgenwelle ist langsamer, denn sie ist die kürzere Welle.
+            correct: false
+            info: Kurze Wellen laufen nicht langsamer. Alle Wellen laufen gleich schnell.
+        explanation: Wellenlänge und Energie je Teilchen ändern sich von Bereich zu Bereich, das Tempo nicht.
+      - type: multiple-choice
+        id: spektrum-aussagen
+        text: Welche Aussagen stimmen?
+        options:
+          - text: Sichtbares Licht liegt zwischen Ultraviolett und nahem Infrarot.
+            correct: true
+            info: Auf der Leiste liegt das Fenster des Auges zwischen diesen beiden Bereichen.
+          - text: Mikrowellen haben kürzere Wellen als Röntgenstrahlung.
+            correct: false
+            info: Mikrowellen sind viel länger. Röntgenstrahlung steht fast ganz oben.
+          - text: Ein Teilchen Ultraviolett trägt mehr Energie als ein Teilchen Infrarot.
+            correct: true
+            info: Ultraviolett hat die kürzere Welle und damit mehr Energie je Teilchen.
+          - text: Die Grenzen zwischen den Bereichen sind Absprachen.
+            correct: true
+            info: Ein Bereich geht ohne Sprung in den nächsten über.
+        explanation: Das Spektrum ist ein Band von Wellenlängen, das die Physik in benannte Bereiche teilt.

@@ -193,7 +193,7 @@ export const GERAETE: readonly Geraet[] = [
   { id: "router", name: "WLAN-Router", lambda: 0.12 },
   { id: "handy", name: "Handy (Telefonat)", lambda: 0.17 },
   { id: "mikrowelle", name: "Mikrowellenherd", lambda: 0.12 },
-  { id: "radar", name: "Abstandsradar im Auto", lambda: 0.004 },
+  { id: "radar", name: "Radar im Auto", lambda: 0.004 },
   { id: "mensch", name: "Mensch (Körperwärme)", lambda: 9.4e-6 },
   { id: "eiswuerfel", name: "Eiswürfel", lambda: 1.06e-5 },
   { id: "herdplatte", name: "Herdplatte, 60 °C", lambda: 8.7e-6 },
@@ -203,8 +203,8 @@ export const GERAETE: readonly Geraet[] = [
   { id: "laser", name: "roter Laserpointer", lambda: 6.5e-7 },
   { id: "sonne", name: "Sonnenlicht", lambda: 5e-7 },
   { id: "schwarzlicht", name: "Schwarzlicht-Lampe", lambda: 3.65e-7 },
-  { id: "sonnenbrand", name: "Sonnenbrand-Strahlung", lambda: 3e-7 },
-  { id: "zahnarzt", name: "Röntgen beim Zahnarzt", lambda: 2e-11 },
+  { id: "sonnenbrand", name: "Sonnenbrand-UV", lambda: 3e-7 },
+  { id: "zahnarzt", name: "Röntgen (Zahnarzt)", lambda: 2e-11 },
   { id: "kobalt", name: "Gammastrahler Kobalt-60", lambda: 1e-12 },
 ];
 
@@ -387,4 +387,51 @@ export function entzerren(pos: readonly number[], abstand: number, von: number, 
     aus[i] = nachher;
   }
   return aus;
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Wärmestrahler: Anzeige
+
+/** Die Dauer des Ablaufs „Temperatur ändert sich“ in ms Echtzeit. */
+export const LAUF_MS = 4000;
+
+/** Die Temperatur nach `ms` Millisekunden Echtzeit, gleichmäßig von `T0` nach `T1` in `dauer` ms. */
+export const laufT = (T0: number, T1: number, ms: number, dauer = LAUF_MS): number =>
+  T0 + (T1 - T0) * Math.min(1, Math.max(0, ms / dauer));
+
+const HOCH = "⁰¹²³⁴⁵⁶⁷⁸⁹";
+const hochzahl = (n: number): string =>
+  String(n)
+    .split("")
+    .map((c) => HOCH[Number(c)] ?? c)
+    .join("");
+
+/** Eine Leistung in W/m² als Text: „524“ oder „6,4 · 10⁷“. */
+export function leistungText(P: number): string {
+  if (P < 10000) return String(Math.round(P));
+  const e = Math.floor(Math.log10(P));
+  return `${zahl(P / 10 ** e, 1)} · 10${hochzahl(e)}`;
+}
+
+/**
+ * Plätze für die Beschriftungen „vorher“ und „nachher“ über zwei Zeigern einer Skala: mittig über dem Zeiger, aber
+ * innerhalb von [min, max]. Würden sich die Wörter berühren, steht das rechte in einer zweiten Zeile darüber
+ * (`reihe` 1). `x` ist die Mitte des Worts in px.
+ */
+export function paarPlaetze(
+  xv: number,
+  xn: number,
+  breite = 56,
+  min = 4,
+  max = 356,
+): { vorher: { x: number; reihe: number }; nachher: { x: number; reihe: number } } {
+  const mitte = (x: number): number => Math.min(max - breite / 2, Math.max(min + breite / 2, x));
+  const v = mitte(xv);
+  const n = mitte(xn);
+  const nah = Math.abs(v - n) < breite + 4;
+  const vorherLinks = v <= n;
+  return {
+    vorher: { x: v, reihe: nah && !vorherLinks ? 1 : 0 },
+    nachher: { x: n, reihe: nah && vorherLinks ? 1 : 0 },
+  };
 }

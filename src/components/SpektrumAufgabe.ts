@@ -48,20 +48,16 @@ const SENSOR_OPTIONEN: Option[] = [
   { id: KEINER, name: "keiner der vier" },
 ];
 
-/** Quellen und der Sensor, der ihre Strahlung zeigt; drei von zwölf lösen auch Menschen nach Alltagsregeln. */
+/** Quellen und der Sensor, der ihre Strahlung zeigt. Zwei von acht löst auch die Alltagsregel „Infrarot ist Wärme“. */
 const POOL: readonly { quelle: GeraetId; sensor: SensorId | typeof KEINER }[] = [
   { quelle: "fernbedienung", sensor: "handykamera" },
-  { quelle: "mensch", sensor: "waermebild" },
+  { quelle: "eiswuerfel", sensor: "waermebild" },
   { quelle: "radar", sensor: KEINER },
   { quelle: "ueberwachung", sensor: "handykamera" },
-  { quelle: "eiswuerfel", sensor: "waermebild" },
-  { quelle: "router", sensor: KEINER },
-  { quelle: "lichtschranke", sensor: "handykamera" },
-  { quelle: "sonnenbrand", sensor: "uvkarte" },
   { quelle: "herdplatte", sensor: "waermebild" },
-  { quelle: "handy", sensor: KEINER },
+  { quelle: "lichtschranke", sensor: "handykamera" },
   { quelle: "schwarzlicht", sensor: "uvkarte" },
-  { quelle: "radiosender", sensor: KEINER },
+  { quelle: "router", sensor: KEINER },
 ];
 
 function sensorAufgabe(seed: number): Task {
@@ -324,9 +320,9 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
       const s = SENSOREN.find((x) => x.id === answer);
       if (s === undefined) return "Wähle einen Sensor oder „keiner der vier“.";
       if (answer === "waermebild")
-        return `Die Wärmebildkamera erfasst nur Wärmestrahlung mit Wellenlängen von etwa 8 bis 14 µm. Die Quelle liegt im Bereich „${band}“. Infrarot ist nicht gleich Wärmestrahlung: Der Bereich ist sehr breit.`;
+        return `Die Wärmebildkamera erfasst nur den äußeren Teil des Infrarots, die Wärmestrahlung. Die Quelle liegt im Bereich „${band}“. Infrarot ist nicht gleich Wärmestrahlung: Der Bereich ist breit.`;
       if (answer === "handykamera")
-        return `Die Handykamera erfasst Licht und das nahe Infrarot bis etwa 1 µm. Die Quelle liegt im Bereich „${band}“. Vergleiche, wo dieser Bereich auf der Leiste liegt.`;
+        return `Die Handykamera erfasst Licht und das nahe Infrarot direkt neben dem Licht, aber nicht die Wärmestrahlung weiter außen. Die Quelle liegt im Bereich „${band}“. Vergleiche, wo dieser Bereich auf der Leiste liegt.`;
       return `Der Sensor „${s.name}“ erfasst den Bereich „${band}“ nicht. Vergleiche den Bereich der Quelle mit dem des Sensors.`;
     }
     case "messen": {
@@ -445,7 +441,7 @@ export const about = {
 
 /** Liest eine Zahl, wie Lernende sie tippen: „1000“, „1.000“, „1 000“, „0,001“, „2,5“. */
 export function liesZahl(text: string): number | undefined {
-  let t = text.trim().replace(/\s/g, "");
+  let t = text.trim().replace(/\s/g, "").replace("−", "-");
   if (t === "") return undefined;
   if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, "");
   const n = Number(t.replace(",", "."));

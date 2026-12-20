@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Strahlungshaushalt der Erde
+description: "Den Strahlungshaushalt der Erde beschreiben: Sonne, Rückstrahlvermögen und Wärmestrahlung der Erde."
+competencies: [strahlungshaushalt-erde]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ausprobieren
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du beschreiben, wie viel Energie die Erde von der Sonne aufnimmt und wie viel sie
+          abgibt, und was das Rückstrahlvermögen damit zu tun hat. Du kennst Wärmestrahlung und das Spektrum.
+
+          Die Sonne strahlt im Mittel **340 W/m²** auf die Erde (gemittelt über die ganze Kugel, Tag und Nacht). Ein
+          Teil wird zurückgeworfen. Das **Rückstrahlvermögen** (**Albedo**) sagt, welcher Anteil: 0,30 heißt 30 %. Den
+          Rest nimmt die Erde auf, und sie strahlt Wärme ab. Im **Gleichgewicht** gibt sie genauso viel ab, wie sie
+          aufnimmt. Diese Zeichnung hat noch keine Lufthülle. Stelle die Albedo um und sieh zu: Das Thermometer
+          nähert sich dem neuen Gleichgewicht, in Runden zu je 2 s. Sage vorher, in welche Richtung es geht.
+      - type: vue-component
+        id: bilanz-ohne-luft
+        component: Strahlungsbilanz
+        props:
+          name: Die Erde ohne Lufthülle mit Pfeilen für Sonne, zurückgeworfene Strahlung und Wärmestrahlung der Erde, einem Regler für die Albedo und einem Thermometer.
+          luft: false
+          albedo: 0.3
+          stellbar: [albedo]
+        nojs: |
+          Die Sonne strahlt 340 W/m² auf die Erde. Bei einer Albedo von 0,30 werden 102 W/m² zurückgeworfen, die Erde
+          nimmt 238 W/m² auf und gibt im Gleichgewicht 238 W/m² Wärmestrahlung ab. Ihre Oberfläche hat dann etwa
+          −19 °C. Bei einer Albedo von 0,40 nimmt sie nur 204 W/m² auf und kühlt auf etwa −28 °C ab.
+  - type: section
+    id: erklaerung
+    title: Aufnahme und Abgabe
+    blocks:
+      - type: text
+        text: |
+          **Aufgenommen = Sonne · (1 − Albedo).** Nimmt die Erde mehr auf, als sie abgibt, wird sie wärmer und strahlt
+          dadurch mehr ab, bis beides gleich ist. Nimmt sie weniger auf, kühlt sie ab. Helle Flächen werfen viel
+          zurück, dunkle nehmen viel auf.
+      - type: table
+        caption: Rückstrahlvermögen einiger Flächen
+        header: [Fläche, Albedo]
+        rows:
+          - ["Neuschnee", "etwa 0,8 bis 0,9"]
+          - ["Wolken", "etwa 0,5 bis 0,8"]
+          - ["Wüste", "etwa 0,3 bis 0,4"]
+          - ["Wald", "etwa 0,1 bis 0,15"]
+          - ["Meer", "etwa 0,06"]
+          - ["Erde im Mittel", "etwa 0,30"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Die Albedo sagt, wie viel zurückgeworfen wird, nicht wie viel aufgenommen wird. Aufgenommen wird der Rest.
+              Die Temperatur ändert sich nicht endlos: Sie nähert sich dem Gleichgewicht, in dem Aufnahme und Abgabe
+              gleich sind.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: bilanz-lesen
+        component: BilanzAufgabe
+        props:
+          art: lesen
+          frage: Die Zeichnung zeigt, wie viel die Sonne einstrahlt, was zurückgeworfen wird und was die Erde abgibt. Was geschieht danach mit der Temperatur der Erde?
+        examples:
+          accepted:
+            - { answer: sinkt, seed: 1 }
+            - { answer: steigt, seed: 2 }
+          rejected:
+            - { answer: steigt, seed: 1 }
+            - { answer: gleich, seed: 2 }
+      - type: vue-component
+        id: albedo-vorhersage
+        component: BilanzAufgabe
+        props:
+          art: albedo
+          frage: Das Rückstrahlvermögen ändert sich von „vorher“ auf „nachher“. Die Sonne strahlt gleich stark. Was passiert mit der Erde?
+        examples:
+          accepted:
+            - { answer: richtig, seed: 1 }
+          rejected:
+            - { answer: umgekehrt, seed: 1 }
+            - { answer: gleich, seed: 1 }
+      - type: generated
+        id: flaeche-aufnahme
+        given:
+          a: { oneOf: [0.1, 0.2, 0.3, 0.4, 0.6, 0.7, 0.8, 0.9] }
+          E: { oneOf: [200, 300, 400, 500, 1000] }
+        task:
+          text: "Auf eine Fläche mit dem Rückstrahlvermögen {{a}} trifft Sonnenstrahlung mit {{E}} W/m². Wie viele W/m² nimmt die Fläche auf?"
+        answer: { value: "E * (1 - a)", compare: { number: { format: integer, unit: "W/m²" } } }
+        mistakes:
+          - { value: "E * a", message: "Das ist der Teil, der zurückgeworfen wird. Aufgenommen wird der Rest." }
+          - {
+              value: "E - a",
+              message: "Du hast die Albedo von der Strahlung abgezogen, aber die Albedo ist ein Anteil und keine Leistung.",
+            }
+        hint: "Wie viel Prozent werden zurückgeworfen, und wie viel Prozent bleiben?"
+        steps:
+          - '$E \cdot (1 - a) = {{E}} \cdot (1 - {{a}}) = {{answer}}$ W/m²: Der Anteil {{a}} wird zurückgeworfen, der Rest wird aufgenommen.'
+      - type: ordering
+        id: ausgleich-schritte
+        text: Die Albedo einer Eisfläche sinkt, weil das Eis schmilzt. Ordne die Schritte, die danach folgen.
+        items:
+          - "Das Rückstrahlvermögen sinkt."
+          - "Die Erde nimmt mehr Strahlung auf, als sie abgibt."
+          - "Die Erde wird wärmer."
+          - "Die Erde strahlt mehr Wärme ab."
+          - "Aufnahme und Abgabe sind wieder gleich."
+        explanation: Die Erde gleicht Aufnahme und Abgabe aus. Wird sie wärmer, gibt sie mehr ab, bis beides wieder gleich ist.
+      - type: single-choice
+        id: schnee-wald
+        text: Neuschnee hat eine Albedo von etwa 0,85, ein Wald von etwa 0,12. Auf beide scheint gleich viel Sonne. Was stimmt?
+        options:
+          - text: Der Wald nimmt viel mehr Strahlung auf, weil er weniger zurückwirft.
+            correct: true
+            info: Der Wald nimmt etwa 88 % auf, der Schnee nur etwa 15 %.
+          - text: Der Schnee nimmt mehr Strahlung auf, denn hell heißt, dass viel Licht angenommen wird.
+            correct: false
+            info: Hell heißt, dass viel zurückgeworfen wird. Aufgenommen wird der Rest.
+          - text: Beide nehmen gleich viel auf, denn auf beide scheint gleich viel Sonne.
+            correct: false
+            info: Wie viel trifft, ist gleich. Wie viel davon aufgenommen wird, hängt von der Albedo ab.
+          - text: Der Schnee gibt keine Wärmestrahlung ab, denn er ist kalt und hell.
+            correct: false
+            info: Jeder Körper gibt Wärmestrahlung ab, auch Schnee.
+        explanation: Aufnahme = Strahlung mal (1 minus Albedo). Eine kleine Albedo heißt viel Aufnahme.

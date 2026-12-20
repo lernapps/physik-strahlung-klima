@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: physik-strahlung-klima, first version
@@ -177,15 +177,16 @@ page, which a link. -->
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite spektrum/sensoren: Rechenkern Strahlung.ts, Spektrum (Bänder, Sensoren) und SpektrumAufgabe art sensor mit Tests (naiver Löser, Echtzeit), Seite und Recap-Seite des Kapitels
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] (skipped: Fachprüfung folgt gesammelt über alle Seiten am Ende (Auftrag: ein weiterer Sub-Agent mit der Prüfliste)) Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Seiten wellenlaenge und spektrum: Spektrum mit Skala und Wellenbild, SpektrumAufgabe messen, faktor, energie, ordnen, generated-Blöcke mit naiven Lösern
-- [ ] Seite spektrum/mobilfunk-roentgen: Tabelle, Energie-Faktor, Fehler finden, Belege und Urteil nach BfS
-- [ ] Kapitel klima: Recap-Seite und Seite waermestrahlung mit Waermestrahler und WaermeAufgabe (Vorhersage, Kelvin)
-- [ ] Seiten strahlungshaushalt und treibhauseffekt: Strahlungsbilanz und BilanzAufgabe (lesen, albedo, verdopplung) in Echtzeit, Abgrenzung zum Ozonloch
-- [ ] Seite kippelemente: Kipplandschaft und KippAufgabe (rueckwaerts), Quellen und Spanne der Schwellen
+      Creator: Auftrag des Owners: selbständig arbeiten; Muster gilt für alle Seiten (Laientest Runde 1 abgeschlossen, Funde behoben)
+- [x] Seiten wellenlaenge und spektrum: Spektrum mit Skala und Wellenbild, SpektrumAufgabe messen, faktor, energie, ordnen, generated-Blöcke mit naiven Lösern
+- [x] Seite spektrum/mobilfunk-roentgen: Tabelle, Energie-Faktor, Fehler finden, Belege und Urteil nach BfS
+- [x] Kapitel klima: Recap-Seite und Seite waermestrahlung mit Waermestrahler und WaermeAufgabe (Vorhersage, Kelvin)
+- [x] Seiten strahlungshaushalt und treibhauseffekt: Strahlungsbilanz und BilanzAufgabe (lesen, albedo, verdopplung) in Echtzeit, Abgrenzung zum Ozonloch
+- [x] Seite kippelemente: Kipplandschaft und KippAufgabe (rueckwaerts), Quellen und Spanne der Schwellen
 - [ ] Laientest nach der ersten Seite jedes Kapitels, Bericht in .vibe/laientest.md; Funde beheben
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das elektromagnetische Spektrum
 summary: Das Auge sieht nur ein kleines Fenster. Du ordnest Strahlung nach ihrer Wellenlänge und vergleichst Mobilfunk und Röntgen.
-pages: [recap-licht, sensoren]
+pages: [recap-licht, sensoren, wellenlaenge, spektrum, mobilfunk-roentgen]

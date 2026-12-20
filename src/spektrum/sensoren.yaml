@@ -12,24 +12,25 @@ blocks:
           Nach dieser Seite kannst du erklären, welche Strahlung wir sehen und welche nur Sensoren erfassen. Du kennst
           Lichtstrahlen schon. Jetzt kommt dazu, dass es Strahlung gibt, die kein Auge sieht.
 
-          Die **Spektrum-Leiste** ordnet die Bereiche der Strahlung: kurze Wellen oben, lange unten. Der dick umrandete
-          Bereich ist das **Fenster des Auges**. Die gestrichelten Bereiche sieht niemand ohne Hilfe. Die Punkte sind
-          **Quellen**, Dinge, die Strahlung abgeben. Schalte einen Sensor ein: Ein gefüllter Punkt heißt, der Sensor
-          erfasst diese Quelle, ein leerer Punkt heißt, er erfasst sie nicht. Sage vorher, was die Handykamera zeigt,
-          und schalte sie dann ein.
+          Strahlung breitet sich als Welle aus. Es gibt kurze und lange Wellen, mehr dazu auf der nächsten Seite. Die
+          **Spektrum-Leiste** ordnet die Bereiche der Strahlung: kurze Wellen oben, lange unten. Der dick umrandete
+          Bereich ist das **Fenster des Auges**. Die gestrichelten Bereiche sieht niemand ohne Hilfe. Die Rauten ◆ sind
+          **Quellen**, Dinge, die Strahlung abgeben. Schalte einen **Sensor** ein, ein Gerät, das Strahlung erfasst:
+          Ein gefüllter Punkt ● heißt, er erfasst diese Quelle, ein leerer Punkt ○ heißt, er erfasst sie nicht. Sage
+          vorher, was die Handykamera zeigt, und schalte sie dann ein.
       - type: vue-component
         id: leiste-baender
         component: Spektrum
         props:
           name: Die Bereiche der Strahlung von Gamma bis Radiowellen, kurze Wellen oben, mit Quellen und Sensoren zum Zuschalten.
           art: baender
-          geraete: [fernbedienung, mensch, eiswuerfel, sonnenbrand, router, zahnarzt]
+          geraete: [fernbedienung, ueberwachung, mensch, eiswuerfel, sonnenbrand, router, radar, zahnarzt]
           sensoren: [handykamera, waermebild, uvkarte, roentgenfilm]
         nojs: |
           Die Leiste von kurzen zu langen Wellen: Gamma, Röntgen, Ultraviolett, sichtbar (das Fenster des Auges), nahes
-          Infrarot, Wärme-Infrarot, Mikrowellen, Radiowellen. Quellen: Röntgen beim Zahnarzt (Röntgen), Sonnenbrand-Strahlung
-          (Ultraviolett), TV-Fernbedienung (nahes Infrarot), Mensch und Eiswürfel (Wärme-Infrarot), WLAN-Router
-          (Mikrowellen). Handykamera erfasst sichtbar und nahes Infrarot, Wärmebildkamera nur Wärme-Infrarot,
+          Infrarot, Wärme-Infrarot, Mikrowellen, Radiowellen. Quellen: Röntgen (Zahnarzt) (Röntgen), Sonnenbrand-UV
+          (Ultraviolett), TV-Fernbedienung und Nachtsicht-Lampe (nahes Infrarot), Mensch und Eiswürfel (Wärme-Infrarot),
+          WLAN-Router und Radar im Auto (Mikrowellen). Handykamera erfasst sichtbar und nahes Infrarot, Wärmebildkamera nur Wärme-Infrarot,
           UV-Testkarte nur Ultraviolett, Röntgenfilm nur Röntgen.
   - type: section
     id: erklaerung
@@ -43,7 +44,8 @@ blocks:
           ihm vorbei.
 
           Infrarot ist ein breiter Bereich. Weit außen liegt die **Wärmestrahlung**: Jeder Körper gibt sie ab, auch ein
-          kalter Eiswürfel. Nur eine Wärmebildkamera zeigt sie. Glas hält sie zurück: Durch eine Fensterscheibe sieht
+          kalter Eiswürfel. Nur eine Wärmebildkamera zeigt sie. Die Mikrowellen von WLAN und Radar erfasst keiner der vier Sensoren der
+          Tabelle. Glas hält Wärmestrahlung zurück: Durch eine Fensterscheibe sieht
           die Wärmebildkamera nur die Scheibe, obwohl du hindurchsiehst.
       - type: table
         caption: Welcher Sensor erfasst welche Bereiche

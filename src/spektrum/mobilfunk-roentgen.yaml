@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Mobilfunk und Röntgen im Vergleich
+description: "Nutzen und Risiken von Mobilfunkstrahlung und Röntgenstrahlung vergleichen und ein Urteil zum Mobilfunk begründen."
+competencies: [mobilfunkstrahlung-roentgenstrahlung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Vergleich
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du Nutzen und Risiken von Mobilfunk- und Röntgenstrahlung vergleichen und zum
+          Mobilfunk ein Urteil mit Belegen fällen. Du kennst das Spektrum und die Regel: Je kürzer die Welle, desto
+          mehr Energie je Teilchen.
+      - type: table
+        caption: Mobilfunk und Röntgen im Vergleich
+        header: [Vergleich, Mobilfunk, Röntgen]
+        rows:
+          - ["Wellenlänge", "etwa 10 bis 40 cm", "etwa 0,02 nm"]
+          - ["Energie je Teilchen", "sehr klein", "rund zehn Milliarden mal größer"]
+          - ["Nutzen", "telefonieren, Daten senden", "Knochen und Zähne sichtbar machen"]
+          - ["Wirkung auf den Körper", "wärmt das Gewebe ein wenig", "energiereich, schädigt Zellen"]
+  - type: section
+    id: erklaerung
+    title: Was die Quellen sagen
+    blocks:
+      - type: text
+        text: |
+          **Mobilfunk.** Handys senden und empfangen Mikrowellen. Der Körper nimmt einen Teil auf, das wärmt das Gewebe
+          ein wenig. Diese Wirkung ist nach dem Bundesamt für Strahlenschutz (BfS) gut bekannt. Das Maß dafür ist der
+          **SAR-Wert** in W/kg: Er sagt, wie viel Leistung je kg Gewebe aufgenommen wird. Für Handys gilt der Grenzwert
+          2 W/kg. Nach heutigem Stand schützen die Grenzwerte vor den nachgewiesenen Wirkungen. Das BfS nennt auch
+          Unsicherheiten in der Bewertung und empfiehlt Vorsorge, zum Beispiel ein Headset beim Telefonieren.
+          Ein Teilchen der Handystrahlung trägt rund zehn Milliarden mal weniger Energie als ein Röntgenteilchen: Die
+          Wirkung ist eine andere, sie wärmt.
+
+          **Röntgen.** Röntgenstrahlung macht Knochenbrüche und Zähne sichtbar. Sie ist energiereich und schädigt
+          Zellen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Urteil nennt drei Dinge: was nachgewiesen ist, was unsicher bleibt und was man mit wenig Aufwand tun
+              kann. „Nicht bewiesen“ heißt nicht „ungefährlich“. Und „elektromagnetisch“ heißt nicht „gleich gefährlich“:
+              Es kommt auf die Wellenlänge und die Energie je Teilchen an.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: energie-ablesen
+        component: SpektrumAufgabe
+        props:
+          art: energie
+          frage: Wievielmal so viel Energie je Teilchen hat A wie B?
+        examples:
+          accepted:
+            - { answer: 10000, seed: 1 }
+          rejected:
+            - { answer: 0.0001, seed: 1 }
+            - { answer: 4, seed: 1 }
+      - type: single-choice
+        id: ben-gleich-gefaehrlich
+        text: Ben sagt, Handystrahlung und Röntgenstrahlung seien beide elektromagnetische Strahlung, also seien sie gleich gefährlich. Was stimmt?
+        options:
+          - text: Das stimmt nicht, denn ein Röntgenteilchen trägt viel mehr Energie als ein Handyteilchen.
+            correct: true
+            info: Beide gehören zum Spektrum, aber ihre Wellenlängen unterscheiden sich um etwa zehn Milliarden.
+          - text: Das stimmt, denn beide gehören zum selben Spektrum und wirken deshalb gleich.
+            correct: false
+            info: Dasselbe Spektrum heißt nicht dieselbe Wirkung. Die Wirkung hängt von der Energie je Teilchen ab.
+          - text: Das stimmt nicht, denn Handystrahlung ist kurzwelliger und damit energiereicher.
+            correct: false
+            info: Handystrahlung hat die längere Welle. Je kürzer die Welle, desto mehr Energie.
+          - text: Das stimmt, aber nur, wenn man eine Stunde lang am Stück telefoniert.
+            correct: false
+            info: Auch dann trägt ein Handyteilchen viel weniger Energie. Die Dauer ändert das nicht.
+        explanation: Strahlung gleicher Art kann ganz verschieden wirken. Entscheidend sind Wellenlänge und Energie je Teilchen.
+      - type: multiple-choice
+        id: bfs-belege
+        text: Welche Aussagen stützt das BfS?
+        options:
+          - text: Handystrahlung wärmt das Gewebe, diese Wirkung ist gut bekannt.
+            correct: true
+            info: Das ist die nachgewiesene Wirkung, auf die die Grenzwerte zielen.
+          - text: Für Handys gilt ein Grenzwert von 2 W/kg beim SAR-Wert.
+            correct: true
+            info: Der SAR-Wert eines Handys darf diesen Grenzwert nicht überschreiten.
+          - text: Mit den Grenzwerten ist alles bewiesen, und es bleibt keine Unsicherheit.
+            correct: false
+            info: Das BfS nennt Unsicherheiten in der Risikobewertung und empfiehlt deshalb Vorsorge.
+          - text: Mit einem Headset nimmt der Kopf weniger Energie des Handys auf.
+            correct: true
+            info: Das Handy liegt dann nicht am Kopf, das BfS nennt das als Möglichkeit zur Vorsorge.
+          - text: Es ist nachgewiesen, dass Handystrahlung Krebs auslöst.
+            correct: false
+            info: Das sagt das BfS nicht. Nachgewiesen ist die Erwärmung, offen sind mögliche Wirkungen bei schwachen Feldern.
+        explanation: Die Quellen trennen Nachgewiesenes, offene Fragen und Vorsorge. Ein Urteil hält sich an alle drei.
+      - type: single-choice
+        id: handy-schlafzimmer
+        text: Marie fragt, ob sie ihr Handy nachts neben dem Kopfkissen laden darf. Welches Urteil stützen die Belege dieser Seite am besten?
+        options:
+          - text: Kein nachgewiesenes Risiko unter den Grenzwerten, Rest an Unsicherheit, Abstand kostet nichts.
+            correct: true
+            info: Das Urteil nennt, was nachgewiesen ist, was offen bleibt und was man ohne Aufwand tun kann.
+          - text: Gefährlich, denn Handystrahlung schädigt wie Röntgenstrahlung die Zellen im Schlaf.
+            correct: false
+            info: Das stimmt nicht. Ein Handyteilchen trägt viel weniger Energie als ein Röntgenteilchen.
+          - text: Völlig harmlos, denn nichts ist bewiesen und darum gibt es auch keine Unsicherheit.
+            correct: false
+            info: Dass etwas nicht bewiesen ist, heißt nicht, dass es sicher ist. Das BfS nennt offene Fragen.
+          - text: Riskant, denn nachts sendet das Handy immer mit der größten Leistung des Tages.
+            correct: false
+            info: Dafür nennen die Quellen keinen Beleg. Die Sendeleistung hängt unter anderem vom Empfang ab.
+        explanation: Ein gutes Urteil benennt Nachgewiesenes, Unsicheres und einfache Vorsorge, ohne zu übertreiben.
+      - type: generated
+        id: sar-prozent
+        given:
+          s: { decimal: [0.3, 1.7], step: 0.1 }
+        task:
+          text: "Ein Handy hat einen SAR-Wert von {{s}} W/kg. Wie viel Prozent des Grenzwerts für Handys sind das?"
+        answer: { value: "s * 50", compare: { number: { format: integer, unit: "%" } } }
+        mistakes:
+          - {
+              value: "s * 100",
+              message: "Du hast den SAR-Wert mit 100 malgenommen, als wäre der Grenzwert 1 W/kg. Der Grenzwert steht in der Erklärung.",
+            }
+          - {
+              value: "s / 2",
+              message: "Du hast durch den Grenzwert geteilt, aber noch nicht in Prozent umgerechnet. Prozent heißt: Anteil mal 100.",
+            }
+        hint: "Teile den SAR-Wert durch den Grenzwert und rechne den Anteil in Prozent um."
+        steps:
+          - '$\frac{{{s}}\ \text{W/kg}}{2\ \text{W/kg}} \cdot 100\ \% = {{answer}}\ \%$, denn der Grenzwert für Handys ist 2 W/kg.'

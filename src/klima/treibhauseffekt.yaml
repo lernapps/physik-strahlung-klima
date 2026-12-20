@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Treibhauseffekt
+description: "Den natürlichen und den menschengemachten Treibhauseffekt erklären und vom Ozonloch unterscheiden."
+competencies: [treibhauseffekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ausprobieren
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du erklären, wie die Lufthülle die Erde wärmer macht und was der Mensch daran
+          ändert. Du kennst die Bilanz aus Sonne, Albedo und Wärmestrahlung der Erde.
+
+          Jetzt hat die Erde eine Lufthülle. Sonnenstrahlung ist kurzwellig und kommt fast ungehindert durch. Der Boden
+          gibt langwellige Wärmestrahlung ab. **Treibhausgase** wie Wasserdampf und CO₂ halten einen Teil davon zurück
+          und strahlen die Hälfte davon zum Boden zurück: die **Gegenstrahlung**. Stelle den CO₂-Gehalt ein. Das Bild
+          ist ein vereinfachtes Modell mit einer einzigen Schicht Luft. Sage vorher, wie warm es bei 560 ppm wird, und
+          sieh nach.
+      - type: vue-component
+        id: bilanz-mit-luft
+        component: Strahlungsbilanz
+        props:
+          name: Die Erde mit Lufthülle mit Pfeilen für Sonne, zurück, Boden, ins All und Gegenstrahlung, einem Regler für den CO₂-Gehalt und einem Thermometer.
+          luft: true
+          ppm: 280
+          stellbar: [ppm]
+        nojs: |
+          Bei 280 ppm CO₂ und einer Albedo von 0,30 nimmt die Erde 238 W/m² auf. Der Boden strahlt 384 W/m² ab, die
+          Lufthülle hält 292 W/m² davon zurück und strahlt 146 W/m² zum Boden zurück. Ins All gehen 238 W/m². Die
+          Oberfläche hat 13,7 °C, ohne Lufthülle wären es −19 °C. Bei 560 ppm hat sie etwa 16,7 °C.
+  - type: section
+    id: erklaerung
+    title: Natürlich und menschengemacht
+    blocks:
+      - type: text
+        text: |
+          **Natürlicher Treibhauseffekt:** Ohne Lufthülle hätte die Erde etwa −18 °C, mit ihr sind es rund 15 °C. Die
+          Lufthülle macht sie um etwa 33 K wärmer. Er macht Leben möglich. (Das einfachere Modell der Zeichnung
+          zeigt etwa 14 °C und −19 °C.)
+
+          **Menschengemachter Treibhauseffekt:** Der Mensch bringt durch Kohle, Öl und Gas zusätzliches CO₂ in die Luft.
+          Es stieg von etwa 280 ppm vor der Industrie auf über 420 ppm. Im Modell bringt jede Verdopplung etwa 3 K.
+          Der Weltklimarat (IPCC) nennt für die echte Erde 3 K als besten Wert, wahrscheinlich zwischen 2,5 und 4 K:
+          So genau ist es nicht bekannt. Seit 1850 bis 1900 ist es im Mittel etwa 1,1 K wärmer geworden. Das Gleichgewicht
+          ist noch nicht erreicht, denn die Ozeane erwärmen sich langsam.
+      - type: table
+        caption: Treibhauseffekt und Ozonloch sind verschieden
+        header: [Frage, Treibhauseffekt, Ozonloch]
+        rows:
+          - ["Was ist betroffen?", "Wärmestrahlung der Erde", "UV-Strahlung der Sonne"]
+          - ["Ursache", "CO₂, Methan, Wasserdampf", "FCKW"]
+          - ["Folge", "Erde wird wärmer", "mehr UV am Boden"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Treibhausgase erzeugen keine Wärme, sie halten Wärmestrahlung zurück. Der Name kommt vom Gewächshaus. Dort
+              hält das Glas aber vor allem warme Luft fest, die Vorgänge sind nicht dieselben. Und das Ozonloch hat mit
+              dem Treibhauseffekt nichts zu tun.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: co2-vorhersage
+        component: BilanzAufgabe
+        props:
+          art: verdopplung
+          frage: Der CO₂-Gehalt der Luft ändert sich von „vorher“ auf „nachher“. Um wie viel Kelvin ändert sich die Temperatur der Erde im Gleichgewicht, nach dem Modell der Seite?
+        examples:
+          accepted:
+            - { answer: 3, seed: 1 }
+            - { answer: 6, seed: 2 }
+          rejected:
+            - { answer: 6, seed: 1 }
+            - { answer: 3, seed: 2 }
+      - type: single-choice
+        id: treibhaus-oder-ozon
+        text: Welche Aussage passt zum Treibhauseffekt?
+        options:
+          - text: Treibhausgase halten einen Teil der Wärmestrahlung der Erde zurück.
+            correct: true
+            info: Dadurch muss der Boden wärmer werden, bis er genug abgibt.
+          - text: Durch das Ozonloch kommt mehr Sonnenwärme zur Erde und erwärmt sie.
+            correct: false
+            info: Das Ozonloch lässt mehr UV-Strahlung durch, das ist etwas anderes als der Treibhauseffekt.
+          - text: Treibhausgase erzeugen Wärme, sobald die Sonne sie bescheint.
+            correct: false
+            info: Treibhausgase erzeugen keine Wärme. Sie halten Wärmestrahlung der Erde zurück.
+          - text: FCKW sind die wichtigste Ursache für die Erwärmung der Erde.
+            correct: false
+            info: FCKW sind die Ursache des Ozonlochs. Für die Erwärmung ist vor allem CO₂ wichtig.
+        explanation: Treibhauseffekt und Ozonloch haben verschiedene Ursachen und betreffen verschiedene Strahlung.
+      - type: ordering
+        id: kette-co2
+        text: Ordne die Kette der Folgen, wenn der CO₂-Gehalt steigt.
+        items:
+          - "Der CO₂-Gehalt der Luft steigt."
+          - "Die Luft hält mehr Wärmestrahlung der Erde zurück."
+          - "Die Gegenstrahlung zum Boden wird größer."
+          - "Die Erdoberfläche wird wärmer."
+          - "Die Erde strahlt mehr ab, bis ein neues Gleichgewicht erreicht ist."
+        explanation: Mehr Treibhausgas heißt mehr Gegenstrahlung. Der Boden wird wärmer, bis er genug abstrahlt.
+      - type: multiple-choice
+        id: natuerlich-menschengemacht
+        text: Welche Aussagen stimmen?
+        options:
+          - text: Ohne natürlichen Treibhauseffekt wäre die Erde im Mittel rund 33 K kälter.
+            correct: true
+            info: Statt etwa 15 °C hätte sie etwa −18 °C.
+          - text: Der Treibhauseffekt entsteht erst durch den Menschen.
+            correct: false
+            info: Den natürlichen Effekt gibt es schon immer. Der Mensch verstärkt ihn.
+          - text: Der Mensch verstärkt den Effekt vor allem durch CO₂ aus Kohle, Öl und Gas.
+            correct: true
+            info: Der CO₂-Gehalt ist von etwa 280 ppm auf über 420 ppm gestiegen.
+          - text: Das Ozonloch erklärt die Erwärmung seit 1850.
+            correct: false
+            info: Das Ozonloch betrifft UV-Strahlung und gibt es erst seit etwa 1980.
+        explanation: Natürlicher und menschengemachter Treibhauseffekt wirken auf dieselbe Weise, nur ist der zweite zusätzlich.
+      - type: single-choice
+        id: spanne-sensitivitaet
+        text: Der IPCC gibt für eine Verdopplung des CO₂-Gehalts 3 K an, wahrscheinlich zwischen 2,5 und 4 K. Was bedeutet das?
+        options:
+          - text: Die Erwärmung ist nicht auf den Zehntelgrad bekannt, sie liegt sehr wahrscheinlich in dieser Spanne.
+            correct: true
+            info: Die Spanne zeigt die Unsicherheit der Forschung. Auch 2,5 K sind eine deutliche Erwärmung.
+          - text: Es sind zwischen 2,5 und 4 Verdopplungen nötig, bis es 3 K wärmer wird.
+            correct: false
+            info: Die Zahlen geben die Erwärmung je Verdopplung an, nicht die Zahl der Verdopplungen.
+          - text: Die Forschung weiß gar nichts, deshalb kann man nichts sagen.
+            correct: false
+            info: Die Forschung kennt die Richtung und eine Spanne sicher. Nur der genaue Wert ist unsicher.
+          - text: Die Erde wird genau 3 K wärmer, die Spanne ist nur ein Messfehler.
+            correct: false
+            info: Es ist kein Messfehler, sondern eine Unsicherheit, weil das Klima viele Rückkopplungen hat.
+        explanation: Eine Spanne sagt, wie sicher ein Wert ist. Eine kleine Unsicherheit nimmt nicht die Aussage weg.

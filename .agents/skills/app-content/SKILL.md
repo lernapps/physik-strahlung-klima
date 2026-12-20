@@ -5,59 +5,69 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Unsichtbare Strahlung und Klima“ (Issue lernapps/apps#371, Epic #376), Strang `physik/elektromagnetische-strahlung`. Nur Deutsch, Anrede „du“.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Physik, Klasse 9 bis 10, gymnasiale Sek I. `wahrnehmungsgrenzen` steht auf der Karte in 7-8 und ist hier die erste Seite (Ausnahme laut Issue). Ein Lehrplan ist nicht nötig: Die Karte (`map/physik.yaml` in lernapps/apps, Stand nach #1734) gibt Bausteine und Reihenfolge; ihre Quellen sind KMK 2024, BY LehrplanPLUS, NW KLP 2019 und HE KC 2011. Kein Material des Owners.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel `spektrum` „Das elektromagnetische Spektrum“:
+- `recap-licht` (Recap): `geradlinige-lichtausbreitung` (lehrt physik-licht).
+- `sensoren`: `wahrnehmungsgrenzen`, „Ich kann erklären, welche Strahlung Lebewesen wahrnehmen und welche nur Sensoren erfassen, zum Beispiel Wärmestrahlung.“
+- `wellenlaenge`: `wellenlaenge`, „Ich kann Strahlung mit ihrer Wellenlänge beschreiben.“
+- `spektrum`: `elektromagnetisches-spektrum`, „Ich kann das elektromagnetische Spektrum nach der Wellenlänge ordnen …“
+- `mobilfunk-roentgen`: `mobilfunkstrahlung-roentgenstrahlung`, „Ich kann Nutzen und Risiken von Mobilfunkstrahlung und Röntgenstrahlung vergleichen.“
+
+Kapitel `klima` „Wärmestrahlung und Klima“:
+- `recap-waerme` (Recap): `temperatur` (lehrt physik-energie), `absorption-emission-transmission` (lehrt physik-licht).
+- `waermestrahlung`: „Ich kann Wärmestrahlung beschreiben und erklären, wie sie mit der Temperatur eines Körpers zusammenhängt.“
+- `strahlungshaushalt`: `strahlungshaushalt-erde`, „… den Strahlungshaushalt der Erde beschreiben, auch das Rückstrahlvermögen von Flächen.“
+- `treibhauseffekt`: „… den natürlichen und den menschengemachten Treibhauseffekt erklären.“
+- `kippelemente`: „… erklären, was Kippelemente im Klimasystem sind, und ein Beispiel beschreiben.“
+
+Die Übungs-IDs stehen in den Seiten (`src/<kapitel>/<seite>.yaml`, Abschnitt `uebung`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Eine Seite je Baustein. Abschnitts-IDs auf allen Lernseiten: `einstieg` (Titel „Ausprobieren“, nur wo etwas bedient wird), `erklaerung`, `uebung`. Höchstens 350 Wörter Lesetext je Seite. Recap-Seiten haben einen Selbsttest und keine neuen Inhalte. Jede Seite hat mindestens vier Übungen, mindestens eine davon eine Komponente, höchstens drei Auswahlfragen. Die Reihenfolge der Seiten folgt `requires` der Karte.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Spektrum-Leiste (die Skala von Radio bis Gamma, kurze Wellen oben), Bereich (Band: Radiowellen, Mikrowellen, Infrarot, sichtbares Licht, Ultraviolett, Röntgen, Gamma), Wellenlänge (Abstand von Wellenberg zu Wellenberg), Sensor, Strahlungsbilanz, Wärmestrahler, Albedo (Rückstrahlvermögen). „Energie je Teilchen“ für die Energie eines Lichtteilchens (Photon). Temperatur in Kelvin erst ab `waermestrahlung`. Einheiten: pm, nm, µm, mm, m, km; W/m²; K und °C; ppm. Nicht verwendet: „Strahlung“ im Sinn von Radioaktivität (gehört zu lernapps/physik-radioaktivitaet), „Elektrosmog“, Urteile zu Röntgen (Nutzen und ein Satz: „energiereich, schädigt Zellen“). Ein Urteil fällt nur zum Mobilfunk.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Jede Übungskomponente hat einen Seed, sendet `answer`, hat `describe`, `reason` ohne Lösung und einen Test mit naivem Löser (er muss auf mindestens 70 % der Seeds falsch liegen, Datei `src/components/<Name>.test.ts`). Jeder `generated`-Block hat einen naiven Löser in `test/naiv/<kapitel>.ts`. Tabelle der Muster: `.vibe/plans/01-physik-strahlung-klima.md`, „Content method“.
+
+- Sensor wählen: `SpektrumAufgabe`, art `sensor`; die Quelle steht als Marke an der Leiste.
+- Wellenlänge messen: art `messen`; Wellenbild mit Lineal.
+- Faktor an der Skala: art `faktor` und `energie`; zwei Marken, Zehnerstriche.
+- Reihenfolge: art `ordnen`.
+- Vorhersage Temperatur: `WaermeAufgabe`, art `vorhersage`.
+- Bilanz lesen, Vorhersage Albedo, Vorhersage CO₂: `BilanzAufgabe`, art `lesen`, `albedo`, `verdopplung`.
+- Kugel rückwärts: `KippAufgabe`, art `rueckwaerts`.
+
+Regeln für jede neue Übung: keine Zahl der Zeichnung im Aufgabentext; Rückmeldung nennt den Fehler und den Weg, nie das Ergebnis; falsche Optionen sind echte Fehlvorstellungen und gleich lang; Animationen laufen in Echtzeit und bleiben stehen; unter `prefers-reduced-motion` ein Standbild; Messgeräte zeigen Zeiger und Skala; Schrift mindestens 11 px bei 360 px.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Alle Zeichnungen sind Komponenten oder eigene SVG, ohne eigene Farben (nur die Variablen der Laufzeit), Unterscheidung durch Form, Strichart, Muster und Beschriftung. Die Leiste steht aufrecht, kurze Wellen oben, Zehnerstriche beschriftet mit 1 pm, 1 nm, 1 µm, 1 mm, 1 m, 1 km. Das Wellenbild ist nicht maßstäblich (sagt die Seite). Schrift 12 px im viewBox. Jede Komponente hat einen `nojs`-Text und `describe`.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+BfS, Mobilfunk: „Wirkungen“, „Vorsorge“, „SAR-Werte von Handys“ (bfs.de, geöffnet). Armstrong McKay et al. 2022, Science 377, eabn7950 (Schwellen und Spannweiten der Kippelemente; Werte über die Tabelle der englischen Wikipedia gelesen, das PDF selbst nicht). IPCC AR6 WGI 2021 (Klimasensitivität 3 K, wahrscheinlich 2,5 bis 4 K; 1,1 K Erwärmung 2011 bis 2020 gegenüber 1850 bis 1900): von ipcc.ch nicht abrufbar (HTTP 403), aus der Kenntnis des Berichts, ungeprüft. Gerundete Lehrbuchwerte für Wellenlängen der Geräte, Albedo, Solarkonstante. Keine Fremdtexte, keine Bilder Dritter.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Bausteine und `requires` in `map/physik.yaml` lesen; Karte nicht ändern (Auffälligkeiten als Kommentar in lernapps/apps#679).
+2. Ordner `src/<kapitel>/` mit `chapter.yaml`, Kapitel in `src/app.yaml` eintragen, Seiten mit `competencies`.
+3. Geräte, Sensoren und Bänder stehen in `src/components/Strahlung.ts`; neue Daten dort ergänzen, nicht in Seiten.
+4. Übungen aus den Mustern; je Komponente Test mit naivem Löser, je `generated`-Block ein Eintrag in `test/naiv/`.
+5. `npx vp check --fix`, `npx --no -- lernapps check`, `npx --no -- lernapps screenshots`, Laientest (Brief in lernapps-learner-check), Bericht in `.vibe/laientest.md`.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Aus `physik-bewegung-kraft` (.vibe/laientest.md): Zahlen der Zeichnung nicht in den Aufgabentext; Rückmeldung nennt nie das Ergebnis; Optionen gleich lang und die richtige nicht immer an derselben Stelle; Digitalanzeige nur, wenn das Ablesen nicht der Zweck ist; Zeitmarken und Beschriftungen bei 360 px prüfen.
+- `git commit` in dieser Umgebung braucht `-c commit.gpgsign=false` (GPG nicht verfügbar).

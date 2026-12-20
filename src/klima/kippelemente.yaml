@@ -39,7 +39,7 @@ blocks:
           die Erwärmung wieder sinkt.
 
           **Beispiel Grönland-Eisschild:** Taut die Oberfläche, liegt sie tiefer, und tiefer ist die Luft wärmer. Dadurch
-          taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das Eis auf dem Meer wirkt so: Weniger Eis
+          taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das Meereis hat eine solche Rückkopplung, ist aber kein Kippelement, weil es ohne Schwelle wächst und schrumpft: Weniger Eis
           wirft weniger Sonne zurück, das Wasser wird wärmer, es gibt noch weniger Eis.
       - type: table
         caption: Kippelemente, Schwelle der Erwärmung und Spanne (Schätzungen)
@@ -52,35 +52,63 @@ blocks:
           - ["Atlantikströmung", "4 K", "1,4 bis 8 K"]
       - type: text
         text: |
-          Die Zahlen sind die Erwärmung gegenüber der Zeit vor der Industrie, ab der ein Kippen möglich wird. Quelle:
-          Armstrong McKay u. a., Science 2022. Sie sind **Schätzungen mit großer Spanne**: Niemand kennt die Schwelle
-          genau. Heute liegt die Erwärmung bei etwa 1,1 K. Der IPCC hält abrupte Änderungen für möglich, auch wenn sie
-          weniger wahrscheinlich sind als allmähliche. Wie lange das Kippen dauert, ist verschieden: bei der
-          Atlantikströmung Jahrzehnte, beim Eisschild Jahrtausende.
+          Die Zahlen sind die Erwärmung gegenüber der Zeit vor der Industrie, ab der ein Kippen möglich wird (Armstrong
+          McKay u. a., Science 2022). Sie sind **Schätzungen mit großer Spanne**: Niemand kennt die Schwelle genau.
+          Die Erwärmung betrug 2011 bis 2020 etwa 1,1 K, 2024 etwa 1,5 K. Bei Grönland, Korallenriffen und Westantarktis
+          liegt das schon in der Spanne. Der IPCC hält abrupte Änderungen für möglich, auch wenn sie weniger
+          wahrscheinlich sind als allmähliche. Das Kippen dauert verschieden lang: bei der Atlantikströmung Jahrzehnte,
+          beim Eisschild Jahrtausende. Einen Zusammenbruch der Atlantikströmung vor 2100 hält der IPCC mit mittlerem
+          Vertrauen für nicht zu erwarten.
       - type: note
         title: Merke
         blocks:
           - type: text
             text: |
               Kleine Änderungen können große Folgen haben, wenn eine Schwelle überschritten wird. Der Weg zurück liegt
-              woanders als der Weg hin. Die Schwellen sind unsicher, darum vermeidet man es, sich ihnen zu nähern.
+              woanders als der Weg hin. Die Schwellen sind unsicher, darum spricht die Unsicherheit für eine möglichst niedrige Erwärmung.
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: kugel-rueckwaerts
-        component: KippAufgabe
-        props:
-          art: rueckwaerts
-          frage: Die Kugel beginnt in Zustand A. Der Regler läuft nacheinander über die drei nummerierten Stellungen.
-        examples:
-          accepted:
-            - { answer: rechts, seed: 1 }
-            - { answer: links, seed: 2 }
-          rejected:
-            - { answer: links, seed: 1 }
-            - { answer: rechts, seed: 2 }
+      - type: multiple-choice
+        id: kippen-aussagen
+        text: Welche Aussagen zu Kippelementen stimmen?
+        options:
+          - text: Wo die Schwellen liegen, ist genau berechnet.
+            correct: false
+            info: Es sind Schätzungen mit Spannen von oft mehreren Kelvin.
+          - text: Ab einer Schwelle verstärkt sich die Änderung von selbst.
+            correct: true
+            info: Das ist die Rückkopplung. Sie macht aus einer kleinen Änderung eine große.
+          - text: Nach dem Kippen reicht es meist nicht, die Erwärmung auf den alten Wert zu senken.
+            correct: true
+            info: Der Weg zurück liegt woanders als der Weg hin, wie bei der Kugel.
+          - text: Kippelemente reagieren immer ganz langsam und gleichmäßig auf die Erwärmung.
+            correct: false
+            info: Nahe der Schwelle kann eine kleine Änderung eine große Folge haben.
+        explanation: Kippelemente sind unsicher und können sich selbst verstärken. Darum spricht die Unsicherheit für eine möglichst niedrige Erwärmung.
+      - type: matching
+        id: rueckkopplungen
+        text: Ordne jedem Kippelement die Rückkopplung zu, die es antreibt.
+        pairs:
+          - left: Grönland-Eisschild
+            right: Die Oberfläche sinkt in tiefere, wärmere Luft und taut stärker.
+          - left: Westantarktis
+            right: Warmes Wasser taut das Eis von unten, und das Eis rutscht schneller ins Meer.
+          - left: Amazonas-Regenwald
+            right: Bäume geben weniger Wasser an die Luft ab, es regnet weniger, mehr Bäume sterben.
+          - left: Atlantikströmung
+            right: Süßwasser macht das Wasser leichter, die Strömung bringt weniger Salz nach Norden, und das Wasser wird noch süßer.
+        explanation: Bei jedem Kippelement verstärkt die erste Folge sich selbst. Das macht das Kippen aus.
+      - type: ordering
+        id: kette-permafrost
+        text: Auch der Dauerfrostboden ist ein Kippelement. Ordne die Kette der Selbstverstärkung.
+        items:
+          - "Es wird wärmer."
+          - "Der Dauerfrostboden taut."
+          - "Kleine Lebewesen im Boden setzen CO₂ und Methan frei."
+          - "Die Luft hält mehr Wärmestrahlung zurück, es wird noch wärmer."
+        explanation: "Der letzte Schritt führt wieder zum ersten: Das ist die Rückkopplung."
       - type: single-choice
         id: spanne-groenland
         text: Für das Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
@@ -98,42 +126,16 @@ blocks:
             correct: false
             info: Die Zahlen sind Erwärmung in K, keine Jahre.
         explanation: Eine Spanne sagt, wie unsicher eine Schätzung ist. Unsicherheit heißt nicht, dass es harmlos ist.
-      - type: matching
-        id: rueckkopplungen
-        text: Ordne jedem Kippelement die Rückkopplung zu, die es antreibt.
-        pairs:
-          - left: Grönland-Eisschild
-            right: Die Oberfläche sinkt in tiefere, wärmere Luft und taut stärker.
-          - left: Eis auf dem Meer
-            right: Dunkles Wasser nimmt mehr Sonne auf als helles Eis und taut es weiter.
-          - left: Amazonas-Regenwald
-            right: Bäume geben weniger Wasser an die Luft ab, es regnet weniger, mehr Bäume sterben.
-          - left: Atlantikströmung
-            right: Süßwasser macht das Wasser leichter, es sinkt schlechter ab, die Strömung schwächt sich.
-        explanation: Bei jedem Kippelement verstärkt die erste Folge sich selbst. Das macht das Kippen aus.
-      - type: multiple-choice
-        id: kippen-aussagen
-        text: Welche Aussagen zu Kippelementen stimmen?
-        options:
-          - text: Wo die Schwellen liegen, ist genau berechnet.
-            correct: false
-            info: Es sind Schätzungen mit Spannen von oft mehreren Kelvin.
-          - text: Ab einer Schwelle verstärkt sich die Änderung von selbst.
-            correct: true
-            info: Das ist die Rückkopplung. Sie macht aus einer kleinen Änderung eine große.
-          - text: Nach dem Kippen reicht es meist nicht, die Erwärmung auf den alten Wert zu senken.
-            correct: true
-            info: Der Weg zurück liegt woanders als der Weg hin, wie bei der Kugel.
-          - text: Kippelemente reagieren immer ganz langsam und gleichmäßig auf die Erwärmung.
-            correct: false
-            info: Nahe der Schwelle kann eine kleine Änderung eine große Folge haben.
-        explanation: Kippelemente sind unsicher und können sich selbst verstärken. Darum vermeidet man, sich den Schwellen zu nähern.
-      - type: ordering
-        id: kette-permafrost
-        text: Auch der Dauerfrostboden ist ein Kippelement. Ordne die Kette der Selbstverstärkung.
-        items:
-          - "Es wird wärmer."
-          - "Der Dauerfrostboden taut."
-          - "Kleine Lebewesen im Boden setzen CO₂ und Methan frei."
-          - "Die Luft hält mehr Wärmestrahlung zurück, es wird noch wärmer."
-        explanation: "Der letzte Schritt führt wieder zum ersten: Das ist die Rückkopplung."
+      - type: vue-component
+        id: kugel-rueckwaerts
+        component: KippAufgabe
+        props:
+          art: rueckwaerts
+          frage: Die Kugel beginnt in Zustand A. Der Regler läuft nacheinander über die drei nummerierten Stellungen.
+        examples:
+          accepted:
+            - { answer: rechts, seed: 1 }
+            - { answer: links, seed: 2 }
+          rejected:
+            - { answer: links, seed: 1 }
+            - { answer: rechts, seed: 2 }

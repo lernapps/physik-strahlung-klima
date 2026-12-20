@@ -64,6 +64,23 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: wellenlaenge-aussagen
+        text: Welche Aussagen über die Wellenlänge stimmen?
+        options:
+          - text: Radiowellen sind kürzer als die Wellen des Lichts.
+            correct: false
+            info: Radiowellen sind länger, sie liegen auf der Leiste unten.
+          - text: Sie ist der Abstand von einem Wellenberg zum nächsten Wellenberg.
+            correct: true
+            info: Das ist die Definition. Ebenso gut passt der Abstand von Tal zu Tal.
+          - text: Sie ist der Abstand von einem Wellenberg zum nächsten Wellental.
+            correct: false
+            info: Das ist nur eine halbe Wellenlänge.
+          - text: Licht hat Wellenlängen von einigen hundert Nanometern.
+            correct: true
+            info: Sichtbares Licht liegt etwa zwischen 380 nm und 780 nm.
+        explanation: Die Wellenlänge ist ein Abstand und wird in m, mm, µm oder nm angegeben, je nach Strahlung.
       - type: vue-component
         id: wellenlaenge-messen
         component: SpektrumAufgabe
@@ -77,23 +94,10 @@ blocks:
           rejected:
             - { answer: 3, seed: 1 }
             - { answer: 1, seed: 2 }
-      - type: vue-component
-        id: skala-faktor
-        component: SpektrumAufgabe
-        props:
-          art: faktor
-          frage: Wievielmal so lang ist die längere der beiden Wellen wie die kürzere?
-        examples:
-          accepted:
-            - { answer: 10000, seed: 1 }
-            - { answer: 1000, seed: 3 }
-          rejected:
-            - { answer: 4, seed: 1 }
-            - { answer: 1000, seed: 1 }
       - type: generated
         id: einheit-umrechnen
         given:
-          x: { oneOf: [2, 3, 4, 5, 8, 12, 15, 20] }
+          x: { oneOf: [8, 9, 10, 11, 12, 13, 14] }
         task:
           text: "Eine Welle der Wärmestrahlung ist {{x}} µm lang. Wie viele Nanometer sind das?"
         answer: { value: "x * 1000", compare: { number: { format: integer, unit: nm } } }
@@ -113,6 +117,19 @@ blocks:
         hint: "Von µm zu nm: Wie viele nm passen in 1 µm?"
         steps:
           - "{{x}} µm = {{x}} · 1000 nm = {{answer}} nm, denn 1 µm sind 1000 nm."
+      - type: vue-component
+        id: skala-faktor
+        component: SpektrumAufgabe
+        props:
+          art: faktor
+          frage: Wievielmal so lang ist die längere der beiden Wellen wie die kürzere?
+        examples:
+          accepted:
+            - { answer: 10000, seed: 1 }
+            - { answer: 1000, seed: 3 }
+          rejected:
+            - { answer: 4, seed: 1 }
+            - { answer: 1000, seed: 1 }
       - type: single-choice
         id: striche-zaehlen
         text: Lena sagt, die Marke von A liege auf der Leiste zwei Striche über der Marke von B, also sei die Welle von A nur halb so lang wie die von B. Was stimmt?
@@ -130,20 +147,3 @@ blocks:
             correct: false
             info: Oben auf der Leiste stehen die kurzen Wellen, unten die langen.
         explanation: Die Skala der Leiste wächst in Zehnerschritten. Zwei Striche bedeuten den Faktor 100.
-      - type: multiple-choice
-        id: wellenlaenge-aussagen
-        text: Welche Aussagen über die Wellenlänge stimmen?
-        options:
-          - text: Radiowellen sind kürzer als die Wellen des Lichts.
-            correct: false
-            info: Radiowellen sind länger, sie liegen auf der Leiste unten.
-          - text: Sie ist der Abstand von einem Wellenberg zum nächsten Wellenberg.
-            correct: true
-            info: Das ist die Definition. Ebenso gut passt der Abstand von Tal zu Tal.
-          - text: Sie ist der Abstand von einem Wellenberg zum nächsten Wellental.
-            correct: false
-            info: Das ist nur eine halbe Wellenlänge.
-          - text: Licht hat Wellenlängen von einigen hundert Nanometern.
-            correct: true
-            info: Sichtbares Licht liegt etwa zwischen 380 nm und 780 nm.
-        explanation: Die Wellenlänge ist ein Abstand und wird in m, mm, µm oder nm angegeben, je nach Strahlung.

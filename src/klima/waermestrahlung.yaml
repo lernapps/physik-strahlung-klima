@@ -38,7 +38,7 @@ blocks:
           **Jeder Körper gibt Wärmestrahlung ab**, auch ein Eiswürfel. Nur bei 0 K, dem kältesten möglichen Wert
           (−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, und zwar viel schneller
           als die Temperatur wächst: Wird die Temperatur in K doppelt so hoch, strahlt der Körper 16-mal so viel,
-          bei dreifacher Temperatur 81-mal so viel. Außerdem rückt die stärkste Strahlung zu kürzeren Wellen.
+          bei dreifacher Temperatur 81-mal so viel. Außerdem rückt die stärkste Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler, der alles abgibt, was er kann.
           Der Mensch strahlt am stärksten im Wärme-Infrarot, dem äußeren Teil des Infrarots, den die Wärmebildkamera zeigt. Die Sonne strahlt am stärksten im sichtbaren Bereich.
 
           Ein Körper nimmt auch Strahlung auf, die seine Umgebung abgibt. Strahlt er mehr ab, als er aufnimmt, kühlt er
@@ -54,33 +54,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: leistung-vorhersage
-        component: WaermeAufgabe
-        props:
-          art: vorhersage
-          frage: Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab?
-        examples:
-          accepted:
-            - { answer: 16, seed: 1 }
-          rejected:
-            - { answer: 2, seed: 1 }
-            - { answer: 8, seed: 1 }
-      - type: generated
-        id: kelvin-vergleich
-        given:
-          p: { pick: 1, from: { data: kelvinpaare } }
-        task:
-          text: "Körper A hat eine Temperatur von {{p.theta}} °C, Körper B von {{p.tb}} K. Welcher strahlt mehr Wärmestrahlung ab?"
-        answer: { value: "p.richtig", compare: { choice: [Körper A, Körper B, beide gleich] } }
-        mistakes:
-          - {
-              value: "'Körper B'",
-              message: "Du hast die Zahlen verglichen, aber eine ist in °C und die andere in K. Rechne beide in K um, dann vergleichst du.",
-            }
-        hint: "Wie rechnest du °C in K um?"
-        steps:
-          - "Körper A hat {{p.theta}} °C + 273 = {{p.theta}} + 273 K. Vergleiche das mit {{p.tb}} K: Je höher die Temperatur in K, desto mehr Leistung strahlt der Körper ab."
       - type: single-choice
         id: eiswuerfel-strahlt
         text: Mia sagt, ein Eiswürfel strahle nicht, denn er sei kalt. Was stimmt?
@@ -115,6 +88,21 @@ blocks:
             correct: true
             info: Mehr Temperatur heißt mehr Leistung und kürzere Wellen für die stärkste Strahlung.
         explanation: Temperatur bestimmt zugleich, wie viel ein Körper strahlt und bei welcher Wellenlänge am stärksten.
+      - type: generated
+        id: kelvin-vergleich
+        given:
+          p: { pick: 1, from: { data: kelvinpaare } }
+        task:
+          text: "Körper A hat eine Temperatur von {{p.theta}} °C, Körper B von {{p.tb}} K. Welcher strahlt mehr Wärmestrahlung ab?"
+        answer: { value: "p.richtig", compare: { choice: [Körper A, Körper B, beide gleich] } }
+        mistakes:
+          - {
+              value: "p.fehler",
+              message: "Du hast die Zahlen verglichen, aber eine ist in °C und die andere in K. Rechne beide in K um, dann vergleichst du.",
+            }
+        hint: "Wie rechnest du °C in K um?"
+        steps:
+          - "Körper A hat {{p.theta}} °C + 273 = {{p.theta}} + 273 K. Vergleiche das mit {{p.tb}} K: Je höher die Temperatur in K, desto mehr Leistung strahlt der Körper ab."
       - type: ordering
         id: koerper-wellenlaenge
         text: Ordne die Körper nach der Wellenlänge ihrer stärksten Strahlung, die kürzeste zuerst.
@@ -124,3 +112,15 @@ blocks:
           - "Herdplatte (570 K)"
           - "Mensch (310 K)"
         explanation: Je heißer ein Körper, desto kürzer die Wellenlänge seiner stärksten Strahlung.
+      - type: vue-component
+        id: leistung-vorhersage
+        component: WaermeAufgabe
+        props:
+          art: vorhersage
+          frage: Zusatz für Schnelle. Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab?
+        examples:
+          accepted:
+            - { answer: 16, seed: 1 }
+          rejected:
+            - { answer: 2, seed: 1 }
+            - { answer: 8, seed: 1 }

@@ -39,12 +39,13 @@ blocks:
       - type: text
         text: |
           Dass du etwas nicht siehst, heißt nicht, dass es nicht strahlt. Die Fernbedienung sendet unsichtbares
-          **Infrarot**. Die Handykamera zeigt es als hellen Punkt, denn ihr Sensor erfasst auch das **nahe Infrarot**
+          **Infrarot**. Die Handykamera zeigt es bei vielen Handys als hellen Punkt (oft nur die Selfie-Kamera), denn ihr Sensor erfasst auch das **nahe Infrarot**
           neben dem Licht. Ein Sensor zeigt nur Strahlung aus dem **Bereich**, den er erfasst. Alles andere geht an
           ihm vorbei.
 
-          Infrarot ist ein breiter Bereich. Weit außen liegt die **Wärmestrahlung**: Jeder Körper gibt sie ab, auch ein
-          kalter Eiswürfel. Nur eine Wärmebildkamera zeigt sie. Die Mikrowellen von WLAN und Radar erfasst keiner der vier Sensoren der
+          Infrarot ist ein breiter Bereich. Weit außen liegt das **Wärme-Infrarot**: Dort strahlen Körper bei
+          Alltagstemperatur am stärksten, auch ein kalter Eiswürfel. Das ist die **Wärmestrahlung**, die jeder Körper wegen
+          seiner Temperatur abgibt. Nur eine Wärmebildkamera zeigt sie. Die Mikrowellen von WLAN und Radar erfasst keiner der vier Sensoren der
           Tabelle. Glas hält Wärmestrahlung zurück: Durch eine Fensterscheibe sieht
           die Wärmebildkamera nur die Scheibe, obwohl du hindurchsiehst.
       - type: table
@@ -61,13 +62,33 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein Sensor zeigt eine Quelle nur, wenn ihre Strahlung in seinem Bereich liegt. Infrarot ist nicht
-              dasselbe wie Wärmestrahlung: Nur der äußere Teil ist Wärmestrahlung. Auch Tiere haben Sensoren:
+              Ein Sensor zeigt eine Quelle nur, wenn ihre Strahlung in seinem Bereich liegt. Infrarot ist ein
+              breiter Bereich: Körper bei Alltagstemperatur strahlen im äußeren Teil, dem Wärme-Infrarot. Auch Tiere haben Sensoren:
               Bienen sehen Ultraviolett, Grubenottern spüren Wärmestrahlung.
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: unsichtbare-strahlung
+        text: Welche Aussagen stimmen?
+        options:
+          - text: Ein Eiswürfel gibt keine Strahlung ab, weil er kalt ist.
+            correct: false
+            info: Jeder Körper gibt Wärmestrahlung ab, auch ein kalter.
+          - text: Ein Sensor zeigt nur Strahlung aus dem Bereich, den er erfasst.
+            correct: true
+            info: Außerhalb seines Bereichs bleibt die Strahlung für ihn unsichtbar.
+          - text: Bienen sehen Ultraviolett, das unser Auge nicht erfasst.
+            correct: true
+            info: Bienen sehen Muster auf Blüten, die im sichtbaren Licht fehlen.
+          - text: Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen.
+            correct: true
+            info: Sie sendet nahes Infrarot. Eine Handykamera zeigt es.
+          - text: Alles Infrarot ist Wärmestrahlung, die nur eine Wärmebildkamera zeigt.
+            correct: false
+            info: Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
+        explanation: Das Auge ist ein Sensor mit eigenem Bereich. Andere Sensoren und Tiere erfassen andere Bereiche.
       - type: vue-component
         id: sensor-waehlen
         component: SpektrumAufgabe
@@ -115,26 +136,6 @@ blocks:
             correct: false
             info: Jeder Körper gibt Wärmestrahlung ab, auch Wände und Möbel.
         explanation: Ein Stoff kann für einen Bereich der Strahlung durchlässig sein und für einen anderen nicht.
-      - type: multiple-choice
-        id: unsichtbare-strahlung
-        text: Welche Aussagen stimmen?
-        options:
-          - text: Ein Eiswürfel gibt keine Strahlung ab, weil er kalt ist.
-            correct: false
-            info: Jeder Körper gibt Wärmestrahlung ab, auch ein kalter.
-          - text: Ein Sensor zeigt nur Strahlung aus dem Bereich, den er erfasst.
-            correct: true
-            info: Außerhalb seines Bereichs bleibt die Strahlung für ihn unsichtbar.
-          - text: Bienen sehen Ultraviolett, das unser Auge nicht erfasst.
-            correct: true
-            info: Bienen sehen Muster auf Blüten, die im sichtbaren Licht fehlen.
-          - text: Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen.
-            correct: true
-            info: Sie sendet nahes Infrarot. Eine Handykamera zeigt es.
-          - text: Alles Infrarot ist Wärmestrahlung, die nur eine Wärmebildkamera zeigt.
-            correct: false
-            info: Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
-        explanation: Das Auge ist ein Sensor mit eigenem Bereich. Andere Sensoren und Tiere erfassen andere Bereiche.
       - type: vue-component
         id: sensor-forscherin
         component: SpektrumAufgabe

@@ -1,6 +1,6 @@
 // Die Logik von WaermeAufgabe.vue: Vorhersage der abgestrahlten Leistung, wenn die Temperatur eines Strahlers in K
 // steigt. Rein und deterministisch. Die Temperaturen stehen an einer Skala in K, nicht im Aufgabentext.
-import { leistung, mische, zahl, zufall } from "./Strahlung.ts";
+import { leistung, zahl } from "./Strahlung.ts";
 
 export type Art = "vorhersage";
 
@@ -10,7 +10,7 @@ export interface Props {
   frage: string;
 }
 
-/** Wievielmal so viel Leistung: eine der Optionen. */
+/** Wievielmal so viel Leistung: eine Zahl. */
 export type Answer = number;
 
 export interface Task {
@@ -19,8 +19,6 @@ export interface Task {
   T1: number;
   T2: number;
   f: number;
-  /** Die vier Optionen in der Reihenfolge der Anzeige. */
-  optionen: number[];
   richtig: number;
 }
 
@@ -30,21 +28,18 @@ const KOMBI: readonly { T1: number; f: number }[] = [200, 300, 400, 500].flatMap
 );
 
 export function generate(seed: number, _props?: Props): Task {
-  const next = zufall(seed);
   const k = KOMBI[(seed - 1) % KOMBI.length] as (typeof KOMBI)[number];
-  const potenzen = [1, 2, 3, 4].map((n) => k.f ** n);
   return {
     art: "vorhersage",
     T1: k.T1,
     T2: k.T1 * k.f,
     f: k.f,
-    optionen: mische(next, potenzen),
     richtig: leistung(k.T1 * k.f) / leistung(k.T1),
   };
 }
 
 export const check = (task: Task, answer: Answer): boolean =>
-  typeof answer === "number" && Math.abs(answer - task.richtig) < 1e-6;
+  typeof answer === "number" && Number.isFinite(answer) && Math.abs(answer - task.richtig) <= 0.01 * task.richtig;
 
 export const solution = (task: Task): Answer => task.richtig;
 
@@ -74,7 +69,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
 }
 
 export function angaben(task: Task): string {
-  return `Die Skala in K zeigt zwei Marken: vorher bei ${zahl(task.T1, 0)} K und nachher bei ${zahl(task.T2, 0)} K. Zur Wahl stehen: ${task.optionen.map((n) => `${zahl(n, 0)}-mal so viel`).join(", ")}.`;
+  return `Die Skala in K zeigt zwei Marken: vorher bei ${zahl(task.T1, 0)} K und nachher bei ${zahl(task.T2, 0)} K. Gib den Faktor als Zahl an.`;
 }
 
 export const show = (answer: Answer, _task?: Task, _props?: Props, _lang?: string): string =>
@@ -98,9 +93,8 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
 }
 
 export const about = {
-  task: "Ein Strahler wird erhitzt: Auf einer Skala in K stehen zwei Marken, vorher und nachher (Vielfache von 100 K, nachher das Doppelte oder Dreifache). Das Kind wählt aus vier Optionen, wievielmal so viel Leistung er danach abstrahlt.",
-  answer:
-    "Eine der vier Optionen wählen; danach „Prüfen“. Nach einer richtigen Antwort läuft die Erhitzung in Echtzeit.",
+  task: "Ein Strahler wird erhitzt: Auf einer Skala in K stehen zwei Marken, vorher und nachher (Vielfache von 100 K, nachher das Doppelte oder Dreifache). Das Kind gibt als Zahl an, wievielmal so viel Leistung er danach abstrahlt.",
+  answer: "Eine Zahl eingeben; danach „Prüfen“. Nach einer richtigen Antwort läuft die Erhitzung in Echtzeit.",
   correct: "Richtig ist das Verhältnis der Leistungen: Das Verhältnis der Temperaturen in K hoch vier.",
   mistakes: FEHLER.map((f) => f.text),
 };

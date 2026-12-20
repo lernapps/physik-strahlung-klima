@@ -40,10 +40,12 @@ blocks:
           zeigt etwa 14 °C und −19 °C.)
 
           **Menschengemachter Treibhauseffekt:** Der Mensch bringt durch Kohle, Öl und Gas zusätzliches CO₂ in die Luft.
-          Es stieg von etwa 280 ppm vor der Industrie auf über 420 ppm. Im Modell bringt jede Verdopplung etwa 3 K.
+          Es stieg von etwa 280 ppm vor der Industrie auf über 420 ppm. Im Modell bringt jede Verdopplung etwa 3 K. Dieser Wert ist im Modell so eingestellt, dass er zur Forschung
+          passt. Das echte Klima hat weitere Rückkopplungen, und die gemessene Gegenstrahlung ist größer als im Bild.
           Der Weltklimarat (IPCC) nennt für die echte Erde 3 K als besten Wert, wahrscheinlich zwischen 2,5 und 4 K:
-          So genau ist es nicht bekannt. Seit 1850 bis 1900 ist es im Mittel etwa 1,1 K wärmer geworden. Das Gleichgewicht
-          ist noch nicht erreicht, denn die Ozeane erwärmen sich langsam.
+          So genau ist es nicht bekannt. Im Mittel 2011 bis 2020 war es etwa 1,1 K wärmer als 1850 bis 1900, 2024 etwa 1,5 K.
+          Das Gleichgewicht ist noch nicht erreicht, denn die Ozeane erwärmen sich langsam: In Wirklichkeit dauert die
+          Anpassung Jahrzehnte bis Jahrhunderte.
       - type: table
         caption: Treibhauseffekt und Ozonloch sind verschieden
         header: [Frage, Treibhauseffekt, Ozonloch]
@@ -57,52 +59,13 @@ blocks:
           - type: text
             text: |
               Treibhausgase erzeugen keine Wärme, sie halten Wärmestrahlung zurück. Der Name kommt vom Gewächshaus. Dort
-              hält das Glas aber vor allem warme Luft fest, die Vorgänge sind nicht dieselben. Und das Ozonloch hat mit
-              dem Treibhauseffekt nichts zu tun.
+              hält das Glas aber vor allem warme Luft fest, die Vorgänge sind nicht dieselben. Das Ozonloch ist ein
+              anderes Problem: Es lässt mehr UV durch und erwärmt die Erde nicht. Nur die FCKW gehören zu beidem, denn
+              sie zerstören Ozon und sind auch Treibhausgase.
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: co2-vorhersage
-        component: BilanzAufgabe
-        props:
-          art: verdopplung
-          frage: Der CO₂-Gehalt der Luft ändert sich von „vorher“ auf „nachher“. Um wie viel Kelvin ändert sich die Temperatur der Erde im Gleichgewicht, nach dem Modell der Seite?
-        examples:
-          accepted:
-            - { answer: 3, seed: 1 }
-            - { answer: 6, seed: 2 }
-          rejected:
-            - { answer: 6, seed: 1 }
-            - { answer: 3, seed: 2 }
-      - type: single-choice
-        id: treibhaus-oder-ozon
-        text: Welche Aussage passt zum Treibhauseffekt?
-        options:
-          - text: Treibhausgase lassen die Wärmestrahlung der Erde ins All, aber halten das Sonnenlicht zurück.
-            correct: false
-            info: "Es ist umgekehrt: Das Sonnenlicht kommt durch, die Wärmestrahlung der Erde wird zurückgehalten."
-          - text: Treibhausgase erzeugen selbst Wärme, sobald die Sonne sie bescheint, wie ein Heizkörper.
-            correct: false
-            info: Treibhausgase erzeugen keine Wärme. Sie halten Wärmestrahlung der Erde zurück.
-          - text: Ein Loch in der Ozonschicht lässt zu viel Sonnenwärme auf die Erde und erwärmt sie.
-            correct: false
-            info: Das Ozonloch lässt mehr UV-Strahlung durch, das ist etwas anderes als der Treibhauseffekt. Es erwärmt die Erde nicht.
-          - text: Treibhausgase halten einen Teil der Wärmestrahlung zurück, die von der Erde ins All geht.
-            correct: true
-            info: Dadurch muss der Boden wärmer werden, bis er genug abgibt.
-        explanation: Treibhauseffekt und Ozonloch haben verschiedene Ursachen und betreffen verschiedene Strahlung.
-      - type: ordering
-        id: kette-co2
-        text: Ordne die Kette der Folgen, wenn der CO₂-Gehalt steigt.
-        items:
-          - "Der CO₂-Gehalt der Luft steigt."
-          - "Die Luft hält mehr Wärmestrahlung der Erde zurück."
-          - "Die Gegenstrahlung zum Boden wird größer."
-          - "Die Erdoberfläche wird wärmer."
-          - "Die Erde strahlt mehr ab, bis ein neues Gleichgewicht erreicht ist."
-        explanation: Mehr Treibhausgas heißt mehr Gegenstrahlung. Der Boden wird wärmer, bis er genug abstrahlt.
       - type: multiple-choice
         id: natuerlich-menschengemacht
         text: Welche Aussagen stimmen?
@@ -120,6 +83,33 @@ blocks:
             correct: true
             info: Der CO₂-Gehalt ist von etwa 280 ppm auf über 420 ppm gestiegen.
         explanation: Natürlicher und menschengemachter Treibhauseffekt wirken auf dieselbe Weise, nur ist der zweite zusätzlich.
+      - type: ordering
+        id: kette-co2
+        text: Ordne die Kette der Folgen, wenn der CO₂-Gehalt steigt.
+        items:
+          - "Der CO₂-Gehalt der Luft steigt."
+          - "Die Luft hält mehr Wärmestrahlung der Erde zurück."
+          - "Die Gegenstrahlung zum Boden wird größer."
+          - "Die Erdoberfläche wird wärmer."
+          - "Die Erde strahlt mehr ab, bis ein neues Gleichgewicht erreicht ist."
+        explanation: Mehr Treibhausgas heißt mehr Gegenstrahlung. Der Boden wird wärmer, bis er genug abstrahlt.
+      - type: single-choice
+        id: treibhaus-oder-ozon
+        text: Welche Aussage passt zum Treibhauseffekt?
+        options:
+          - text: Treibhausgase lassen die Wärmestrahlung der Erde ins All, aber halten das Sonnenlicht zurück.
+            correct: false
+            info: "Es ist umgekehrt: Das Sonnenlicht kommt durch, die Wärmestrahlung der Erde wird zurückgehalten."
+          - text: Treibhausgase erzeugen selbst Wärme, sobald die Sonne sie bescheint, wie ein Heizkörper.
+            correct: false
+            info: Treibhausgase erzeugen keine Wärme. Sie halten Wärmestrahlung der Erde zurück.
+          - text: Ein Loch in der Ozonschicht lässt zu viel Sonnenwärme auf die Erde und erwärmt sie.
+            correct: false
+            info: Das Ozonloch lässt mehr UV-Strahlung durch, das ist etwas anderes als der Treibhauseffekt. Es erwärmt die Erde nicht.
+          - text: Treibhausgase halten einen Teil der Wärmestrahlung zurück, die von der Erde ins All geht.
+            correct: true
+            info: Dadurch muss der Boden wärmer werden, bis er genug abgibt.
+        explanation: Treibhauseffekt und Ozonloch haben verschiedene Ursachen und betreffen verschiedene Strahlung.
       - type: single-choice
         id: spanne-sensitivitaet
         text: Der IPCC gibt für eine Verdopplung des CO₂-Gehalts 3 K an, wahrscheinlich zwischen 2,5 und 4 K. Was bedeutet das?
@@ -129,7 +119,7 @@ blocks:
             info: Die Zahlen geben die Erwärmung je Verdopplung an, nicht die Zahl der Verdopplungen.
           - text: Die Forschung weiß dazu nichts Sicheres, deshalb kann man nichts sagen.
             correct: false
-            info: Die Forschung kennt die Richtung und eine Spanne sicher. Nur der genaue Wert ist unsicher.
+            info: Die Forschung kennt die Richtung sicher und die Spanne mit hoher Wahrscheinlichkeit. Nur der genaue Wert ist unsicher.
           - text: Der Wert ist nicht genau bekannt, er liegt wahrscheinlich in der Spanne.
             correct: true
             info: Die Spanne zeigt die Unsicherheit der Forschung. Auch 2,5 K sind eine deutliche Erwärmung.
@@ -137,3 +127,16 @@ blocks:
             correct: false
             info: Es ist kein Messfehler, sondern eine Unsicherheit, weil das Klima viele Rückkopplungen hat.
         explanation: Eine Spanne sagt, wie sicher ein Wert ist. Eine kleine Unsicherheit nimmt nicht die Aussage weg.
+      - type: vue-component
+        id: co2-vorhersage
+        component: BilanzAufgabe
+        props:
+          art: verdopplung
+          frage: Der CO₂-Gehalt der Luft ändert sich von „vorher“ auf „nachher“. Um wie viel Kelvin ändert sich die Temperatur der Erde im Gleichgewicht, nach dem Modell der Seite?
+        examples:
+          accepted:
+            - { answer: 3, seed: 1 }
+            - { answer: 6, seed: 2 }
+          rejected:
+            - { answer: 6, seed: 1 }
+            - { answer: 3, seed: 2 }

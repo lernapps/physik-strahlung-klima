@@ -49,3 +49,55 @@ Bleibt, mit Begründung:
 - Die Lösungen stehen im ausgelieferten HTML in versteckten Elementen (für den Tutor); gehört zur Laufzeit des Explainers.
 - Die Nummer „Aufgabe Nr.“ beginnt bei einer zufälligen Zahl; Laufzeit.
 - Sensor-Aufgabe: „keiner der vier“ ist die richtige Antwort in drei von acht Fällen. Wer die Tabelle der Seite nicht kennt, kann sie durch Ausschließen erraten; die Seite sagt aber erst in der Erklärung, dass Mikrowellen keinen der vier Sensoren treffen.
+
+## Runde 3: Kapitel 2, vier Seiten (Rohbericht `/tmp/laientest-bericht-3.md`)
+
+Der Prüfer sah vor der Wertung einmal mehrere zufällige Aufgaben der Seite „Wärmestrahlung“; gewertet wurden nur Läufe mit festem Startwert.
+
+Ergebnis je Komponente (richtig ohne Raten): Strahler-Vorhersage 0 von 5, Kelvin-Vergleich 0 von 5, CO₂-Änderung in K 0 von 5, Kugel 0 von 5. Das sind die Aufgaben, die nur die Seite lehrt. Funde, mit Maßnahme:
+
+| Fund | Maßnahme |
+|---|---|
+| Seite 2, Zeichnung „Sonne, zurück, Erde“: 5 von 5 durch Abziehen und Vergleichen. | Der Pfeil „zurück“ trägt jetzt das Rückstrahlvermögen (Albedo 0,30) statt der Zahl in W/m². Wer die Aufnahme bestimmen will, braucht die Regel „aufgenommen = Sonne mal (1 − Albedo)“. |
+| Seite 2, „Aufnahme in W/m²“ (Prozentrechnung) und „Schnee gegen Wald“ (Alltag). | Beide ersetzt: Zwei Flächen mit verschiedenem Rückstrahlvermögen **und** verschiedener Einstrahlung (welche nimmt mehr auf? Der naive Löser „kleinere Albedo“ liegt immer falsch) und „Eisfläche schmilzt: wievielmal so viel Aufnahme?“ (Verhältnis von 1 − a; der naive Löser teilt die Albedos). |
+| Seite 2, „Rückstrahlvermögen vorher/nachher“: Richtung aus dem Alltag („hell = kalt“), absurde Optionen. | Fünf Optionen: richtige Richtung mit richtigem Grund, richtige Richtung mit verdrehtem Grund („gibt mehr ab, als sie aufnimmt“), falsche Richtung, „gleich“, „endlos“. Die Richtung allein löst die Aufgabe nicht mehr. |
+| Seite 2, Ordnen Eisfläche; Seite 3 Spanne; Seite 4 Spanne, Zuordnen, Ordnen: lösbar nach Wortlaut der Optionen. | Zuordnen und Ordnen sind neu: Rechte Seiten ohne Stichwort der linken, Ordnen am Beispiel Dauerfrostboden, das die Seite nicht beschreibt (Übertragen statt Wiedergeben). Die Aufgaben zur Spanne (Seite 3 und 4) bleiben: Sie prüfen, ob man eine Unsicherheit richtig liest, das verlangt der Auftrag; sie sind mit Sprachverständnis lösbar. Ebenso Seite 2 „Ordnen Eisfläche“ (die Kette ist die Begründung, die die Seite lehrt; man kann sie logisch erschließen). |
+| Seite 3 „Welche Aussage passt zum Treibhauseffekt?“: einzige Option ohne FCKW oder Ozonloch. | Alle vier Optionen sind jetzt Aussagen über Strahlung; das Ozonloch kommt nur in einer vor. |
+| Seite 1 Eiswürfel: absurde Optionen („nur über 100 °C“). | Echte Fehlvorstellungen: „strahlt nichts ab, nimmt nur Wärme auf“, „strahlt erst beim Schmelzen“, „strahlt Kälte ab“. |
+| Wörter vor der Erklärung: „logarithmisch“, „Leistung je m²“, „ppm“, „Wärme-Infrarot“, Titel verrät die Regel. | „Zehnerschritte“ statt „logarithmisch“; „Leistung je m²“ erklärt; „ppm“ erklärt; „Wärme-Infrarot“ benannt; Abschnittstitel „Strahlung und Temperatur“. |
+| Ein ● oben links in den Zeichnungen der Strahlungsbilanz ohne Erklärung. | Entfernt. |
+| „Runden“ nicht in der Zeichnung; die Seite nennt nur „Runden zu je 2 s“. | Der Text sagt „sechs Runden zu je 2 s (zusammen 12 s)“; unter der Zeichnung steht „Runde n von 6“. |
+| Tabelle Treibhauseffekt/Ozonloch bei 360 px 18 px abgeschnitten. | Kürzere Zellen. |
+| „vorher“ und Achsentitel berühren sich bei 1280 px. | Achsentitel stehen unter der Skala. |
+| Rückmeldung nennt die falsche Aussage der Mehrfachwahl wörtlich. | Bleibt: Die Laufzeit zeigt nach einer falschen Antwort die Erklärung jeder Option. |
+
+Echtzeit (laut Prüfer gemessen): Strahler etwa 4 s, Strahlungsbilanz etwa 12 s (6 Runden zu 2 s), Kugel rollt über etwa 12 s bei drei Stellungen im Abstand von 6 s; das Bild bleibt am Ende stehen.
+
+## Fachprüfung (Rohbericht `/tmp/fachpruefung-bericht.md`)
+
+Prüferin: Sub-Agent in der Rolle einer Physiklehrerin der Klassen 9 und 10, mit der Prüfliste des Auftrags (Mobilfunk mit BfS, Kippelemente mit Armstrong McKay 2022 und IPCC AR6, Treibhauseffekt gegen Ozonloch). Sie hat die Quellen geöffnet (das PDF von Armstrong McKay, den IPCC-Summary, die BfS-Seiten). **Bestätigt:** alle fünf Zeilen der Kippelemente-Tabelle, 3 K Klimasensitivität (2,5 bis 4 K), 1,1 K Erwärmung 2011 bis 2020, SAR-Grenzwert 2 W/kg und die Erwärmung als gesicherte Wirkung beim BfS, das Verhältnis „rund zehn Milliarden“ (8,5·10⁹), alle Rechnungen von Wärmestrahler und Strahlungsbilanz.
+
+Funde und Maßnahmen:
+
+| Fund | Maßnahme |
+|---|---|
+| „Eis auf dem Meer“ ist kein Kippelement (Armstrong McKay führt das Sommer-Meereis wegen der fehlenden Schwelle nicht). | Zuordnung nennt jetzt die Westantarktis; der Text sagt, dass Meereis die Rückkopplung hat, aber kein Kippelement ist. |
+| „Das Ozonloch hat mit dem Treibhauseffekt nichts zu tun“: FCKW sind selbst starke Treibhausgase. | „Anderes Problem: mehr UV, erwärmt die Erde nicht. Nur die FCKW gehören zu beidem.“ |
+| 3 K je Verdopplung sind im Modell eingestellt, nicht berechnet; Gegenstrahlung im Bild kleiner als gemessen. | Ein Satz: im Modell eingestellt, das echte Klima hat weitere Rückkopplungen, die gemessene Gegenstrahlung ist größer. |
+| 12 Sekunden bis zum Gleichgewicht ohne Abgrenzung zu Jahrzehnten bis Jahrhunderten. | Text und Zeichnung: „Eine Runde ist ein Rechenschritt, kein Jahr.“ |
+| „Heute 1,1 K“ ist der Wert für 2011 bis 2020; 2024 etwa 1,5 K; Zusammenhang mit der Tabelle fehlte. | Beide Werte mit Jahr; der Text sagt, dass Grönland, Korallenriffe und Westantarktis schon in der Spanne liegen. |
+| „Wärmestrahlung“ in zwei Bedeutungen (Bereich gegen Strahlung jedes Körpers). | Sensoren-Seite: „Wärme-Infrarot“ ist der Bereich, „Wärmestrahlung“ die Strahlung, die jeder Körper wegen seiner Temperatur abgibt. |
+| Handykamera zeigt die Fernbedienung nicht bei jedem Handy. | „bei vielen Handys, oft nur die Selfie-Kamera“. |
+| Dauer-Hinweis im Ben-Beispiel; Mobilfunk-Wellenlängen 10 bis 40 cm; Röntgen „schädigt“; Atlantikströmung ohne Selbstverstärkung; IPCC zur Atlantikströmung; Langzeit, Kinder und IARC fehlten. | „8 bis 40 cm“; „kann Zellen schädigen“; Salz-Rückkopplung im Zuordnungssatz; IPCC-Aussage zur Atlantikströmung; Absatz zu Langzeit, Kindern, IARC 2011 und „keine weiteren Maßnahmen nötig, Vorsorge ist ein Zusatz“. |
+| Wärmestrahler-Aufgabe: die richtige Option war immer die größte Zahl. | Die Aufgabe hat jetzt ein Zahlenfeld; sie heißt „Zusatz für Schnelle“, denn die 16-fache Leistung geht über den Baustein hinaus. |
+| Kelvin-Vergleich: „Körper B“ war nie richtig. | Fünf Paare mit „Körper B“ ergänzt; je Paar eine eigene Fehlantwort. |
+| Schmelzen: Albedo des Schmelzwassers 0,4 bis 0,6 unrealistisch. | Neu 0,1 bis 0,3; Einheiten-Aufgabe nutzt Wärmestrahlung bei 8 bis 14 µm. |
+| Unechte Distraktoren („ursache“ bei der Albedo); Rückmeldung der Sensor-Aufgabe nannte den Bereich und passte nicht zu Radar und WLAN. | „ursache“ entfernt; Rückmeldung nennt den Weg und passt zur Quelle. |
+| Schwierigkeit stieg nicht (die schwerste Aufgabe stand vorn). | Auf allen acht Seiten sind die Aufgaben von leicht nach schwer geordnet. |
+
+Bleibt, mit Begründung:
+
+- **16-fache Leistung bei doppelter Temperatur in K (Seite Wärmestrahlung):** Die Prüferin sieht das über dem Baustein. Es bleibt als gekennzeichnete Zusatzaufgabe, weil der Auftrag „Temperatur gegen abgestrahlte Leistung“ ausdrücklich nennt; der Kern der Seite ist „heißer: mehr Leistung, kürzere Welle“.
+- **Frage Handy neben dem Kopfkissen** nennt das BfS nicht als Fall; das Urteil folgt aus den BfS-Aussagen zu Abstand und Vorsorge. Die Aufgabe prüft das Urteilen mit Belegen und steht als letzte der Seite.
+- **Ungeprüft laut Prüferin:** DIN-5031-Grenzen des Infrarots, Emissionsgrade, einzelne Albedo-Werte, der Ozon-Zeitverlauf. Alle Zahlen in `Strahlung.ts` sind gerundete Lehrbuchwerte.
+- **`energie-ablesen` auf der Mobilfunk-Seite** nutzt zufällige Zehnerstriche statt Handy gegen Röntgen. Sie prüft den Faktor „je Strich zehnmal“; der Vergleich Handy gegen Röntgen steht in Tabelle und Text.

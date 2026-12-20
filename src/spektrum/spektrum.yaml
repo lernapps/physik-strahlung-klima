@@ -63,6 +63,28 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: spektrum-aussagen
+        text: Welche Aussagen stimmen?
+        options:
+          - text: Sichtbares Licht liegt zwischen Ultraviolett und nahem Infrarot.
+            correct: true
+            info: Auf der Leiste liegt das Fenster des Auges zwischen diesen beiden Bereichen.
+          - text: Mikrowellen haben kürzere Wellen als Röntgenstrahlung.
+            correct: false
+            info: Mikrowellen sind viel länger. Röntgenstrahlung steht fast ganz oben.
+          - text: Ein Teilchen Ultraviolett trägt mehr Energie als ein Teilchen Infrarot.
+            correct: true
+            info: Ultraviolett hat die kürzere Welle und damit mehr Energie je Teilchen.
+          - text: Die Grenzen zwischen den Bereichen sind Absprachen.
+            correct: true
+            info: Ein Bereich geht ohne Sprung in den nächsten über.
+        explanation: Das Spektrum ist ein Band von Wellenlängen, das die Physik in benannte Bereiche teilt.
+      - type: ordering
+        id: bereiche-ordnen
+        text: Ordne die Bereiche nach der Wellenlänge, die kürzeste zuerst.
+        items: [Röntgen, Ultraviolett, sichtbares Licht, nahes Infrarot, Mikrowellen]
+        explanation: Auf der Leiste stehen oben die kurzen Wellen. Von Röntgen bis zu den Mikrowellen werden sie immer länger.
       - type: vue-component
         id: quellen-ordnen
         component: SpektrumAufgabe
@@ -93,11 +115,6 @@ blocks:
         hint: "Halb so lang heißt doppelte Energie. Welcher Bruch der beiden Längen passt dazu?"
         steps:
           - 'B ist kürzer als A, trägt also mehr Energie je Teilchen. Der Faktor ist das Verhältnis der Wellenlängen: $\frac{{{p.a}}}{{{p.b}}} = {{answer}}$.'
-      - type: ordering
-        id: bereiche-ordnen
-        text: Ordne die Bereiche nach der Wellenlänge, die kürzeste zuerst.
-        items: [Röntgen, Ultraviolett, sichtbares Licht, nahes Infrarot, Mikrowellen]
-        explanation: Auf der Leiste stehen oben die kurzen Wellen. Von Röntgen bis zu den Mikrowellen werden sie immer länger.
       - type: single-choice
         id: tempo-strahlung
         text: Eine Röntgenwelle und eine Radiowelle laufen durch den luftleeren Raum. Was stimmt?
@@ -115,20 +132,3 @@ blocks:
             correct: false
             info: Kurze Wellen laufen nicht langsamer. Alle Wellen laufen gleich schnell.
         explanation: Wellenlänge und Energie je Teilchen ändern sich von Bereich zu Bereich, das Tempo nicht.
-      - type: multiple-choice
-        id: spektrum-aussagen
-        text: Welche Aussagen stimmen?
-        options:
-          - text: Sichtbares Licht liegt zwischen Ultraviolett und nahem Infrarot.
-            correct: true
-            info: Auf der Leiste liegt das Fenster des Auges zwischen diesen beiden Bereichen.
-          - text: Mikrowellen haben kürzere Wellen als Röntgenstrahlung.
-            correct: false
-            info: Mikrowellen sind viel länger. Röntgenstrahlung steht fast ganz oben.
-          - text: Ein Teilchen Ultraviolett trägt mehr Energie als ein Teilchen Infrarot.
-            correct: true
-            info: Ultraviolett hat die kürzere Welle und damit mehr Energie je Teilchen.
-          - text: Die Grenzen zwischen den Bereichen sind Absprachen.
-            correct: true
-            info: Ein Bereich geht ohne Sprung in den nächsten über.
-        explanation: Das Spektrum ist ein Band von Wellenlängen, das die Physik in benannte Bereiche teilt.

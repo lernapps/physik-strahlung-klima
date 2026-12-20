@@ -315,18 +315,19 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
   switch (task.art) {
     case "sensor": {
       const quelle = task.marken[0]?.name ?? "";
-      const band = String(task.daten["band"]);
+      const band = bandVon(task.marken[0]?.lambda ?? 1).id;
+      const infrarot = band === "nahir" || band === "waerme";
       if (answer === KEINER)
         return task.daten["quelle"] === "eiswuerfel"
-          ? "Auch ein kalter Körper strahlt: Jeder Körper gibt Wärmestrahlung ab. Vergleiche den Bereich der Quelle mit den Bereichen der vier Sensoren."
+          ? "Überlege, was jeder Körper abgibt, auch ein kalter, und in welchem Bereich das liegt. Vergleiche diesen Bereich mit den Bereichen der vier Sensoren."
           : `Du glaubst, dass die Quelle „${quelle}“ in keinem der Bereiche der Sensoren liegt. Prüfe das: Vergleiche den Bereich der Quelle mit den Bereichen der vier Sensoren in der Tabelle der Seite.`;
       const s = SENSOREN.find((x) => x.id === answer);
       if (s === undefined) return "Wähle einen Sensor oder „keiner der vier“.";
-      if (answer === "waermebild")
-        return `Die Wärmebildkamera erfasst nur den äußeren Teil des Infrarots, die Wärmestrahlung. Die Quelle liegt im Bereich „${band}“. Infrarot ist nicht gleich Wärmestrahlung: Der Bereich ist breit.`;
-      if (answer === "handykamera")
-        return `Die Handykamera erfasst Licht und das nahe Infrarot direkt neben dem Licht, aber nicht die Wärmestrahlung weiter außen. Die Quelle liegt im Bereich „${band}“. Vergleiche, wo dieser Bereich auf der Leiste liegt.`;
-      return `Der Sensor „${s.name}“ erfasst den Bereich „${band}“ nicht. Vergleiche den Bereich der Quelle mit dem des Sensors.`;
+      if (infrarot && answer === "waermebild")
+        return "Die Wärmebildkamera erfasst nur den äußeren Teil des Infrarots, das Wärme-Infrarot. Infrarot ist ein breiter Bereich: Nicht jede Infrarot-Quelle liegt im äußeren Teil. Vergleiche, wo die Quelle auf der Leiste steht.";
+      if (infrarot && answer === "handykamera")
+        return "Die Handykamera erfasst Licht und das nahe Infrarot direkt neben dem Licht, aber nicht das Wärme-Infrarot weiter außen. Vergleiche, wo die Quelle auf der Leiste steht.";
+      return `Der Sensor „${s.name}“ erfasst den Bereich der Quelle nicht. Vergleiche den Bereich der Quelle auf der Leiste mit den Bereichen der Sensoren in der Tabelle der Seite.`;
     }
     case "messen": {
       if (typeof answer === "number" && nahAn(answer, rund(num(task, "l") / 2, 3)))

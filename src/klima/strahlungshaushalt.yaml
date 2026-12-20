@@ -60,6 +60,16 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: ordering
+        id: ausgleich-schritte
+        text: Die Albedo einer Eisfläche sinkt, weil das Eis schmilzt. Ordne die Schritte, die danach folgen.
+        items:
+          - "Das Rückstrahlvermögen sinkt."
+          - "Die Erde nimmt mehr Strahlung auf, als sie abgibt."
+          - "Die Erde wird wärmer."
+          - "Die Erde strahlt mehr Wärme ab."
+          - "Aufnahme und Abgabe sind wieder gleich."
+        explanation: Die Erde gleicht Aufnahme und Abgabe aus. Wird sie wärmer, gibt sie mehr ab, bis beides wieder gleich ist.
       - type: vue-component
         id: bilanz-lesen
         component: BilanzAufgabe
@@ -73,18 +83,6 @@ blocks:
           rejected:
             - { answer: steigt, seed: 1 }
             - { answer: gleich, seed: 2 }
-      - type: vue-component
-        id: albedo-vorhersage
-        component: BilanzAufgabe
-        props:
-          art: albedo
-          frage: Das Rückstrahlvermögen ändert sich von „vorher“ auf „nachher“. Die Sonne strahlt gleich stark. Was passiert mit der Erde?
-        examples:
-          accepted:
-            - { answer: richtig, seed: 1 }
-          rejected:
-            - { answer: umgekehrt, seed: 1 }
-            - { answer: gleich, seed: 1 }
       - type: generated
         id: flaechen-vergleich
         given:
@@ -100,16 +98,6 @@ blocks:
         hint: "Wie viel Prozent bleiben bei jeder Fläche, und wie viele W/m² sind das?"
         steps:
           - "Aufgenommen wird Strahlung mal (1 minus Albedo): A nimmt {{p.eA}} · (1 − {{p.aA}}) auf, B nimmt {{p.eB}} · (1 − {{p.aB}}) auf. Die größere Zahl gewinnt."
-      - type: ordering
-        id: ausgleich-schritte
-        text: Die Albedo einer Eisfläche sinkt, weil das Eis schmilzt. Ordne die Schritte, die danach folgen.
-        items:
-          - "Das Rückstrahlvermögen sinkt."
-          - "Die Erde nimmt mehr Strahlung auf, als sie abgibt."
-          - "Die Erde wird wärmer."
-          - "Die Erde strahlt mehr Wärme ab."
-          - "Aufnahme und Abgabe sind wieder gleich."
-        explanation: Die Erde gleicht Aufnahme und Abgabe aus. Wird sie wärmer, gibt sie mehr ab, bis beides wieder gleich ist.
       - type: generated
         id: schmelzen-aufnahme
         given:
@@ -125,3 +113,15 @@ blocks:
         hint: "Wie viel Prozent der Strahlung werden vorher aufgenommen, wie viel nachher?"
         steps:
           - "Vorher werden 1 − {{p.a1}} aufgenommen, nachher 1 − {{p.a2}}. Das Verhältnis ist der Faktor: {{answer}}."
+      - type: vue-component
+        id: albedo-vorhersage
+        component: BilanzAufgabe
+        props:
+          art: albedo
+          frage: Das Rückstrahlvermögen ändert sich von „vorher“ auf „nachher“. Die Sonne strahlt gleich stark. Was passiert mit der Erde?
+        examples:
+          accepted:
+            - { answer: richtig, seed: 1 }
+          rejected:
+            - { answer: umgekehrt, seed: 1 }
+            - { answer: gleich, seed: 1 }

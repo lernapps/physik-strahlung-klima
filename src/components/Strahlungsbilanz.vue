@@ -177,7 +177,8 @@ const beschreibung = computed(
       <strong>{{ zahl(f.allAus, 0) }}</strong> W/m² ab. Temperatur: <strong>{{ zahl(celsius, 1) }} °C</strong>.
     </p>
     <p v-if="laeuft" class="rand">
-      Runde {{ runde }} von {{ RUNDEN }}, jede Runde dauert 2 s. Die Erde nähert sich dem Gleichgewicht.
+      Runde {{ runde }} von {{ RUNDEN }}, jede Runde dauert 2 s. Eine Runde ist ein Rechenschritt, kein Jahr: In
+      Wirklichkeit dauert die Anpassung Jahrzehnte bis Jahrhunderte.
     </p>
     <dl v-if="!ohneWerte" class="legende">
       <div>
@@ -186,7 +187,7 @@ const beschreibung = computed(
       </div>
       <div>
         <dt>zurück</dt>
-        <dd>der Teil, den Wolken, Eis und Land zurückwerfen</dd>
+        <dd>der Teil, den Wolken, Eis und Land zurückwerfen (die Albedo von heute)</dd>
       </div>
       <div v-if="!luft">
         <dt>Erde</dt>

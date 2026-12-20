@@ -31,8 +31,6 @@ test("die Lösung besteht, die falsche Antwort fällt durch, jede Aufgabe steht 
     expect(check(task, solution(task))).toBe(true);
     expect(check(task, wrong(task))).toBe(false);
     expect(check(task, Number.NaN)).toBe(false);
-    expect(task.optionen).toContain(task.richtig);
-    expect(new Set(task.optionen).size).toBe(4);
     expect(task.T2).toBeLessThanOrEqual(1500);
   }
 });
@@ -76,5 +74,5 @@ test("die Anzeige rendert die Skala in K mit beiden Marken, Optionen ohne die L�
   expect(html).toContain("nachher");
   expect(html).toContain("Temperatur in K");
   expect(html).not.toContain("Die Skala der Leistung");
-  expect((html.match(/type="radio"/g) ?? []).length).toBe(4);
+  expect(html).toContain('inputmode="decimal"');
 });

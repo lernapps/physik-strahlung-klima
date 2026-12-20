@@ -6,7 +6,8 @@
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Waermestrahler from "./Waermestrahler.vue";
 import { check, generate } from "./WaermeAufgabe.ts";
-import { LAUF_MS, laufT, paarPlaetze, zahl } from "./Strahlung.ts";
+import { liesZahl } from "./SpektrumAufgabe.ts";
+import { LAUF_MS, laufT, paarPlaetze } from "./Strahlung.ts";
 
 const props = defineProps<{
   art: "vorhersage";
@@ -21,6 +22,7 @@ const emit = defineEmits<{ answer: [number | undefined] }>();
 
 const task = computed(() => generate(props.seed, props));
 const gewaehlt = ref<number | undefined>(undefined);
+const text = ref("");
 const tAnim = ref<number | undefined>(undefined);
 let uhr: ReturnType<typeof setInterval> | undefined;
 let ruhig = false;
@@ -33,15 +35,17 @@ onMounted(() => {
 });
 onBeforeUnmount(stoppen);
 
-function waehle(n: number): void {
-  gewaehlt.value = n;
-  emit("answer", n);
+function eingabe(e: Event): void {
+  text.value = (e.target as HTMLInputElement).value;
+  gewaehlt.value = liesZahl(text.value);
+  emit("answer", gewaehlt.value);
 }
 watch(
   () => props.seed,
   () => {
     stoppen();
     gewaehlt.value = undefined;
+    text.value = "";
     tAnim.value = undefined;
   },
 );
@@ -101,20 +105,10 @@ const plaetze = computed(() => paarPlaetze(px(task.value.T1), px(task.value.T2),
       </text>
     </svg>
 
-    <fieldset class="optionen">
-      <legend>Wievielmal so viel Leistung?</legend>
-      <label v-for="n in task.optionen" :key="n" class="option">
-        <input
-          type="radio"
-          name="leistung"
-          :value="n"
-          :checked="gewaehlt === n"
-          :disabled="checked"
-          @change="waehle(n)"
-        />
-        <span>{{ zahl(n, 0) }}-mal so viel</span>
-      </label>
-    </fieldset>
+    <label class="zahl">
+      <span>Deine Antwort (mal so viel)</span>
+      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="checked" @input="eingabe" />
+    </label>
 
     <Waermestrahler
       v-if="tAnim !== undefined"
@@ -162,7 +156,15 @@ const plaetze = computed(() => paarPlaetze(px(task.value.T1), px(task.value.T2),
   stroke: currentColor;
   stroke-width: 2;
 }
-.optionen {
+.zahl {
+  display: grid;
+  gap: 0.25rem;
+  max-width: 16rem;
+}
+.zahl input {
+  min-height: 2.75rem;
+}
+.optionen-alt {
   display: grid;
   gap: 0.375rem;
   border: 1px solid var(--page-border);

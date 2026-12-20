@@ -96,7 +96,6 @@ function albedoOptionen(waermer: boolean): Option[] {
     { id: "umgekehrt", text: `${y}: Die Erde nimmt ${weniger} auf, als sie abgibt, bis beides wieder gleich ist.` },
     { id: "gleich", text: "Gleich: Die Sonne strahlt gleich stark, darum bleibt die Temperatur gleich." },
     { id: "endlos", text: `${x}: Die Erde bleibt im Ungleichgewicht, die Temperatur ändert sich immer weiter.` },
-    { id: "ursache", text: `${x}: Die Erde gibt ${mehr} ab, als sie aufnimmt, bis beides wieder gleich ist.` },
   ];
 }
 
@@ -189,11 +188,6 @@ const FEHLER: Fehler[] = [
     text: "Gemeint, eine hellere Fläche nehme mehr Sonne auf, und umgekehrt.",
     antwort: () => "umgekehrt",
   },
-  {
-    art: "albedo",
-    text: "Ursache und Wirkung vertauscht: Die Erde wird nicht wärmer, weil sie mehr abgibt, sondern gibt mehr ab, weil sie wärmer wird.",
-    antwort: () => "ursache",
-  },
   { art: "albedo", text: "Gemeint, die Sonne sei gleich, also bleibe die Temperatur gleich.", antwort: () => "gleich" },
   {
     art: "albedo",
@@ -242,8 +236,6 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
           ? "Du hast vielleicht nur die Abgabe beachtet. Entscheidend ist der Unterschied: Wie viel nimmt die Erde auf (der Rest nach dem Zurückwerfen), und wie viel gibt sie ab? Vergleiche beide Zahlen."
           : "Rechne nach: Wie viel nimmt die Erde nach dem Zurückwerfen auf, und wie viel gibt sie ab? Nur wenn beide Zahlen gleich sind, bleibt die Temperatur gleich.";
     case "albedo":
-      if (answer === "ursache")
-        return "Aufnahme und Abgabe sind Ursache und Folge: Zuerst ändert sich, wie viel die Erde aufnimmt, dann wird sie wärmer oder kälter, und erst danach ändert sich, wie viel sie abgibt. Prüfe, welche Größe sich zuerst ändert.";
       return answer === "umgekehrt"
         ? "Das Rückstrahlvermögen sagt, wie viel zurückgeworfen wird, nicht wie viel aufgenommen wird. Aufgenommen wird der Rest. Lies an der Skala ab, ob die Albedo steigt oder sinkt."
         : answer === "gleich"

@@ -52,8 +52,8 @@ Mobilfunk und Röntgen im Vergleich:
 - Vergleich | Mobilfunk | Röntgen
 - Wellenlänge | 8 bis 40 cm | etwa 0,02 nm
 - Energie je Teilchen | sehr klein | rund 10 Mrd.-mal größer
-- Nutzen | telefonieren, Daten senden | Knochen und Zähne sichtbar
-- Wirkung auf den Körper | wärmt Gewebe | energiereich, kann Zellen schädigen
+- Nutzen | Telefon, Daten | Knochen, Zähne sichtbar
+- Wirkung | wärmt Gewebe | kann Zellen schädigen
 
 ### Was die Quellen sagen
 
@@ -62,8 +62,9 @@ ein wenig. Diese Wirkung ist nach dem Bundesamt für Strahlenschutz (BfS) gut be
 **SAR-Wert** in W/kg: Er sagt, wie viel Leistung je kg Gewebe aufgenommen wird. Für Handys gilt der Grenzwert
 2 W/kg. Nach heutigem Stand schützen die Grenzwerte vor den nachgewiesenen Wirkungen. Das BfS nennt auch
 Unsicherheiten in der Bewertung und empfiehlt Vorsorge, zum Beispiel ein Headset beim Telefonieren: Das Handy
-liegt dann nicht am Kopf, und der Kopf nimmt weniger davon auf. Offen sind vor allem Langzeitwirkungen und die
-Frage, ob Kinder empfindlicher sind. Die Krebsforschungsagentur der WHO stufte Handystrahlung 2011 als
+liegt dann nicht am Kopf, und der Kopf nimmt weniger davon auf. Auch Abstand hilft: Je weiter das Handy weg
+ist, desto weniger nimmt der Körper auf. Offen sind vor allem Langzeitwirkungen und die
+Frage, ob Kinder empfindlicher sind. Die Krebsforschungsagentur der Weltgesundheitsorganisation (WHO) stufte Handystrahlung 2011 als
 „möglicherweise krebserregend“ ein, weil die Hinweise begrenzt sind; nachgewiesen ist es nicht. Aus Sicht des
 Strahlenschutzes sind keine weiteren Maßnahmen nötig, Vorsorge ist ein Zusatz.
 Ein Teilchen der Handystrahlung trägt rund zehn Milliarden mal weniger Energie als ein Röntgenteilchen: Es

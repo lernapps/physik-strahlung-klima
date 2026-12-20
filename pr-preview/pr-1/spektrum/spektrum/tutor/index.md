@@ -46,9 +46,9 @@ Das elektromagnetische Spektrum nach der Wellenlänge ordnen und sagen, welche S
 Nach dieser Seite kannst du das Spektrum der Strahlung nach der Wellenlänge ordnen. Du kennst die Skala der
 Leiste und weißt, dass jeder Strich der Faktor 10 ist. Hier stehen alle Bereiche und einige Geräte auf der
 Skala. Stelle den Regler in die Nähe eines Geräts und lies Bereich und Wellenlänge ab. Oben auf der Leiste
-steht die Strahlung mit viel Energie je Teilchen. Was das heißt, steht unter der Leiste.
+steht die Strahlung mit viel Energie je Teilchen. Was das heißt, steht im nächsten Abschnitt.
 
-Interaktiv: Die Skala der Wellenlänge von 1 pm bis 1 km, kurze Wellen oben. Röntgen (Zahnarzt) liegt bei 20 pm, die Sonnenbrand-UV bei 300 nm, das Sonnenlicht bei 500 nm, die TV-Fernbedienung bei 940 nm, der Mensch bei 9,4 µm, das Autoradar bei 4 mm, das Handy bei 17 cm und der UKW-Radiosender bei 3 m.
+Interaktiv: Die Skala der Wellenlänge von 1 pm bis 1 km, kurze Wellen oben. Röntgen (Zahnarzt) liegt bei 20 pm, die Sonnenbrand-UV bei 300 nm, das Sonnenlicht bei 500 nm, die TV-Fernbedienung bei 940 nm, der Mensch bei 9,4 µm, das Autoradar bei 4 mm, der Mikrowellenherd bei 12 cm, das Handy bei 17 cm und der UKW-Radiosender bei 3 m.
 
 ### Von Gamma bis Radio
 
@@ -60,7 +60,7 @@ Die Bereiche von kurzen zu langen Wellen:
 - sichtbar (Licht) | 380 bis 780 nm
 - nahes Infrarot (Fernbedienung) | 0,78 bis 1,4 µm
 - Wärme-Infrarot (Körperwärme) | 1,4 µm bis 1 mm
-- Mikrowellen (Handy, WLAN) | 1 mm bis 1 m
+- Mikrowellen (Handy, Herd) | 1 mm bis 1 m
 - Radiowellen (UKW-Radio) | über 1 m
 
 Die Grenzen sind Absprachen, keine Naturgrenzen. Alle Bereiche sind Strahlung derselben Art, der

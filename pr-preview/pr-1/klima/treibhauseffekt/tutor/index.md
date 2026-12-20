@@ -69,7 +69,7 @@ Das Gleichgewicht ist noch nicht erreicht, denn die Ozeane erwärmen sich langsa
 Anpassung Jahrzehnte bis Jahrhunderte.
 
 Treibhauseffekt und Ozonloch sind verschieden:
-- Frage | Treibhauseffekt | Ozonloch
+- Frage | Treibhaus­effekt | Ozonloch
 - Strahlung | Wärme der Erde | UV der Sonne
 - Ursache | CO₂, Methan | FCKW
 - Folge | Erde wärmer | mehr UV am Boden

@@ -53,7 +53,7 @@ Bereich ist das **Fenster des Auges**. Die gestrichelten Bereiche sieht niemand 
 Ein gefüllter Punkt ● heißt, er erfasst diese Quelle, ein leerer Punkt ○ heißt, er erfasst sie nicht. Sage
 vorher, was die Handykamera zeigt, und schalte sie dann ein.
 
-Interaktiv: Die Leiste von kurzen zu langen Wellen: Gamma, Röntgen, Ultraviolett, sichtbar (das Fenster des Auges), nahes Infrarot, Wärme-Infrarot, Mikrowellen, Radiowellen. Quellen: Röntgen (Zahnarzt) (Röntgen), Sonnenbrand-UV (Ultraviolett), TV-Fernbedienung und Nachtsicht-Lampe (nahes Infrarot), Mensch und Eiswürfel (Wärme-Infrarot), WLAN-Router und Radar im Auto (Mikrowellen). Handykamera erfasst sichtbar und nahes Infrarot, Wärmebildkamera nur Wärme-Infrarot, UV-Testkarte nur Ultraviolett, Röntgenfilm nur Röntgen.
+Interaktiv: Die Leiste von kurzen zu langen Wellen: Gamma, Röntgen, Ultraviolett, sichtbar (das Fenster des Auges), nahes Infrarot, Wärme-Infrarot, Mikrowellen, Radiowellen. Quellen: Röntgen (Zahnarzt) (Röntgen), Sonnenbrand-UV (Ultraviolett), TV-Fernbedienung, Nachtsicht-Lampe und Lichtschranke am Tor (nahes Infrarot), Mensch und Eiswürfel (Wärme-Infrarot), WLAN-Router und Radar im Auto (Mikrowellen). Handykamera erfasst sichtbar und nahes Infrarot, Wärmebildkamera nur Wärme-Infrarot, UV-Testkarte nur Ultraviolett, Röntgenfilm nur Röntgen.
 
 ### Was ein Sensor erfasst
 
@@ -103,7 +103,7 @@ Bienen sehen Ultraviolett, Grubenottern spüren Wärmestrahlung.
   - ✓ Ein Sensor zeigt nur Strahlung aus dem Bereich, den er erfasst. – Außerhalb seines Bereichs bleibt die Strahlung für ihn unsichtbar.
   - ✓ Bienen sehen Ultraviolett, das unser Auge nicht erfasst. – Bienen sehen Muster auf Blüten, die im sichtbaren Licht fehlen.
   - ✓ Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen. – Sie sendet nahes Infrarot. Eine Handykamera zeigt es.
-  - ✗ Alles Infrarot ist Wärmestrahlung, die nur eine Wärmebildkamera zeigt. – Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
+  - ✗ Infrarot ist immer Wärmestrahlung, die man mit der Wärmebildkamera sieht. – Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
 - Lösung: Ein Sensor zeigt nur Strahlung aus dem Bereich, den er erfasst.; Bienen sehen Ultraviolett, das unser Auge nicht erfasst.; Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen.
 - Erklärung: Das Auge ist ein Sensor mit eigenem Bereich. Andere Sensoren und Tiere erfassen andere Bereiche.
 - Link: [../?via=tutor#unsichtbare-strahlung](../?via=tutor#unsichtbare-strahlung)

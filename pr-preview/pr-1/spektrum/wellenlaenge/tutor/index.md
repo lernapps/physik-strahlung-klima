@@ -54,7 +54,7 @@ Interaktiv: Ein Wellenbild über einem Lineal in cm mit drei Bergen und drei Tä
 Die Wellen der Strahlung sind sehr verschieden lang: von Bruchteilen eines Atoms bis zu Kilometern. Für die
 kurzen gibt es kleine Einheiten: 1 µm (Mikrometer) ist ein Tausendstel mm, 1 nm (Nanometer) ein Tausendstel
 µm und 1 pm (Pikometer) ein Tausendstel nm. Die Leiste hat jetzt eine **Skala**. Die Striche sind keine
-gleichen Längen: **Von Strich zu Strich wird die Wellenlänge zehnmal so lang.** Stelle den Regler: Die Marke „dein Wert“ wandert, der Bereich wechselt, das
+gleichen Längen: **Von Strich zu Strich wird die Wellenlänge zehnmal so lang.** Beschriftet ist nur jeder dritte Strich: Von einer Beschriftung zur nächsten wird die Welle 1000-mal so lang. Stelle den Regler: Die Marke „dein Wert“ wandert, der Bereich wechselt, das
 Wellenbild wird enger oder weiter.
 
 Interaktiv: Die Skala der Wellenlänge von 1 pm bis 1 km, kurze Wellen oben. Von Strich zu Strich wird die Wellenlänge zehnmal so lang. Beschriftet sind 1 pm, 1 nm, 1 µm, 1 mm, 1 m und 1 km. Die Fernbedienung liegt bei 940 nm, der WLAN-Router bei 12 cm, die Wärmestrahlung des Menschen bei 9,4 µm.
@@ -248,7 +248,7 @@ Nr. | angaben | Lösung | F6 | F7 | F8
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ A hat eine hundertmal kürzere Welle, denn jeder Strich heißt zehnmal. – Zwei Striche sind zweimal der Faktor 10, also 10 · 10 = 100.
   - ✗ Lena hat recht, denn zwei Striche über B heißt halb so lang wie B. – Die Striche sind keine gleichen Längen, sie sind Faktoren. Halb so lang wäre ein kleiner Schritt.
-  - ✗ Die Welle von A ist zwanzigmal kürzer, denn zwei Striche sind 2 · 10. – Faktoren werden malgenommen, nicht addiert. Zwei Striche sind 10 · 10.
+  - ✗ Die Welle von A ist zwanzigmal kürzer, denn zwei Striche sind 2 · 10. – Faktoren werden malgenommen, nicht addiert.
   - ✗ Die Welle von A ist doppelt so lang, denn oben steht die längere Welle. – Oben auf der Leiste stehen die kurzen Wellen, unten die langen.
 - Lösung: A hat eine hundertmal kürzere Welle, denn jeder Strich heißt zehnmal.
 - Erklärung: Die Skala der Leiste wächst in Zehnerschritten. Zwei Striche bedeuten den Faktor 100.

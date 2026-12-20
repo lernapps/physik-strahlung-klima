@@ -66,11 +66,11 @@ wirft weniger Sonne zurück, das Wasser wird wärmer, es gibt noch weniger Eis.
 
 Kippelemente, Schwelle der Erwärmung und Spanne (Schätzungen):
 - Kippelement | Schätzung | Spanne
-- Korallenriffe | 1,5 K | 1 bis 2 K
+- Korallen­riffe | 1,5 K | 1 bis 2 K
 - Grönland-Eisschild | 1,5 K | 0,8 bis 3 K
 - Westantarktis | 1,5 K | 1 bis 3 K
 - Amazonas-Regenwald | 3,5 K | 2 bis 6 K
-- Atlantikströmung | 4 K | 1,4 bis 8 K
+- Atlantik­strömung | 4 K | 1,4 bis 8 K
 
 Die Zahlen sind die Erwärmung gegenüber der Zeit vor der Industrie, ab der ein Kippen möglich wird (Armstrong
 McKay u. a., Science 2022). Sie sind **Schätzungen mit großer Spanne**: Niemand kennt die Schwelle genau.

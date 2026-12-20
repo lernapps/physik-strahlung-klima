@@ -89,7 +89,7 @@ const plaetze = computed(() => {
       class="zeichnung"
       viewBox="0 0 360 262"
       role="img"
-      aria-label="Die Erde mit drei Pfeilen: Sonne, zurück und Erde (abgegeben), mit Zahlen in W/m²."
+      aria-label="Die Erde mit drei Pfeilen: Sonne, zurück und Erde (abgegeben), mit Zahlen in W/m² und dem Rückstrahlvermögen."
     >
       <text x="352" y="14" text-anchor="end" class="text">Zahlen in W/m²</text>
       <rect x="8" y="196" width="344" height="18" class="boden" />
@@ -98,14 +98,16 @@ const plaetze = computed(() => {
         <line :x1="p.x" :y1="p.von" :x2="p.x" :y2="p.schaft" :stroke-width="p.b * 2" class="pfeil" />
         <polygon :points="p.kopf" class="pfeilkopf" />
         <text :x="p.x" y="236" text-anchor="middle" class="text fett">{{ p.name }}</text>
-        <text :x="p.x" y="254" text-anchor="middle" class="text">{{ p.w }}</text>
+        <text :x="p.x" y="254" text-anchor="middle" class="text">
+          {{ p.name === "zurück" ? `Albedo ${zahl(Number(d["albedo"]), 2)}` : p.w }}
+        </text>
       </g>
     </svg>
 
     <svg
       v-else-if="art === 'albedo'"
       class="zeichnung klein"
-      viewBox="0 0 360 100"
+      viewBox="0 0 360 112"
       role="img"
       aria-label="Eine Skala des Rückstrahlvermögens in Prozent mit zwei Marken: vorher und nachher."
     >
@@ -116,7 +118,7 @@ const plaetze = computed(() => {
           {{ (i - 1) * 10 }}
         </text>
       </g>
-      <text x="352" y="14" text-anchor="end" class="text">Rückstrahlvermögen in %</text>
+      <text x="20" y="108" class="text">Rückstrahlvermögen in %</text>
       <path :d="`M${AX(Number(d['vorher']))},56 l-6,-12 h12 z`" class="pfeilkopf" />
       <text :x="plaetze.vorher.x" :y="plaetze.vorher.reihe === 0 ? 38 : 18" text-anchor="middle" class="text fett">
         vorher
@@ -130,7 +132,7 @@ const plaetze = computed(() => {
     <svg
       v-else
       class="zeichnung klein"
-      viewBox="0 0 360 100"
+      viewBox="0 0 360 112"
       role="img"
       aria-label="Eine Skala des CO₂-Gehalts in ppm mit zwei Marken: vorher und nachher."
     >
@@ -141,7 +143,7 @@ const plaetze = computed(() => {
           {{ p }}
         </text>
       </g>
-      <text x="352" y="14" text-anchor="end" class="text">CO₂ in ppm</text>
+      <text x="20" y="108" class="text">CO₂ in ppm</text>
       <path :d="`M${PX(Number(d['vorher']))},56 l-6,-12 h12 z`" class="pfeilkopf" />
       <text :x="plaetze.vorher.x" :y="plaetze.vorher.reihe === 0 ? 38 : 18" text-anchor="middle" class="text fett">
         vorher

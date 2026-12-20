@@ -150,7 +150,6 @@ const beschreibung = computed(
     </label>
 
     <svg class="erde" viewBox="0 0 360 354" role="img" :aria-label="beschreibung">
-      <circle cx="16" cy="10" r="7" class="sonne" />
       <text v-if="!ohneWerte" x="352" y="14" text-anchor="end" class="text">Zahlen in W/m²</text>
       <rect x="8" :y="BODEN" width="344" height="18" class="boden" />
       <text x="14" :y="BODEN + 13" class="text">Erdoberfläche</text>

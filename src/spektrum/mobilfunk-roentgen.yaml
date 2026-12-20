@@ -66,15 +66,15 @@ blocks:
         id: ben-gleich-gefaehrlich
         text: Ben sagt, Handystrahlung und Röntgenstrahlung seien beide elektromagnetische Strahlung, also seien sie gleich gefährlich. Was stimmt?
         options:
+          - text: Nein, denn ein Röntgenteilchen trägt viel mehr Energie als ein Handyteilchen.
+            correct: true
+            info: Beide gehören zum Spektrum, aber ihre Wellenlängen unterscheiden sich um etwa zehn Milliarden.
           - text: Das stimmt, denn beide gehören zum selben Spektrum und wirken deshalb gleich.
             correct: false
             info: Dasselbe Spektrum heißt nicht dieselbe Wirkung. Die Wirkung hängt von der Energie je Teilchen ab.
           - text: Das stimmt nicht, denn Handystrahlung ist kurzwelliger und damit energiereicher.
             correct: false
             info: Handystrahlung hat die längere Welle. Je kürzer die Welle, desto mehr Energie.
-          - text: Nein, denn ein Röntgenteilchen trägt viel mehr Energie als ein Handyteilchen.
-            correct: true
-            info: Beide gehören zum Spektrum, aber ihre Wellenlängen unterscheiden sich um etwa zehn Milliarden.
           - text: Das stimmt, aber nur, wenn man mindestens eine Stunde lang am Stück telefoniert.
             correct: false
             info: Auch dann trägt ein Handyteilchen viel weniger Energie. Die Dauer ändert das nicht.
@@ -83,12 +83,6 @@ blocks:
         id: bfs-belege
         text: Welche Aussagen stützt das BfS?
         options:
-          - text: Mit den Grenzwerten ist alles bewiesen, und es bleibt keine Unsicherheit.
-            correct: false
-            info: Das BfS nennt Unsicherheiten in der Risikobewertung und empfiehlt deshalb Vorsorge.
-          - text: Mit einem Headset nimmt der Kopf weniger Energie des Handys auf.
-            correct: true
-            info: Das Handy liegt dann nicht am Kopf, das BfS nennt das als Möglichkeit zur Vorsorge.
           - text: Es ist nachgewiesen, dass Handystrahlung Krebs auslöst.
             correct: false
             info: Das sagt das BfS nicht. Nachgewiesen ist die Erwärmung, offen sind mögliche Wirkungen bei schwachen Feldern.
@@ -98,6 +92,12 @@ blocks:
           - text: Für Handys gilt ein Grenzwert von 2 W/kg beim SAR-Wert.
             correct: true
             info: Der SAR-Wert eines Handys darf diesen Grenzwert nicht überschreiten.
+          - text: Mit den Grenzwerten ist alles bewiesen, und es bleibt keine Unsicherheit.
+            correct: false
+            info: Das BfS nennt Unsicherheiten in der Risikobewertung und empfiehlt deshalb Vorsorge.
+          - text: Mit einem Headset nimmt der Kopf weniger Energie des Handys auf.
+            correct: true
+            info: Das Handy liegt dann nicht am Kopf, das BfS nennt das als Möglichkeit zur Vorsorge.
         explanation: Die Quellen trennen Nachgewiesenes, offene Fragen und Vorsorge. Ein Urteil hält sich an alle drei.
       - type: single-choice
         id: handy-schlafzimmer
@@ -106,15 +106,15 @@ blocks:
           - text: Gefährlich, denn Handystrahlung schädigt wie Röntgenstrahlung die Zellen im Schlaf.
             correct: false
             info: Das stimmt nicht. Ein Handyteilchen trägt viel weniger Energie als ein Röntgenteilchen.
-          - text: Unter den Grenzwerten kein nachgewiesenes Risiko, Rest Unsicherheit, Abstand ist gratis.
-            correct: true
-            info: Das Urteil nennt, was nachgewiesen ist, was offen bleibt und was man ohne Aufwand tun kann.
           - text: Völlig harmlos, denn nichts ist bewiesen und darum gibt es auch keine Unsicherheit.
             correct: false
             info: Dass etwas nicht bewiesen ist, heißt nicht, dass es sicher ist. Das BfS nennt offene Fragen.
           - text: Riskant, denn nachts sendet das Handy immer mit der größten Leistung des ganzen Tages.
             correct: false
             info: Dafür nennen die Quellen keinen Beleg. Die Sendeleistung hängt unter anderem vom Empfang ab.
+          - text: Unter den Grenzwerten kein nachgewiesenes Risiko, Rest Unsicherheit, Abstand ist gratis.
+            correct: true
+            info: Das Urteil nennt, was nachgewiesen ist, was offen bleibt und was man ohne Aufwand tun kann.
         explanation: Ein gutes Urteil benennt Nachgewiesenes, Unsicheres und einfache Vorsorge, ohne zu übertreiben.
       - type: generated
         id: sar-prozent

@@ -6,7 +6,15 @@ const naiv: Record<string, Naiv> = {
     const p = w["p"] as { theta: number; tb: number };
     return p.theta > p.tb ? "Körper A" : "Körper B";
   },
-  // „Zurückgeworfen und aufgenommen sind dasselbe“: der zurückgeworfene Teil statt des Rests
-  "flaeche-aufnahme": (w) => Number(w["E"]) * Number(w["a"]),
+  // „Die Fläche mit dem kleineren Rückstrahlvermögen nimmt mehr auf“, ohne zu beachten, wie viel auftrifft
+  "flaechen-vergleich": (w) => {
+    const p = w["p"] as { aA: number; aB: number };
+    return p.aA < p.aB ? "Fläche A" : "Fläche B";
+  },
+  // „Das Verhältnis der Rückstrahlvermögen ist das Verhältnis der Aufnahmen“: Aufgenommen wird aber der Rest
+  "schmelzen-aufnahme": (w) => {
+    const p = w["p"] as { a1: number; a2: number };
+    return p.a1 / p.a2;
+  },
 };
 export default naiv;

@@ -68,7 +68,7 @@ function lesenAufgabe(seed: number): Task {
     optionen: mische(next, LESEN_OPTIONEN),
     richtig: e.wohin,
     toleranz: 0,
-    daten: { ein: SONNE, zurueck: rund(SONNE * e.albedo, 0), aufgenommen, abgabe },
+    daten: { ein: SONNE, albedo: e.albedo, zurueck: rund(SONNE * e.albedo, 0), aufgenommen, abgabe },
   };
 }
 
@@ -96,6 +96,7 @@ function albedoOptionen(waermer: boolean): Option[] {
     { id: "umgekehrt", text: `${y}: Die Erde nimmt ${weniger} auf, als sie abgibt, bis beides wieder gleich ist.` },
     { id: "gleich", text: "Gleich: Die Sonne strahlt gleich stark, darum bleibt die Temperatur gleich." },
     { id: "endlos", text: `${x}: Die Erde bleibt im Ungleichgewicht, die Temperatur ändert sich immer weiter.` },
+    { id: "ursache", text: `${x}: Die Erde gibt ${mehr} ab, als sie aufnimmt, bis beides wieder gleich ist.` },
   ];
 }
 
@@ -188,6 +189,11 @@ const FEHLER: Fehler[] = [
     text: "Gemeint, eine hellere Fläche nehme mehr Sonne auf, und umgekehrt.",
     antwort: () => "umgekehrt",
   },
+  {
+    art: "albedo",
+    text: "Ursache und Wirkung vertauscht: Die Erde wird nicht wärmer, weil sie mehr abgibt, sondern gibt mehr ab, weil sie wärmer wird.",
+    antwort: () => "ursache",
+  },
   { art: "albedo", text: "Gemeint, die Sonne sei gleich, also bleibe die Temperatur gleich.", antwort: () => "gleich" },
   {
     art: "albedo",
@@ -231,11 +237,13 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
   switch (task.art) {
     case "lesen":
       return answer === "steigt"
-        ? "Du hast nur beachtet, dass die Sonne scheint. Rechne: Wie viel nimmt die Erde auf (Sonne minus das, was zurückgeworfen wird), und wie viel gibt sie ab? Vergleiche beide Zahlen."
+        ? "Du hast nur beachtet, dass die Sonne scheint. Rechne: Das Rückstrahlvermögen sagt, welcher Anteil zurückgeworfen wird. Wie viel nimmt die Erde dann auf, und wie viel gibt sie ab? Vergleiche beide Zahlen."
         : answer === "sinkt"
-          ? "Du hast vielleicht nur die Abgabe beachtet. Entscheidend ist der Unterschied: Wie viel nimmt die Erde auf (Sonne minus zurück), und wie viel gibt sie ab? Vergleiche beide Zahlen."
-          : "Rechne nach: Wie viel nimmt die Erde auf (Sonne minus zurück), und wie viel gibt sie ab? Nur wenn beide Zahlen gleich sind, bleibt die Temperatur gleich.";
+          ? "Du hast vielleicht nur die Abgabe beachtet. Entscheidend ist der Unterschied: Wie viel nimmt die Erde auf (der Rest nach dem Zurückwerfen), und wie viel gibt sie ab? Vergleiche beide Zahlen."
+          : "Rechne nach: Wie viel nimmt die Erde nach dem Zurückwerfen auf, und wie viel gibt sie ab? Nur wenn beide Zahlen gleich sind, bleibt die Temperatur gleich.";
     case "albedo":
+      if (answer === "ursache")
+        return "Aufnahme und Abgabe sind Ursache und Folge: Zuerst ändert sich, wie viel die Erde aufnimmt, dann wird sie wärmer oder kälter, und erst danach ändert sich, wie viel sie abgibt. Prüfe, welche Größe sich zuerst ändert.";
       return answer === "umgekehrt"
         ? "Das Rückstrahlvermögen sagt, wie viel zurückgeworfen wird, nicht wie viel aufgenommen wird. Aufgenommen wird der Rest. Lies an der Skala ab, ob die Albedo steigt oder sinkt."
         : answer === "gleich"
@@ -246,7 +254,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
         return "Das Vorzeichen stimmt nicht: Steigt der CO₂-Gehalt, wird es wärmer, sinkt er, wird es kälter.";
       if (typeof answer === "number" && Math.abs(answer - rund(JE_VERDOPPLUNG * (num(task, "f") - 1), 1)) < 0.05)
         return "Du hast wie bei einer Geraden gerechnet. Die Erwärmung hängt nicht von der Zahl der ppm ab, sondern davon, wie oft sich der CO₂-Gehalt verdoppelt oder halbiert hat. Lies an der Skala ab, wie viele Schritte es sind.";
-      return "Zähle an der Skala, wie oft sich der CO₂-Gehalt verdoppelt (oder halbiert) hat. Jede Verdopplung bringt die gleiche Erwärmung, die die Seite nennt. Beachte das Vorzeichen.";
+      return "Zähle an der Skala, wie oft sich der CO₂-Gehalt verdoppelt (oder halbiert) hat. Jede Verdopplung bringt dieselbe Erwärmung, nämlich die auf der Seite genannte. Beachte das Vorzeichen.";
     }
   }
 }
@@ -254,7 +262,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
 export function angaben(task: Task): string {
   switch (task.art) {
     case "lesen":
-      return `Die Zeichnung zeigt: Sonne ${num(task, "ein")} W/m², zurück ${num(task, "zurueck")} W/m², Erde (abgegeben) ${num(task, "abgabe")} W/m². Zur Wahl: ${task.optionen.map((o) => o.text).join(" ")}`;
+      return `Die Zeichnung zeigt: Sonne ${num(task, "ein")} W/m², Rückstrahlvermögen ${zahl(num(task, "albedo"), 2)}, Erde (abgegeben) ${num(task, "abgabe")} W/m². Zur Wahl: ${task.optionen.map((o) => o.text).join(" ")}`;
     case "albedo":
       return `Die Skala zeigt das Rückstrahlvermögen vorher ${zahl(num(task, "vorher") * 100, 0)} % und nachher ${zahl(num(task, "nachher") * 100, 0)} %. Zur Wahl: ${task.optionen.map((o) => o.text).join(" ")}`;
     default:
@@ -291,7 +299,7 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
 
 const ABOUT: Record<Art, string> = {
   lesen:
-    "Eine Zeichnung der Erde mit Pfeilen und Zahlen: Sonne, zurück, abgegeben. Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt.",
+    "Eine Zeichnung der Erde mit Pfeilen: Sonne in W/m², Rückstrahlvermögen als Zahl, abgegeben in W/m². Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt.",
   albedo:
     "Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind wählt aus vier Aussagen mit Begründung. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit.",
   verdopplung:

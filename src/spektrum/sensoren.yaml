@@ -85,12 +85,12 @@ blocks:
         id: herdplatte-handykamera
         text: Nele hält ihre Handykamera vor eine Herdplatte, die gerade ausgeschaltet wurde. Auf dem Display ist nichts Besonderes zu sehen. Nele sagt, die Platte strahle nichts ab. Was stimmt?
         options:
-          - text: Die Platte strahlt Wärmestrahlung ab, die Handykamera sieht sie aber nicht.
-            correct: true
-            info: Wärmestrahlung liegt weit außen im Infrarot. Die Handykamera erfasst nur Licht und nahes Infrarot.
           - text: Die Platte strahlt nichts mehr ab, weil sie schon ausgeschaltet worden ist.
             correct: false
             info: Jeder Körper gibt Wärmestrahlung ab, solange er warm ist. Auch ein ausgeschalteter Herd ist noch warm.
+          - text: Die Platte strahlt Wärmestrahlung ab, die Handykamera sieht sie aber nicht.
+            correct: true
+            info: Wärmestrahlung liegt weit außen im Infrarot. Die Handykamera erfasst nur Licht und nahes Infrarot.
           - text: Die Handykamera ist defekt, denn eine Kamera müsste jede Strahlung zeigen.
             correct: false
             info: Keine Kamera zeigt jede Strahlung. Jeder Sensor erfasst nur seinen Bereich.
@@ -102,12 +102,12 @@ blocks:
         id: waermebild-fenster
         text: Eine Wärmebildkamera filmt durch ein geschlossenes Fenster in ein warmes Zimmer. Was zeigt das Bild?
         options:
-          - text: Das Zimmer genau wie ohne Scheibe, denn Glas ist durchsichtig.
-            correct: false
-            info: Durchsichtig ist Glas nur für Licht. Für Wärmestrahlung ist es undurchsichtig.
           - text: Vor allem die Scheibe selbst, denn Glas hält Wärmestrahlung zurück.
             correct: true
             info: Glas lässt Licht durch, aber Wärmestrahlung nicht. Die Kamera zeigt die Wärmestrahlung der Scheibe.
+          - text: Das Zimmer genau wie ohne Scheibe, denn Glas ist durchsichtig.
+            correct: false
+            info: Durchsichtig ist Glas nur für Licht. Für Wärmestrahlung ist es undurchsichtig.
           - text: Das Zimmer dahinter, nur etwas dunkler, weil die Scheibe etwas schluckt.
             correct: false
             info: Die Wärmestrahlung des Zimmers kommt durch Glas gar nicht hindurch, nicht einmal abgeschwächt.
@@ -119,9 +119,6 @@ blocks:
         id: unsichtbare-strahlung
         text: Welche Aussagen stimmen?
         options:
-          - text: Alles Infrarot ist Wärmestrahlung, die nur eine Wärmebildkamera zeigt.
-            correct: false
-            info: Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
           - text: Ein Eiswürfel gibt keine Strahlung ab, weil er kalt ist.
             correct: false
             info: Jeder Körper gibt Wärmestrahlung ab, auch ein kalter.
@@ -134,6 +131,9 @@ blocks:
           - text: Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen.
             correct: true
             info: Sie sendet nahes Infrarot. Eine Handykamera zeigt es.
+          - text: Alles Infrarot ist Wärmestrahlung, die nur eine Wärmebildkamera zeigt.
+            correct: false
+            info: Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
         explanation: Das Auge ist ein Sensor mit eigenem Bereich. Andere Sensoren und Tiere erfassen andere Bereiche.
       - type: vue-component
         id: sensor-forscherin

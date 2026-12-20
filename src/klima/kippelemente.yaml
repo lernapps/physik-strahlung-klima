@@ -14,7 +14,7 @@ blocks:
 
           Die Kugel liegt in Zustand A. Der Regler steht für den Antrieb, zum Beispiel die Erwärmung. Schiebe ihn
           langsam nach rechts. Sage vorher, wann die Kugel in Zustand B rollt. Schiebe ihn dann langsam zurück und
-          sieh, wo sie wieder in Zustand A rollt. Das Rollen läuft in Echtzeit.
+          sieh, wo sie wieder in Zustand A rollt. Das Rollen dauert einige Sekunden und läuft in Echtzeit.
       - type: vue-component
         id: kipp-landschaft
         component: Kipplandschaft
@@ -103,21 +103,18 @@ blocks:
         text: Ordne jedem Kippelement die Rückkopplung zu, die es antreibt.
         pairs:
           - left: Grönland-Eisschild
-            right: Die Oberfläche taut und liegt dann tiefer, wo es wärmer ist.
+            right: Die Oberfläche sinkt in tiefere, wärmere Luft und taut stärker.
           - left: Eis auf dem Meer
-            right: Weniger Eis wirft weniger Sonne zurück, das Wasser wird wärmer.
+            right: Dunkles Wasser nimmt mehr Sonne auf als helles Eis und taut es weiter.
           - left: Amazonas-Regenwald
-            right: Weniger Wald gibt weniger Regen, und das lässt noch Wald sterben.
+            right: Bäume geben weniger Wasser an die Luft ab, es regnet weniger, mehr Bäume sterben.
           - left: Atlantikströmung
-            right: Süßwasser aus dem Eis macht das Wasser leichter und die Strömung schwächer.
+            right: Süßwasser macht das Wasser leichter, es sinkt schlechter ab, die Strömung schwächt sich.
         explanation: Bei jedem Kippelement verstärkt die erste Folge sich selbst. Das macht das Kippen aus.
       - type: multiple-choice
         id: kippen-aussagen
         text: Welche Aussagen zu Kippelementen stimmen?
         options:
-          - text: Kippelemente reagieren immer ganz langsam und gleichmäßig auf die Erwärmung.
-            correct: false
-            info: Nahe der Schwelle kann eine kleine Änderung eine große Folge haben.
           - text: Wo die Schwellen liegen, ist genau berechnet.
             correct: false
             info: Es sind Schätzungen mit Spannen von oft mehreren Kelvin.
@@ -127,13 +124,16 @@ blocks:
           - text: Nach dem Kippen reicht es meist nicht, die Erwärmung auf den alten Wert zu senken.
             correct: true
             info: Der Weg zurück liegt woanders als der Weg hin, wie bei der Kugel.
+          - text: Kippelemente reagieren immer ganz langsam und gleichmäßig auf die Erwärmung.
+            correct: false
+            info: Nahe der Schwelle kann eine kleine Änderung eine große Folge haben.
         explanation: Kippelemente sind unsicher und können sich selbst verstärken. Darum vermeidet man, sich den Schwellen zu nähern.
       - type: ordering
-        id: kette-groenland
-        text: Ordne die Kette der Selbstverstärkung beim Grönland-Eisschild.
+        id: kette-permafrost
+        text: Auch der Dauerfrostboden ist ein Kippelement. Ordne die Kette der Selbstverstärkung.
         items:
-          - "Die Erwärmung lässt die Oberfläche des Eises tauen."
-          - "Die Oberfläche liegt tiefer."
-          - "In tieferen Lagen ist die Luft wärmer."
-          - "Es taut noch mehr."
+          - "Es wird wärmer."
+          - "Der Dauerfrostboden taut."
+          - "Kleine Lebewesen im Boden setzen CO₂ und Methan frei."
+          - "Die Luft hält mehr Wärmestrahlung zurück, es wird noch wärmer."
         explanation: "Der letzte Schritt führt wieder zum ersten: Das ist die Rückkopplung."

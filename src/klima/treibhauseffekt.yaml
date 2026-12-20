@@ -14,7 +14,7 @@ blocks:
 
           Jetzt hat die Erde eine Lufthülle. Sonnenstrahlung ist kurzwellig und kommt fast ungehindert durch. Der Boden
           gibt langwellige Wärmestrahlung ab. **Treibhausgase** wie Wasserdampf und CO₂ halten einen Teil davon zurück
-          und strahlen die Hälfte davon zum Boden zurück: die **Gegenstrahlung**. Stelle den CO₂-Gehalt ein. Das Bild
+          und strahlen die Hälfte davon zum Boden zurück: die **Gegenstrahlung**. Stelle den CO₂-Gehalt ein (ppm heißt: Teile pro Million, 280 ppm sind 280 von einer Million Teilchen der Luft). Das Bild
           ist ein vereinfachtes Modell mit einer einzigen Schicht Luft. Sage vorher, wie warm es bei 560 ppm wird, und
           sieh nach.
       - type: vue-component
@@ -48,9 +48,9 @@ blocks:
         caption: Treibhauseffekt und Ozonloch sind verschieden
         header: [Frage, Treibhauseffekt, Ozonloch]
         rows:
-          - ["Was ist betroffen?", "Wärmestrahlung der Erde", "UV-Strahlung der Sonne"]
-          - ["Ursache", "CO₂, Methan, Wasserdampf", "FCKW"]
-          - ["Folge", "Erde wird wärmer", "mehr UV am Boden"]
+          - ["Strahlung", "Wärme der Erde", "UV der Sonne"]
+          - ["Ursache", "CO₂, Methan", "FCKW"]
+          - ["Folge", "Erde wärmer", "mehr UV am Boden"]
       - type: note
         title: Merke
         blocks:
@@ -80,18 +80,18 @@ blocks:
         id: treibhaus-oder-ozon
         text: Welche Aussage passt zum Treibhauseffekt?
         options:
-          - text: Durch das Ozonloch kommt mehr Sonnenwärme zur Erde und erwärmt sie.
+          - text: Treibhausgase lassen die Wärmestrahlung der Erde ins All, aber halten das Sonnenlicht zurück.
             correct: false
-            info: Das Ozonloch lässt mehr UV-Strahlung durch, das ist etwas anderes als der Treibhauseffekt.
-          - text: Treibhausgase halten einen Teil der Wärmestrahlung der Erde fest.
-            correct: true
-            info: Dadurch muss der Boden wärmer werden, bis er genug abgibt.
-          - text: Treibhausgase erzeugen Wärme, sobald die Sonne sie bescheint.
+            info: "Es ist umgekehrt: Das Sonnenlicht kommt durch, die Wärmestrahlung der Erde wird zurückgehalten."
+          - text: Treibhausgase erzeugen selbst Wärme, sobald die Sonne sie bescheint, wie ein Heizkörper.
             correct: false
             info: Treibhausgase erzeugen keine Wärme. Sie halten Wärmestrahlung der Erde zurück.
-          - text: FCKW sind die wichtigste Ursache für die Erwärmung der Erde.
+          - text: Ein Loch in der Ozonschicht lässt zu viel Sonnenwärme auf die Erde und erwärmt sie.
             correct: false
-            info: FCKW sind die Ursache des Ozonlochs. Für die Erwärmung ist vor allem CO₂ wichtig.
+            info: Das Ozonloch lässt mehr UV-Strahlung durch, das ist etwas anderes als der Treibhauseffekt. Es erwärmt die Erde nicht.
+          - text: Treibhausgase halten einen Teil der Wärmestrahlung zurück, die von der Erde ins All geht.
+            correct: true
+            info: Dadurch muss der Boden wärmer werden, bis er genug abgibt.
         explanation: Treibhauseffekt und Ozonloch haben verschiedene Ursachen und betreffen verschiedene Strahlung.
       - type: ordering
         id: kette-co2
@@ -107,18 +107,18 @@ blocks:
         id: natuerlich-menschengemacht
         text: Welche Aussagen stimmen?
         options:
-          - text: Der Treibhauseffekt entsteht erst durch den Menschen.
-            correct: false
-            info: Den natürlichen Effekt gibt es schon immer. Der Mensch verstärkt ihn.
-          - text: Der Mensch verstärkt den Effekt vor allem durch CO₂ aus Kohle, Öl und Gas.
-            correct: true
-            info: Der CO₂-Gehalt ist von etwa 280 ppm auf über 420 ppm gestiegen.
           - text: Das Ozonloch erklärt die Erwärmung seit 1850.
             correct: false
             info: Das Ozonloch betrifft UV-Strahlung und gibt es erst seit etwa 1980.
           - text: Ohne natürlichen Treibhauseffekt wäre die Erde im Mittel rund 33 K kälter.
             correct: true
             info: Statt etwa 15 °C hätte sie etwa −18 °C.
+          - text: Der Treibhauseffekt entsteht erst durch den Menschen.
+            correct: false
+            info: Den natürlichen Effekt gibt es schon immer. Der Mensch verstärkt ihn.
+          - text: Der Mensch verstärkt den Effekt vor allem durch CO₂ aus Kohle, Öl und Gas.
+            correct: true
+            info: Der CO₂-Gehalt ist von etwa 280 ppm auf über 420 ppm gestiegen.
         explanation: Natürlicher und menschengemachter Treibhauseffekt wirken auf dieselbe Weise, nur ist der zweite zusätzlich.
       - type: single-choice
         id: spanne-sensitivitaet
@@ -127,12 +127,12 @@ blocks:
           - text: Es sind zwischen 2,5 und 4 Verdopplungen nötig, bis es 3 K wärmer wird.
             correct: false
             info: Die Zahlen geben die Erwärmung je Verdopplung an, nicht die Zahl der Verdopplungen.
-          - text: Der Wert ist nicht genau bekannt, er liegt wahrscheinlich in der Spanne.
-            correct: true
-            info: Die Spanne zeigt die Unsicherheit der Forschung. Auch 2,5 K sind eine deutliche Erwärmung.
           - text: Die Forschung weiß dazu nichts Sicheres, deshalb kann man nichts sagen.
             correct: false
             info: Die Forschung kennt die Richtung und eine Spanne sicher. Nur der genaue Wert ist unsicher.
+          - text: Der Wert ist nicht genau bekannt, er liegt wahrscheinlich in der Spanne.
+            correct: true
+            info: Die Spanne zeigt die Unsicherheit der Forschung. Auch 2,5 K sind eine deutliche Erwärmung.
           - text: Die Erde wird genau 3 K wärmer, die Spanne ist nur ein kleiner Messfehler.
             correct: false
             info: Es ist kein Messfehler, sondern eine Unsicherheit, weil das Klima viele Rückkopplungen hat.

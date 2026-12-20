@@ -108,17 +108,20 @@ blocks:
           - text: Die Radiowelle ist schneller, denn sie hat die längere Welle von beiden.
             correct: false
             info: Die Länge der Welle hat keinen Einfluss auf das Tempo im luftleeren Raum.
-          - text: Die Röntgenwelle ist langsamer, denn sie ist die kürzere der beiden Wellen.
-            correct: false
-            info: Kurze Wellen laufen nicht langsamer. Alle Wellen laufen gleich schnell.
           - text: Beide laufen gleich schnell, nur Wellenlänge und Energie sind verschieden.
             correct: true
             info: Alle Strahlung dieser Art läuft im luftleeren Raum mit Lichtgeschwindigkeit.
+          - text: Die Röntgenwelle ist langsamer, denn sie ist die kürzere der beiden Wellen.
+            correct: false
+            info: Kurze Wellen laufen nicht langsamer. Alle Wellen laufen gleich schnell.
         explanation: Wellenlänge und Energie je Teilchen ändern sich von Bereich zu Bereich, das Tempo nicht.
       - type: multiple-choice
         id: spektrum-aussagen
         text: Welche Aussagen stimmen?
         options:
+          - text: Sichtbares Licht liegt zwischen Ultraviolett und nahem Infrarot.
+            correct: true
+            info: Auf der Leiste liegt das Fenster des Auges zwischen diesen beiden Bereichen.
           - text: Mikrowellen haben kürzere Wellen als Röntgenstrahlung.
             correct: false
             info: Mikrowellen sind viel länger. Röntgenstrahlung steht fast ganz oben.
@@ -128,7 +131,4 @@ blocks:
           - text: Die Grenzen zwischen den Bereichen sind Absprachen.
             correct: true
             info: Ein Bereich geht ohne Sprung in den nächsten über.
-          - text: Sichtbares Licht liegt zwischen Ultraviolett und nahem Infrarot.
-            correct: true
-            info: Auf der Leiste liegt das Fenster des Auges zwischen diesen beiden Bereichen.
         explanation: Das Spektrum ist ein Band von Wellenlängen, das die Physik in benannte Bereiche teilt.

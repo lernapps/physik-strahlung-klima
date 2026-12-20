@@ -48,7 +48,7 @@ kennst die Bilanz der Erde, das Rückstrahlvermögen und den Treibhauseffekt.
 
 Die Kugel liegt in Zustand A. Der Regler steht für den Antrieb, zum Beispiel die Erwärmung. Schiebe ihn
 langsam nach rechts. Sage vorher, wann die Kugel in Zustand B rollt. Schiebe ihn dann langsam zurück und
-sieh, wo sie wieder in Zustand A rollt. Das Rollen läuft in Echtzeit.
+sieh, wo sie wieder in Zustand A rollt. Das Rollen dauert einige Sekunden und läuft in Echtzeit.
 
 Interaktiv: Eine Landschaft mit zwei Mulden: Zustand A links und Zustand B rechts. Eine Kugel liegt in Zustand A. Schiebt man den Regler von 5 nach rechts, bleibt die Kugel in A, bis der Regler 8 erreicht. Dann verschwindet die Mulde A und die Kugel rollt nach B. Schiebt man den Regler zurück, bleibt sie in B, bis er 2 erreicht. Erst dann rollt sie nach A.
 
@@ -61,7 +61,7 @@ wieder auf 5 zu stellen, reicht nicht. Beim Klima heißt das, dass eine Folge si
 die Erwärmung wieder sinkt.
 
 **Beispiel Grönland-Eisschild:** Taut die Oberfläche, liegt sie tiefer, und tiefer ist die Luft wärmer. Dadurch
-taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das Eis auf dem Meer wirkt so: Weniger Eis
+taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das Meereis hat eine solche Rückkopplung, ist aber kein Kippelement, weil es ohne Schwelle wächst und schrumpft: Weniger Eis
 wirft weniger Sonne zurück, das Wasser wird wärmer, es gibt noch weniger Eis.
 
 Kippelemente, Schwelle der Erwärmung und Spanne (Schätzungen):
@@ -72,28 +72,72 @@ Kippelemente, Schwelle der Erwärmung und Spanne (Schätzungen):
 - Amazonas-Regenwald | 3,5 K | 2 bis 6 K
 - Atlantikströmung | 4 K | 1,4 bis 8 K
 
-Die Zahlen sind die Erwärmung gegenüber der Zeit vor der Industrie, ab der ein Kippen möglich wird. Quelle:
-Armstrong McKay u. a., Science 2022. Sie sind **Schätzungen mit großer Spanne**: Niemand kennt die Schwelle
-genau. Heute liegt die Erwärmung bei etwa 1,1 K. Der IPCC hält abrupte Änderungen für möglich, auch wenn sie
-weniger wahrscheinlich sind als allmähliche. Wie lange das Kippen dauert, ist verschieden: bei der
-Atlantikströmung Jahrzehnte, beim Eisschild Jahrtausende.
+Die Zahlen sind die Erwärmung gegenüber der Zeit vor der Industrie, ab der ein Kippen möglich wird (Armstrong
+McKay u. a., Science 2022). Sie sind **Schätzungen mit großer Spanne**: Niemand kennt die Schwelle genau.
+Die Erwärmung betrug 2011 bis 2020 etwa 1,1 K, 2024 etwa 1,5 K. Bei Grönland, Korallenriffen und Westantarktis
+liegt das schon in der Spanne. Der IPCC hält abrupte Änderungen für möglich, auch wenn sie weniger
+wahrscheinlich sind als allmähliche. Das Kippen dauert verschieden lang: bei der Atlantikströmung Jahrzehnte,
+beim Eisschild Jahrtausende. Einen Zusammenbruch der Atlantikströmung vor 2100 hält der IPCC mit mittlerem
+Vertrauen für nicht zu erwarten.
 
 **Merke: Merke**
 
 Kleine Änderungen können große Folgen haben, wenn eine Schwelle überschritten wird. Der Weg zurück liegt
-woanders als der Weg hin. Die Schwellen sind unsicher, darum vermeidet man es, sich ihnen zu nähern.
+woanders als der Weg hin. Die Schwellen sind unsicher, darum spricht die Unsicherheit für eine möglichst niedrige Erwärmung.
 
 ### Übung
 
-- Aufgabe `kugel-rueckwaerts` (unten)
-
-- Aufgabe `spanne-groenland` (unten)
+- Aufgabe `kippen-aussagen` (unten)
 
 - Aufgabe `rueckkopplungen` (unten)
 
-- Aufgabe `kippen-aussagen` (unten)
+- Aufgabe `kette-permafrost` (unten)
 
-- Aufgabe `kette-groenland` (unten)
+- Aufgabe `spanne-groenland` (unten)
+
+- Aufgabe `kugel-rueckwaerts` (unten)
+
+### Aufgabe kippen-aussagen
+
+- Aufgabe: Welche Aussagen zu Kippelementen stimmen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Wo die Schwellen liegen, ist genau berechnet. – Es sind Schätzungen mit Spannen von oft mehreren Kelvin.
+  - ✓ Ab einer Schwelle verstärkt sich die Änderung von selbst. – Das ist die Rückkopplung. Sie macht aus einer kleinen Änderung eine große.
+  - ✓ Nach dem Kippen reicht es meist nicht, die Erwärmung auf den alten Wert zu senken. – Der Weg zurück liegt woanders als der Weg hin, wie bei der Kugel.
+  - ✗ Kippelemente reagieren immer ganz langsam und gleichmäßig auf die Erwärmung. – Nahe der Schwelle kann eine kleine Änderung eine große Folge haben.
+- Lösung: Ab einer Schwelle verstärkt sich die Änderung von selbst.; Nach dem Kippen reicht es meist nicht, die Erwärmung auf den alten Wert zu senken.
+- Erklärung: Kippelemente sind unsicher und können sich selbst verstärken. Darum spricht die Unsicherheit für eine möglichst niedrige Erwärmung.
+- Link: [../?via=tutor#kippen-aussagen](../?via=tutor#kippen-aussagen)
+
+### Aufgabe rueckkopplungen
+
+- Aufgabe: Ordne jedem Kippelement die Rückkopplung zu, die es antreibt.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Grönland-Eisschild – Die Oberfläche sinkt in tiefere, wärmere Luft und taut stärker.; Westantarktis – Warmes Wasser taut das Eis von unten, und das Eis rutscht schneller ins Meer.; Amazonas-Regenwald – Bäume geben weniger Wasser an die Luft ab, es regnet weniger, mehr Bäume sterben.; Atlantikströmung – Süßwasser macht das Wasser leichter, die Strömung bringt weniger Salz nach Norden, und das Wasser wird noch süßer.
+- Erklärung: Bei jedem Kippelement verstärkt die erste Folge sich selbst. Das macht das Kippen aus.
+- Link: [../?via=tutor#rueckkopplungen](../?via=tutor#rueckkopplungen)
+
+### Aufgabe kette-permafrost
+
+- Aufgabe: Auch der Dauerfrostboden ist ein Kippelement. Ordne die Kette der Selbstverstärkung.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Es wird wärmer., 2. Der Dauerfrostboden taut., 3. Kleine Lebewesen im Boden setzen CO₂ und Methan frei., 4. Die Luft hält mehr Wärmestrahlung zurück, es wird noch wärmer.
+- Erklärung: Der letzte Schritt führt wieder zum ersten: Das ist die Rückkopplung.
+- Link: [../?via=tutor#kette-permafrost](../?via=tutor#kette-permafrost)
+
+### Aufgabe spanne-groenland
+
+- Aufgabe: Für das Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Genau bei 1,5 K Erwärmung kippt der Eisschild sofort und vollständig. – Eine Schätzung ist kein genauer Wert, und das Kippen dauert beim Eisschild Jahrtausende.
+  - ✗ Unter 0,8 K Erwärmung ist jedes Risiko für den Eisschild sicher ausgeschlossen. – Auch eine Untergrenze ist eine Schätzung. Die Forschung hält ein Kippen auch dort nicht für ausgeschlossen.
+  - ✓ Die Schwelle ist nur ungefähr bekannt, sie liegt wohl in dieser Spanne. – Die Spanne zeigt die Unsicherheit. Die 1,5 K sind die beste Schätzung, nicht ein genauer Wert.
+  - ✗ Der Eisschild kippt irgendwann innerhalb der nächsten 0,8 bis 3 Jahre. – Die Zahlen sind Erwärmung in K, keine Jahre.
+- Lösung: Die Schwelle ist nur ungefähr bekannt, sie liegt wohl in dieser Spanne.
+- Erklärung: Eine Spanne sagt, wie unsicher eine Schätzung ist. Unsicherheit heißt nicht, dass es harmlos ist.
+- Link: [../?via=tutor#spanne-groenland](../?via=tutor#spanne-groenland)
 
 ### Aufgabe kugel-rueckwaerts
 
@@ -117,45 +161,3 @@ Nr. | angaben | Lösung | F1
 7 | Die Kugel liegt zu Beginn in Zustand A (links). Der Regler (0 bis 10) steht nacheinander bei 3, dann 9, dann 1. Zur Wahl: Zustand A (links) oder Zustand B (rechts). | Zustand A (links) | –
 8 | Die Kugel liegt zu Beginn in Zustand A (links). Der Regler (0 bis 10) steht nacheinander bei 4, dann 5, dann 9. Zur Wahl: Zustand A (links) oder Zustand B (rechts). | Zustand B (rechts) | –
 ```
-
-### Aufgabe spanne-groenland
-
-- Aufgabe: Für das Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Schwelle ist nur ungefähr bekannt, sie liegt wahrscheinlich irgendwo in dieser Spanne. – Die Spanne zeigt die Unsicherheit. Die 1,5 K sind die beste Schätzung, nicht ein genauer Wert.
-  - ✗ Genau bei 1,5 K Erwärmung kippt der Eisschild sofort und vollständig. – Eine Schätzung ist kein genauer Wert, und das Kippen dauert beim Eisschild Jahrtausende.
-  - ✗ Unter 0,8 K Erwärmung ist jedes Risiko für den Eisschild sicher ausgeschlossen. – Auch eine Untergrenze ist eine Schätzung. Die Forschung hält ein Kippen auch dort nicht für ausgeschlossen.
-  - ✗ Der Eisschild kippt irgendwann in den nächsten 0,8 bis 3 Jahren. – Die Zahlen sind Erwärmung in K, keine Jahre.
-- Lösung: Die Schwelle ist nur ungefähr bekannt, sie liegt wahrscheinlich irgendwo in dieser Spanne.
-- Erklärung: Eine Spanne sagt, wie unsicher eine Schätzung ist. Unsicherheit heißt nicht, dass es harmlos ist.
-- Link: [../?via=tutor#spanne-groenland](../?via=tutor#spanne-groenland)
-
-### Aufgabe rueckkopplungen
-
-- Aufgabe: Ordne jedem Kippelement die Rückkopplung zu, die es antreibt.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Grönland-Eisschild – Die Oberfläche taut und liegt dann tiefer, wo es wärmer ist.; Eis auf dem Meer – Weniger Eis wirft weniger Sonne zurück, das Wasser wird wärmer.; Amazonas-Regenwald – Weniger Wald gibt weniger Regen, und das lässt noch Wald sterben.; Atlantikströmung – Süßwasser aus dem Eis macht das Wasser leichter und die Strömung schwächer.
-- Erklärung: Bei jedem Kippelement verstärkt die erste Folge sich selbst. Das macht das Kippen aus.
-- Link: [../?via=tutor#rueckkopplungen](../?via=tutor#rueckkopplungen)
-
-### Aufgabe kippen-aussagen
-
-- Aufgabe: Welche Aussagen zu Kippelementen stimmen?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ab einer Schwelle verstärkt sich die Änderung von selbst. – Das ist die Rückkopplung. Sie macht aus einer kleinen Änderung eine große.
-  - ✓ Nach dem Kippen reicht es meist nicht, die Erwärmung auf den alten Wert zu senken. – Der Weg zurück liegt woanders als der Weg hin, wie bei der Kugel.
-  - ✗ Kippelemente reagieren immer ganz langsam und gleichmäßig auf die Erwärmung. – Nahe der Schwelle kann eine kleine Änderung eine große Folge haben.
-  - ✗ Wo die Schwellen liegen, ist genau berechnet. – Es sind Schätzungen mit Spannen von oft mehreren Kelvin.
-- Lösung: Ab einer Schwelle verstärkt sich die Änderung von selbst.; Nach dem Kippen reicht es meist nicht, die Erwärmung auf den alten Wert zu senken.
-- Erklärung: Kippelemente sind unsicher und können sich selbst verstärken. Darum vermeidet man, sich den Schwellen zu nähern.
-- Link: [../?via=tutor#kippen-aussagen](../?via=tutor#kippen-aussagen)
-
-### Aufgabe kette-groenland
-
-- Aufgabe: Ordne die Kette der Selbstverstärkung beim Grönland-Eisschild.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Erwärmung lässt die Oberfläche des Eises tauen., 2. Die Oberfläche liegt tiefer., 3. In tieferen Lagen ist die Luft wärmer., 4. Es taut noch mehr.
-- Erklärung: Der letzte Schritt führt wieder zum ersten: Das ist die Rückkopplung.
-- Link: [../?via=tutor#kette-groenland](../?via=tutor#kette-groenland)

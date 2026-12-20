@@ -50,7 +50,7 @@ Die Sonne strahlt im Mittel **340 W/m²** auf die Erde (gemittelt über die ganz
 Teil wird zurückgeworfen. Das **Rückstrahlvermögen** (**Albedo**) sagt, welcher Anteil: 0,30 heißt 30 %. Den
 Rest nimmt die Erde auf, und sie strahlt Wärme ab. Im **Gleichgewicht** gibt sie genauso viel ab, wie sie
 aufnimmt. Diese Zeichnung hat noch keine Lufthülle. Stelle die Albedo um und sieh zu: Das Thermometer
-nähert sich dem neuen Gleichgewicht, in Runden zu je 2 s. Sage vorher, in welche Richtung es geht.
+nähert sich dem neuen Gleichgewicht, in sechs Runden zu je 2 s (zusammen 12 s). Sage vorher, in welche Richtung es geht.
 
 Interaktiv: Die Sonne strahlt 340 W/m² auf die Erde. Bei einer Albedo von 0,30 werden 102 W/m² zurückgeworfen, die Erde nimmt 238 W/m² auf und gibt im Gleichgewicht 238 W/m² Wärmestrahlung ab. Ihre Oberfläche hat dann etwa −19 °C. Bei einer Albedo von 0,40 nimmt sie nur 204 W/m² auf und kühlt auf etwa −28 °C ab.
 
@@ -77,19 +77,27 @@ gleich sind.
 
 ### Übung
 
+- Aufgabe `ausgleich-schritte` (unten)
+
 - Aufgabe `bilanz-lesen` (unten)
+
+- Aufgabe `flaechen-vergleich` (unten)
+
+- Aufgabe `schmelzen-aufnahme` (unten)
 
 - Aufgabe `albedo-vorhersage` (unten)
 
-- Aufgabe `flaeche-aufnahme` (unten)
+### Aufgabe ausgleich-schritte
 
-- Aufgabe `ausgleich-schritte` (unten)
-
-- Aufgabe `schnee-wald` (unten)
+- Aufgabe: Die Albedo einer Eisfläche sinkt, weil das Eis schmilzt. Ordne die Schritte, die danach folgen.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Das Rückstrahlvermögen sinkt., 2. Die Erde nimmt mehr Strahlung auf, als sie abgibt., 3. Die Erde wird wärmer., 4. Die Erde strahlt mehr Wärme ab., 5. Aufnahme und Abgabe sind wieder gleich.
+- Erklärung: Die Erde gleicht Aufnahme und Abgabe aus. Wird sie wärmer, gibt sie mehr ab, bis beides wieder gleich ist.
+- Link: [../?via=tutor#ausgleich-schritte](../?via=tutor#ausgleich-schritte)
 
 ### Aufgabe bilanz-lesen
 
-- Was zu tun ist: Eine Zeichnung der Erde mit Pfeilen und Zahlen: Sonne, zurück, abgegeben. Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt. Oder: Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind wählt aus vier Aussagen mit Begründung. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit. Oder: Eine Skala des CO₂-Gehalts mit den Marken vorher und nachher. Das Kind gibt die Änderung der Temperatur im Gleichgewicht in K an, mit Vorzeichen. Nach einer richtigen Antwort läuft die Änderung in Echtzeit.
+- Was zu tun ist: Eine Zeichnung der Erde mit Pfeilen: Sonne in W/m², Rückstrahlvermögen als Zahl, abgegeben in W/m². Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt. Oder: Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind wählt aus vier Aussagen mit Begründung. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit. Oder: Eine Skala des CO₂-Gehalts mit den Marken vorher und nachher. Das Kind gibt die Änderung der Temperatur im Gleichgewicht in K an, mit Vorzeichen. Nach einer richtigen Antwort läuft die Änderung in Echtzeit.
 - Aufgabe: „Die Zeichnung zeigt, wie viel die Sonne einstrahlt, was zurückgeworfen wird und was die Erde abgibt. Was geschieht danach mit der Temperatur der Erde? {angaben}“
 - Antwortformat: Je nach Aufgabe: eine Option wählen oder eine Zahl in K eingeben (Komma oder Punkt, mit Vorzeichen); danach „Prüfen“.
 - Was als richtig zählt: Richtig ist: aufgenommen größer als abgegeben heißt wärmer, kleiner heißt kälter, gleich heißt gleich; bei der Albedo die Richtung mit der Begründung „mehr oder weniger aufgenommen als abgegeben“; beim CO₂ die Zahl der Verdopplungen mal die Erwärmung je Verdopplung, auf einen halben Kelvin genau.
@@ -106,78 +114,127 @@ gleich sind.
 
 ```
 Nr. | angaben | Lösung | F1 | F2
-1 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 292 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-2 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 228 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
-3 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 224 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-4 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 238 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-5 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 214 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-6 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 242 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie steigt. | – | Sie sinkt.
-7 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 268 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
-8 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 272 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-9 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 234 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
-10 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 184 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie steigt. | – | Sie sinkt.
-11 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 258 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-12 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 204 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-13 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 228 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie steigt. | – | Sie sinkt.
-14 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 224 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
-15 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 238 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-16 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 214 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-17 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 242 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie steigt. | – | Sie sinkt.
-18 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 272 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-19 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 234 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-20 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 184 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie steigt. | – | Sie sinkt.
-21 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 258 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
-22 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 204 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-23 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 292 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-24 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 228 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie steigt. | – | Sie sinkt.
-25 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 224 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-26 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 238 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-27 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 214 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
-28 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 242 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
-29 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 268 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-30 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 272 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-31 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 234 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-32 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 258 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
-33 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 204 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-34 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 228 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
-35 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 224 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
-36 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 268 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-37 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 184 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie steigt. | – | Sie sinkt.
-38 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 258 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-39 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 238 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-40 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 214 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
-41 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 242 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie steigt. | – | Sie sinkt.
-42 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 268 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-43 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 272 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-44 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 234 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-45 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 242 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie steigt. | – | Sie sinkt.
-46 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 272 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-47 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 184 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
-48 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 258 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-49 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 292 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-50 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 228 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie steigt. | – | Sie sinkt.
-51 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 214 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-52 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 268 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
-53 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 272 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-54 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 184 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
-55 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 204 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-56 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 238 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-57 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 268 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
-58 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 234 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
-59 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 184 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie steigt. | – | Sie sinkt.
-60 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 204 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-61 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 224 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-62 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 258 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
-63 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 136 W/m², Erde (abgegeben) 204 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
-64 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 292 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
-65 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 102 W/m², Erde (abgegeben) 228 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie steigt. | – | Sie sinkt.
-66 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 242 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
-67 | Die Zeichnung zeigt: Sonne 340 W/m², zurück 68 W/m², Erde (abgegeben) 292 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
+1 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 292 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+2 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 228 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
+3 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 224 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+4 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 238 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+5 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 214 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+6 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 242 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie steigt. | – | Sie sinkt.
+7 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 268 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
+8 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 272 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+9 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 234 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
+10 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 184 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie steigt. | – | Sie sinkt.
+11 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 258 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+12 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 204 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+13 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 228 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie steigt. | – | Sie sinkt.
+14 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 224 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
+15 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 238 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+16 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 214 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+17 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 242 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie steigt. | – | Sie sinkt.
+18 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 272 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+19 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 234 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+20 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 184 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie steigt. | – | Sie sinkt.
+21 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 258 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
+22 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 204 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+23 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 292 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+24 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 228 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie steigt. | – | Sie sinkt.
+25 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 224 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+26 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 238 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+27 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 214 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
+28 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 242 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
+29 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 268 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+30 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 272 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+31 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 234 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+32 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 258 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
+33 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 204 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+34 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 228 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
+35 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 224 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
+36 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 268 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+37 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 184 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie steigt. | – | Sie sinkt.
+38 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 258 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+39 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 238 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+40 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 214 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
+41 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 242 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie steigt. | – | Sie sinkt.
+42 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 268 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+43 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 272 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+44 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 234 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+45 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 242 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie steigt. | – | Sie sinkt.
+46 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 272 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+47 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 184 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
+48 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 258 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+49 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 292 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+50 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 228 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie steigt. | – | Sie sinkt.
+51 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 214 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+52 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 268 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
+53 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 272 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+54 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 184 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
+55 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 204 W/m². Zur Wahl: Sie steigt. Sie bleibt gleich. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+56 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 238 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+57 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 268 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie sinkt. | Sie steigt. | –
+58 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 234 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
+59 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 184 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie steigt. | – | Sie sinkt.
+60 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 204 W/m². Zur Wahl: Sie bleibt gleich. Sie steigt. Sie sinkt. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+61 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 224 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+62 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 258 W/m². Zur Wahl: Sie steigt. Sie sinkt. Sie bleibt gleich. | Sie sinkt. | Sie steigt. | –
+63 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,4, Erde (abgegeben) 204 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie bleibt gleich. | Sie steigt. | Sie sinkt.
+64 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 292 W/m². Zur Wahl: Sie bleibt gleich. Sie sinkt. Sie steigt. | Sie sinkt. | Sie steigt. | –
+65 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,3, Erde (abgegeben) 228 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie steigt. | – | Sie sinkt.
+66 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 242 W/m². Zur Wahl: Sie sinkt. Sie steigt. Sie bleibt gleich. | Sie steigt. | – | Sie sinkt.
+67 | Die Zeichnung zeigt: Sonne 340 W/m², Rückstrahlvermögen 0,2, Erde (abgegeben) 292 W/m². Zur Wahl: Sie sinkt. Sie bleibt gleich. Sie steigt. | Sie sinkt. | Sie steigt. | –
+```
+
+### Aufgabe flaechen-vergleich
+
+- Aufgabe: „Fläche A hat das Rückstrahlvermögen {p.aA} und wird von {p.eA} W/m² getroffen. Fläche B hat {p.aB} und wird von {p.eB} W/m² getroffen. Welche Fläche nimmt mehr Strahlung auf?“
+- Antwortformat: eine Antwort wählen
+- Tipp der App: „Wie viel Prozent bleiben bei jeder Fläche, und wie viele W/m² sind das?“
+- Lösungsweg:
+  - Aufgenommen wird Strahlung mal (1 minus Albedo): A nimmt {p.eA} · (1 − {p.aA}) auf, B nimmt {p.eB} · (1 − {p.aB}) auf. Die größere Zahl gewinnt.
+- Typische Fehler und was die App sagt:
+  - F1: „Du hast nur auf das Rückstrahlvermögen geachtet. Wie viel aufgenommen wird, hängt auch davon ab, wie viel auf die Fläche trifft. Rechne für beide: Einstrahlung mal der Anteil, der bleibt.“
+- Link zu Nummer n: `../?flaechen-vergleich=n&via=tutor#flaechen-vergleich`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | p.aA | p.eA | p.aB | p.eB | Zur Wahl | Lösung | F1
+1 | 0,1 | 200 | 0,5 | 500 | Fläche A; Fläche B | Fläche B | Fläche A
+2 | 0,4 | 500 | 0,1 | 200 | Fläche A; Fläche B | Fläche A | Fläche B
+3 | 0,2 | 200 | 0,8 | 1000 | Fläche A; Fläche B | Fläche B | Fläche A
+4 | 0,1 | 300 | 0,6 | 900 | Fläche A; Fläche B | Fläche B | Fläche A
+5 | 0,3 | 1000 | 0,1 | 500 | Fläche A; Fläche B | Fläche A | Fläche B
+6 | 0,2 | 300 | 0,6 | 800 | Fläche A; Fläche B | Fläche B | Fläche A
+7 | 0,6 | 1000 | 0,3 | 400 | Fläche A; Fläche B | Fläche A | Fläche B
+8 | 0,7 | 900 | 0,2 | 300 | Fläche A; Fläche B | Fläche A | Fläche B
+9 | 0,5 | 1000 | 0,2 | 400 | Fläche A; Fläche B | Fläche A | Fläche B
+```
+
+### Aufgabe schmelzen-aufnahme
+
+- Aufgabe: „Eine Eisfläche hat das Rückstrahlvermögen {p.a1}. Sie schmilzt, danach ist das Rückstrahlvermögen {p.a2}. Wievielmal so viel Strahlung nimmt die Fläche danach auf?“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Wie viel Prozent der Strahlung werden vorher aufgenommen, wie viel nachher?“
+- Lösungsweg:
+  - Vorher werden 1 − {p.a1} aufgenommen, nachher 1 − {p.a2}. Das Verhältnis ist der Faktor: {answer}.
+- Typische Fehler und was die App sagt:
+  - F1: „Du hast die Rückstrahlvermögen durcheinander geteilt. Aufgenommen wird nicht das Rückstrahlvermögen, sondern der Rest. Vergleiche, wie viel vorher und nachher aufgenommen wird.“
+- Link zu Nummer n: `../?schmelzen-aufnahme=n&via=tutor#schmelzen-aufnahme`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
+
+```
+Nr. | p.a1 | p.a2 | Lösung | F1
+1 | 0,6 | 0,1 | 2,25 (erlaubte Abweichung: 0,05) | 6
+2 | 0,5 | 0,1 | 1,8 (erlaubte Abweichung: 0,05) | 5
+3 | 0,6 | 0,3 | 1,75 (erlaubte Abweichung: 0,05) | 2
+4 | 0,85 | 0,1 | 6 (erlaubte Abweichung: 0,05) | 8,5
+5 | 0,8 | 0,1 | 4,5 (erlaubte Abweichung: 0,05) | 8
+6 | 0,8 | 0,3 | 3,5 (erlaubte Abweichung: 0,05) | 2,7
+7 | 0,9 | 0,3 | 7 (erlaubte Abweichung: 0,05) | 3
+8 | 0,7 | 0,1 | 3 (erlaubte Abweichung: 0,05) | 7
 ```
 
 ### Aufgabe albedo-vorhersage
 
-- Was zu tun ist: Eine Zeichnung der Erde mit Pfeilen und Zahlen: Sonne, zurück, abgegeben. Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt. Oder: Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind wählt aus vier Aussagen mit Begründung. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit. Oder: Eine Skala des CO₂-Gehalts mit den Marken vorher und nachher. Das Kind gibt die Änderung der Temperatur im Gleichgewicht in K an, mit Vorzeichen. Nach einer richtigen Antwort läuft die Änderung in Echtzeit.
+- Was zu tun ist: Eine Zeichnung der Erde mit Pfeilen: Sonne in W/m², Rückstrahlvermögen als Zahl, abgegeben in W/m². Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt. Oder: Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind wählt aus vier Aussagen mit Begründung. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit. Oder: Eine Skala des CO₂-Gehalts mit den Marken vorher und nachher. Das Kind gibt die Änderung der Temperatur im Gleichgewicht in K an, mit Vorzeichen. Nach einer richtigen Antwort läuft die Änderung in Echtzeit.
 - Aufgabe: „Das Rückstrahlvermögen ändert sich von „vorher“ auf „nachher“. Die Sonne strahlt gleich stark. Was passiert mit der Erde? {angaben}“
 - Antwortformat: Je nach Aufgabe: eine Option wählen oder eine Zahl in K eingeben (Komma oder Punkt, mit Vorzeichen); danach „Prüfen“.
 - Was als richtig zählt: Richtig ist: aufgenommen größer als abgegeben heißt wärmer, kleiner heißt kälter, gleich heißt gleich; bei der Albedo die Richtung mit der Begründung „mehr oder weniger aufgenommen als abgegeben“; beim CO₂ die Zahl der Verdopplungen mal die Erwärmung je Verdopplung, auf einen halben Kelvin genau.
@@ -262,81 +319,3 @@ Nr. | angaben | Lösung | F3 | F4 | F5
 66 | Die Skala zeigt das Rückstrahlvermögen vorher 30 % und nachher 40 %. Zur Wahl: Kälter: Die Erde nimmt weniger auf, als sie abgibt, bis beides wieder gleich ist. Wärmer: Die Erde nimmt mehr auf, als sie abgibt, bis beides wieder gleich ist. Gleich: Die Sonne strahlt gleich stark, darum bleibt die Temperatur gleich. Kälter: Die Erde bleibt im Ungleichgewicht, die Temperatur ändert sich immer weiter. | Kälter: Die Erde nimmt weniger auf, als sie abgibt, bis beides wieder gleich ist. | Wärmer: Die Erde nimmt mehr auf, als sie abgibt, bis beides wieder gleich ist. | Gleich: Die Sonne strahlt gleich stark, darum bleibt die Temperatur gleich. | Kälter: Die Erde bleibt im Ungleichgewicht, die Temperatur ändert sich immer weiter.
 67 | Die Skala zeigt das Rückstrahlvermögen vorher 40 % und nachher 30 %. Zur Wahl: Wärmer: Die Erde bleibt im Ungleichgewicht, die Temperatur ändert sich immer weiter. Kälter: Die Erde nimmt weniger auf, als sie abgibt, bis beides wieder gleich ist. Wärmer: Die Erde nimmt mehr auf, als sie abgibt, bis beides wieder gleich ist. Gleich: Die Sonne strahlt gleich stark, darum bleibt die Temperatur gleich. | Wärmer: Die Erde nimmt mehr auf, als sie abgibt, bis beides wieder gleich ist. | Kälter: Die Erde nimmt weniger auf, als sie abgibt, bis beides wieder gleich ist. | Gleich: Die Sonne strahlt gleich stark, darum bleibt die Temperatur gleich. | Wärmer: Die Erde bleibt im Ungleichgewicht, die Temperatur ändert sich immer weiter.
 ```
-
-### Aufgabe flaeche-aufnahme
-
-- Aufgabe: „Auf eine Fläche mit dem Rückstrahlvermögen {a} trifft Sonnenstrahlung mit {E} W/m². Wie viele W/m² nimmt die Fläche auf?“
-- Antwortformat: eine Zahl eintippen (W/m²)
-- Tipp der App: „Wie viel Prozent werden zurückgeworfen, und wie viel Prozent bleiben?“
-- Lösungsweg:
-  - $E \cdot (1 - a) = {E} \cdot (1 - {a}) = {answer}$ W/m²: Der Anteil {a} wird zurückgeworfen, der Rest wird aufgenommen.
-- Typische Fehler und was die App sagt:
-  - F1: „Das ist der Teil, der zurückgeworfen wird. Aufgenommen wird der Rest.“
-  - F2: „Du hast die Albedo von der Strahlung abgezogen, aber die Albedo ist ein Anteil und keine Leistung.“
-- Link zu Nummer n: `../?flaeche-aufnahme=n&via=tutor#flaeche-aufnahme`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
-
-```
-Nr. | a | E | Lösung | F1 | F2
-1 | 0,2 | 400 | 320 W/m² | 80 | 399,8
-2 | 0,7 | 200 | 60 W/m² | 140 | 199,3
-3 | 0,4 | 500 | 300 W/m² | 200 | 499,6
-4 | 0,8 | 300 | 60 W/m² | 240 | 299,2
-5 | 0,4 | 300 | 180 W/m² | 120 | 299,6
-6 | 0,1 | 500 | 450 W/m² | 50 | 499,9
-7 | 0,9 | 200 | 20 W/m² | 180 | 199,1
-8 | 0,3 | 200 | 140 W/m² | 60 | 199,7
-9 | 0,4 | 200 | 120 W/m² | 80 | 199,6
-10 | 0,1 | 200 | 180 W/m² | 20 | 199,9
-11 | 0,7 | 300 | 90 W/m² | 210 | 299,3
-12 | 0,8 | 200 | 40 W/m² | 160 | 199,2
-13 | 0,9 | 1000 | 100 W/m² | 900 | 999,1
-14 | 0,2 | 200 | 160 W/m² | 40 | 199,8
-15 | 0,8 | 500 | 100 W/m² | 400 | 499,2
-16 | 0,1 | 300 | 270 W/m² | 30 | 299,9
-17 | 0,7 | 1000 | 300 W/m² | 700 | 999,3
-18 | 0,1 | 1000 | 900 W/m² | 100 | 999,9
-19 | 0,4 | 1000 | 600 W/m² | 400 | 999,6
-20 | 0,2 | 500 | 400 W/m² | 100 | 499,8
-21 | 0,9 | 400 | 40 W/m² | 360 | 399,1
-22 | 0,8 | 1000 | 200 W/m² | 800 | 999,2
-23 | 0,6 | 400 | 160 W/m² | 240 | 399,4
-24 | 0,6 | 500 | 200 W/m² | 300 | 499,4
-25 | 0,3 | 400 | 280 W/m² | 120 | 399,7
-26 | 0,6 | 200 | 80 W/m² | 120 | 199,4
-27 | 0,3 | 500 | 350 W/m² | 150 | 499,7
-28 | 0,8 | 400 | 80 W/m² | 320 | 399,2
-29 | 0,1 | 400 | 360 W/m² | 40 | 399,9
-30 | 0,6 | 300 | 120 W/m² | 180 | 299,4
-31 | 0,9 | 300 | 30 W/m² | 270 | 299,1
-32 | 0,2 | 1000 | 800 W/m² | 200 | 999,8
-33 | 0,3 | 300 | 210 W/m² | 90 | 299,7
-34 | 0,2 | 300 | 240 W/m² | 60 | 299,8
-35 | 0,4 | 400 | 240 W/m² | 160 | 399,6
-36 | 0,3 | 1000 | 700 W/m² | 300 | 999,7
-37 | 0,9 | 500 | 50 W/m² | 450 | 499,1
-38 | 0,7 | 400 | 120 W/m² | 280 | 399,3
-39 | 0,6 | 1000 | 400 W/m² | 600 | 999,4
-40 | 0,7 | 500 | 150 W/m² | 350 | 499,3
-```
-
-### Aufgabe ausgleich-schritte
-
-- Aufgabe: Die Albedo einer Eisfläche sinkt, weil das Eis schmilzt. Ordne die Schritte, die danach folgen.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Das Rückstrahlvermögen sinkt., 2. Die Erde nimmt mehr Strahlung auf, als sie abgibt., 3. Die Erde wird wärmer., 4. Die Erde strahlt mehr Wärme ab., 5. Aufnahme und Abgabe sind wieder gleich.
-- Erklärung: Die Erde gleicht Aufnahme und Abgabe aus. Wird sie wärmer, gibt sie mehr ab, bis beides wieder gleich ist.
-- Link: [../?via=tutor#ausgleich-schritte](../?via=tutor#ausgleich-schritte)
-
-### Aufgabe schnee-wald
-
-- Aufgabe: Neuschnee hat eine Albedo von etwa 0,85, ein Wald von etwa 0,12. Auf beide scheint gleich viel Sonne. Was stimmt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Wald nimmt viel mehr Strahlung auf, weil er weniger zurückwirft. – Der Wald nimmt etwa 88 % auf, der Schnee nur etwa 15 %.
-  - ✗ Der Schnee nimmt mehr Strahlung auf, denn hell heißt, dass viel Licht angenommen wird. – Hell heißt, dass viel zurückgeworfen wird. Aufgenommen wird der Rest.
-  - ✗ Beide nehmen gleich viel auf, denn auf beide scheint gleich viel Sonne. – Wie viel trifft, ist gleich. Wie viel davon aufgenommen wird, hängt von der Albedo ab.
-  - ✗ Der Schnee gibt keine Wärmestrahlung ab, denn er ist kalt und hell. – Jeder Körper gibt Wärmestrahlung ab, auch Schnee.
-- Lösung: Der Wald nimmt viel mehr Strahlung auf, weil er weniger zurückwirft.
-- Erklärung: Aufnahme = Strahlung mal (1 minus Albedo). Eine kleine Albedo heißt viel Aufnahme.
-- Link: [../?via=tutor#schnee-wald](../?via=tutor#schnee-wald)

@@ -48,7 +48,7 @@ Nach dieser Seite kannst du erklären, wie die Lufthülle die Erde wärmer macht
 
 Jetzt hat die Erde eine Lufthülle. Sonnenstrahlung ist kurzwellig und kommt fast ungehindert durch. Der Boden
 gibt langwellige Wärmestrahlung ab. **Treibhausgase** wie Wasserdampf und CO₂ halten einen Teil davon zurück
-und strahlen die Hälfte davon zum Boden zurück: die **Gegenstrahlung**. Stelle den CO₂-Gehalt ein. Das Bild
+und strahlen die Hälfte davon zum Boden zurück: die **Gegenstrahlung**. Stelle den CO₂-Gehalt ein (ppm heißt: Teile pro Million, 280 ppm sind 280 von einer Million Teilchen der Luft). Das Bild
 ist ein vereinfachtes Modell mit einer einzigen Schicht Luft. Sage vorher, wie warm es bei 560 ppm wird, und
 sieh nach.
 
@@ -61,38 +61,88 @@ Lufthülle macht sie um etwa 33 K wärmer. Er macht Leben möglich. (Das einfach
 zeigt etwa 14 °C und −19 °C.)
 
 **Menschengemachter Treibhauseffekt:** Der Mensch bringt durch Kohle, Öl und Gas zusätzliches CO₂ in die Luft.
-Es stieg von etwa 280 ppm vor der Industrie auf über 420 ppm. Im Modell bringt jede Verdopplung etwa 3 K.
+Es stieg von etwa 280 ppm vor der Industrie auf über 420 ppm. Im Modell bringt jede Verdopplung etwa 3 K. Dieser Wert ist im Modell so eingestellt, dass er zur Forschung
+passt. Das echte Klima hat weitere Rückkopplungen, und die gemessene Gegenstrahlung ist größer als im Bild.
 Der Weltklimarat (IPCC) nennt für die echte Erde 3 K als besten Wert, wahrscheinlich zwischen 2,5 und 4 K:
-So genau ist es nicht bekannt. Seit 1850 bis 1900 ist es im Mittel etwa 1,1 K wärmer geworden. Das Gleichgewicht
-ist noch nicht erreicht, denn die Ozeane erwärmen sich langsam.
+So genau ist es nicht bekannt. Im Mittel 2011 bis 2020 war es etwa 1,1 K wärmer als 1850 bis 1900, 2024 etwa 1,5 K.
+Das Gleichgewicht ist noch nicht erreicht, denn die Ozeane erwärmen sich langsam: In Wirklichkeit dauert die
+Anpassung Jahrzehnte bis Jahrhunderte.
 
 Treibhauseffekt und Ozonloch sind verschieden:
 - Frage | Treibhauseffekt | Ozonloch
-- Was ist betroffen? | Wärmestrahlung der Erde | UV-Strahlung der Sonne
-- Ursache | CO₂, Methan, Wasserdampf | FCKW
-- Folge | Erde wird wärmer | mehr UV am Boden
+- Strahlung | Wärme der Erde | UV der Sonne
+- Ursache | CO₂, Methan | FCKW
+- Folge | Erde wärmer | mehr UV am Boden
 
 **Merke: Merke**
 
 Treibhausgase erzeugen keine Wärme, sie halten Wärmestrahlung zurück. Der Name kommt vom Gewächshaus. Dort
-hält das Glas aber vor allem warme Luft fest, die Vorgänge sind nicht dieselben. Und das Ozonloch hat mit
-dem Treibhauseffekt nichts zu tun.
+hält das Glas aber vor allem warme Luft fest, die Vorgänge sind nicht dieselben. Das Ozonloch ist ein
+anderes Problem: Es lässt mehr UV durch und erwärmt die Erde nicht. Nur die FCKW gehören zu beidem, denn
+sie zerstören Ozon und sind auch Treibhausgase.
 
 ### Übung
 
-- Aufgabe `co2-vorhersage` (unten)
-
-- Aufgabe `treibhaus-oder-ozon` (unten)
+- Aufgabe `natuerlich-menschengemacht` (unten)
 
 - Aufgabe `kette-co2` (unten)
 
-- Aufgabe `natuerlich-menschengemacht` (unten)
+- Aufgabe `treibhaus-oder-ozon` (unten)
 
 - Aufgabe `spanne-sensitivitaet` (unten)
 
+- Aufgabe `co2-vorhersage` (unten)
+
+### Aufgabe natuerlich-menschengemacht
+
+- Aufgabe: Welche Aussagen stimmen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Das Ozonloch erklärt die Erwärmung seit 1850. – Das Ozonloch betrifft UV-Strahlung und gibt es erst seit etwa 1980.
+  - ✓ Ohne natürlichen Treibhauseffekt wäre die Erde im Mittel rund 33 K kälter. – Statt etwa 15 °C hätte sie etwa −18 °C.
+  - ✗ Der Treibhauseffekt entsteht erst durch den Menschen. – Den natürlichen Effekt gibt es schon immer. Der Mensch verstärkt ihn.
+  - ✓ Der Mensch verstärkt den Effekt vor allem durch CO₂ aus Kohle, Öl und Gas. – Der CO₂-Gehalt ist von etwa 280 ppm auf über 420 ppm gestiegen.
+- Lösung: Ohne natürlichen Treibhauseffekt wäre die Erde im Mittel rund 33 K kälter.; Der Mensch verstärkt den Effekt vor allem durch CO₂ aus Kohle, Öl und Gas.
+- Erklärung: Natürlicher und menschengemachter Treibhauseffekt wirken auf dieselbe Weise, nur ist der zweite zusätzlich.
+- Link: [../?via=tutor#natuerlich-menschengemacht](../?via=tutor#natuerlich-menschengemacht)
+
+### Aufgabe kette-co2
+
+- Aufgabe: Ordne die Kette der Folgen, wenn der CO₂-Gehalt steigt.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Der CO₂-Gehalt der Luft steigt., 2. Die Luft hält mehr Wärmestrahlung der Erde zurück., 3. Die Gegenstrahlung zum Boden wird größer., 4. Die Erdoberfläche wird wärmer., 5. Die Erde strahlt mehr ab, bis ein neues Gleichgewicht erreicht ist.
+- Erklärung: Mehr Treibhausgas heißt mehr Gegenstrahlung. Der Boden wird wärmer, bis er genug abstrahlt.
+- Link: [../?via=tutor#kette-co2](../?via=tutor#kette-co2)
+
+### Aufgabe treibhaus-oder-ozon
+
+- Aufgabe: Welche Aussage passt zum Treibhauseffekt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Treibhausgase lassen die Wärmestrahlung der Erde ins All, aber halten das Sonnenlicht zurück. – Es ist umgekehrt: Das Sonnenlicht kommt durch, die Wärmestrahlung der Erde wird zurückgehalten.
+  - ✗ Treibhausgase erzeugen selbst Wärme, sobald die Sonne sie bescheint, wie ein Heizkörper. – Treibhausgase erzeugen keine Wärme. Sie halten Wärmestrahlung der Erde zurück.
+  - ✗ Ein Loch in der Ozonschicht lässt zu viel Sonnenwärme auf die Erde und erwärmt sie. – Das Ozonloch lässt mehr UV-Strahlung durch, das ist etwas anderes als der Treibhauseffekt. Es erwärmt die Erde nicht.
+  - ✓ Treibhausgase halten einen Teil der Wärmestrahlung zurück, die von der Erde ins All geht. – Dadurch muss der Boden wärmer werden, bis er genug abgibt.
+- Lösung: Treibhausgase halten einen Teil der Wärmestrahlung zurück, die von der Erde ins All geht.
+- Erklärung: Treibhauseffekt und Ozonloch haben verschiedene Ursachen und betreffen verschiedene Strahlung.
+- Link: [../?via=tutor#treibhaus-oder-ozon](../?via=tutor#treibhaus-oder-ozon)
+
+### Aufgabe spanne-sensitivitaet
+
+- Aufgabe: Der IPCC gibt für eine Verdopplung des CO₂-Gehalts 3 K an, wahrscheinlich zwischen 2,5 und 4 K. Was bedeutet das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Es sind zwischen 2,5 und 4 Verdopplungen nötig, bis es 3 K wärmer wird. – Die Zahlen geben die Erwärmung je Verdopplung an, nicht die Zahl der Verdopplungen.
+  - ✗ Die Forschung weiß dazu nichts Sicheres, deshalb kann man nichts sagen. – Die Forschung kennt die Richtung sicher und die Spanne mit hoher Wahrscheinlichkeit. Nur der genaue Wert ist unsicher.
+  - ✓ Der Wert ist nicht genau bekannt, er liegt wahrscheinlich in der Spanne. – Die Spanne zeigt die Unsicherheit der Forschung. Auch 2,5 K sind eine deutliche Erwärmung.
+  - ✗ Die Erde wird genau 3 K wärmer, die Spanne ist nur ein kleiner Messfehler. – Es ist kein Messfehler, sondern eine Unsicherheit, weil das Klima viele Rückkopplungen hat.
+- Lösung: Der Wert ist nicht genau bekannt, er liegt wahrscheinlich in der Spanne.
+- Erklärung: Eine Spanne sagt, wie sicher ein Wert ist. Eine kleine Unsicherheit nimmt nicht die Aussage weg.
+- Link: [../?via=tutor#spanne-sensitivitaet](../?via=tutor#spanne-sensitivitaet)
+
 ### Aufgabe co2-vorhersage
 
-- Was zu tun ist: Eine Zeichnung der Erde mit Pfeilen und Zahlen: Sonne, zurück, abgegeben. Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt. Oder: Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind wählt aus vier Aussagen mit Begründung. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit. Oder: Eine Skala des CO₂-Gehalts mit den Marken vorher und nachher. Das Kind gibt die Änderung der Temperatur im Gleichgewicht in K an, mit Vorzeichen. Nach einer richtigen Antwort läuft die Änderung in Echtzeit.
+- Was zu tun ist: Eine Zeichnung der Erde mit Pfeilen: Sonne in W/m², Rückstrahlvermögen als Zahl, abgegeben in W/m². Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt. Oder: Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind wählt aus vier Aussagen mit Begründung. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit. Oder: Eine Skala des CO₂-Gehalts mit den Marken vorher und nachher. Das Kind gibt die Änderung der Temperatur im Gleichgewicht in K an, mit Vorzeichen. Nach einer richtigen Antwort läuft die Änderung in Echtzeit.
 - Aufgabe: „Der CO₂-Gehalt der Luft ändert sich von „vorher“ auf „nachher“. Um wie viel Kelvin ändert sich die Temperatur der Erde im Gleichgewicht, nach dem Modell der Seite? {angaben}“
 - Antwortformat: Je nach Aufgabe: eine Option wählen oder eine Zahl in K eingeben (Komma oder Punkt, mit Vorzeichen); danach „Prüfen“.
 - Was als richtig zählt: Richtig ist: aufgenommen größer als abgegeben heißt wärmer, kleiner heißt kälter, gleich heißt gleich; bei der Albedo die Richtung mit der Begründung „mehr oder weniger aufgenommen als abgegeben“; beim CO₂ die Zahl der Verdopplungen mal die Erwärmung je Verdopplung, auf einen halben Kelvin genau.
@@ -118,50 +168,3 @@ Nr. | angaben | Lösung | F6 | F7
 7 | Die Skala zeigt den CO₂-Gehalt vorher bei 1120 ppm und nachher bei 560 ppm. Gib die Änderung der Temperatur in K an. | -3,2 K | -1,5 K | 3,2 K
 8 | Die Skala zeigt den CO₂-Gehalt vorher bei 140 ppm und nachher bei 280 ppm. Gib die Änderung der Temperatur in K an. | 2,9 K | – | -2,9 K
 ```
-
-### Aufgabe treibhaus-oder-ozon
-
-- Aufgabe: Welche Aussage passt zum Treibhauseffekt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Treibhausgase halten einen Teil der Wärmestrahlung der Erde zurück. – Dadurch muss der Boden wärmer werden, bis er genug abgibt.
-  - ✗ Durch das Ozonloch kommt mehr Sonnenwärme zur Erde und erwärmt sie. – Das Ozonloch lässt mehr UV-Strahlung durch, das ist etwas anderes als der Treibhauseffekt.
-  - ✗ Treibhausgase erzeugen Wärme, sobald die Sonne sie bescheint. – Treibhausgase erzeugen keine Wärme. Sie halten Wärmestrahlung der Erde zurück.
-  - ✗ FCKW sind die wichtigste Ursache für die Erwärmung der Erde. – FCKW sind die Ursache des Ozonlochs. Für die Erwärmung ist vor allem CO₂ wichtig.
-- Lösung: Treibhausgase halten einen Teil der Wärmestrahlung der Erde zurück.
-- Erklärung: Treibhauseffekt und Ozonloch haben verschiedene Ursachen und betreffen verschiedene Strahlung.
-- Link: [../?via=tutor#treibhaus-oder-ozon](../?via=tutor#treibhaus-oder-ozon)
-
-### Aufgabe kette-co2
-
-- Aufgabe: Ordne die Kette der Folgen, wenn der CO₂-Gehalt steigt.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der CO₂-Gehalt der Luft steigt., 2. Die Luft hält mehr Wärmestrahlung der Erde zurück., 3. Die Gegenstrahlung zum Boden wird größer., 4. Die Erdoberfläche wird wärmer., 5. Die Erde strahlt mehr ab, bis ein neues Gleichgewicht erreicht ist.
-- Erklärung: Mehr Treibhausgas heißt mehr Gegenstrahlung. Der Boden wird wärmer, bis er genug abstrahlt.
-- Link: [../?via=tutor#kette-co2](../?via=tutor#kette-co2)
-
-### Aufgabe natuerlich-menschengemacht
-
-- Aufgabe: Welche Aussagen stimmen?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ohne natürlichen Treibhauseffekt wäre die Erde im Mittel rund 33 K kälter. – Statt etwa 15 °C hätte sie etwa −18 °C.
-  - ✗ Der Treibhauseffekt entsteht erst durch den Menschen. – Den natürlichen Effekt gibt es schon immer. Der Mensch verstärkt ihn.
-  - ✓ Der Mensch verstärkt den Effekt vor allem durch CO₂ aus Kohle, Öl und Gas. – Der CO₂-Gehalt ist von etwa 280 ppm auf über 420 ppm gestiegen.
-  - ✗ Das Ozonloch erklärt die Erwärmung seit 1850. – Das Ozonloch betrifft UV-Strahlung und gibt es erst seit etwa 1980.
-- Lösung: Ohne natürlichen Treibhauseffekt wäre die Erde im Mittel rund 33 K kälter.; Der Mensch verstärkt den Effekt vor allem durch CO₂ aus Kohle, Öl und Gas.
-- Erklärung: Natürlicher und menschengemachter Treibhauseffekt wirken auf dieselbe Weise, nur ist der zweite zusätzlich.
-- Link: [../?via=tutor#natuerlich-menschengemacht](../?via=tutor#natuerlich-menschengemacht)
-
-### Aufgabe spanne-sensitivitaet
-
-- Aufgabe: Der IPCC gibt für eine Verdopplung des CO₂-Gehalts 3 K an, wahrscheinlich zwischen 2,5 und 4 K. Was bedeutet das?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Erwärmung ist nicht auf den Zehntelgrad bekannt, sie liegt sehr wahrscheinlich in dieser Spanne. – Die Spanne zeigt die Unsicherheit der Forschung. Auch 2,5 K sind eine deutliche Erwärmung.
-  - ✗ Es sind zwischen 2,5 und 4 Verdopplungen nötig, bis es 3 K wärmer wird. – Die Zahlen geben die Erwärmung je Verdopplung an, nicht die Zahl der Verdopplungen.
-  - ✗ Die Forschung weiß gar nichts, deshalb kann man nichts sagen. – Die Forschung kennt die Richtung und eine Spanne sicher. Nur der genaue Wert ist unsicher.
-  - ✗ Die Erde wird genau 3 K wärmer, die Spanne ist nur ein Messfehler. – Es ist kein Messfehler, sondern eine Unsicherheit, weil das Klima viele Rückkopplungen hat.
-- Lösung: Die Erwärmung ist nicht auf den Zehntelgrad bekannt, sie liegt sehr wahrscheinlich in dieser Spanne.
-- Erklärung: Eine Spanne sagt, wie sicher ein Wert ist. Eine kleine Unsicherheit nimmt nicht die Aussage weg.
-- Link: [../?via=tutor#spanne-sensitivitaet](../?via=tutor#spanne-sensitivitaet)

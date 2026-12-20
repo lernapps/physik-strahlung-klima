@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?leistung-vorhersage=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?kelvin-vergleich=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/klima/waermestrahlung/?leistung-vorhersage=12&via=tutor#leistung-vorhersage`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/klima/waermestrahlung/?kelvin-vergleich=12&via=tutor#kelvin-vergleich`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -48,19 +48,19 @@ Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der ersten Seite u
 
 Für den Vergleich brauchst du die Temperatur in **Kelvin** (K): **K = °C + 273**. Ein Eiswürfel (0 °C) hat
 273 K, ein Mensch (37 °C) 310 K. Der Regler stellt die Temperatur eines Strahlers ein. Die obere Skala
-zeigt, wie viel Leistung je m² er abstrahlt, die untere, bei welcher Wellenlänge die Strahlung am
-stärksten ist. Beide Skalen sind logarithmisch: Jeder Strich ist zehnmal so viel. Sage vorher, was die
+zeigt, wie viel Leistung je m² er abstrahlt (so viele Watt Strahlung gehen von einem Quadratmeter seiner Oberfläche aus), die untere, bei welcher Wellenlänge die Strahlung am
+stärksten ist. Beide Skalen wachsen in Zehnerschritten: Jeder Strich ist zehnmal so viel wie der davor. Sage vorher, was die
 Leistung tut, wenn du die Temperatur in K verdoppelst, und prüfe es: zum Beispiel von 300 K auf 600 K.
 
 Interaktiv: Ein Strahler mit der Temperatur in K. Eiswürfel 273 K: 315 W/m², stärkste Strahlung bei 10,6 µm. Mensch 310 K: 524 W/m², bei 9,35 µm. Herdplatte 570 K: 6 · 10³ W/m², bei 5,1 µm. Glühfaden 2800 K: 3,5 · 10⁶ W/m², bei 1,03 µm. Sonne 5800 K: 6,4 · 10⁷ W/m², bei 500 nm. Verdoppelt man die Temperatur in K, wird die Leistung 16-mal so groß.
 
-### Je heißer, desto mehr und kurzwelliger
+### Strahlung und Temperatur
 
 **Jeder Körper gibt Wärmestrahlung ab**, auch ein Eiswürfel. Nur bei 0 K, dem kältesten möglichen Wert
 (−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, und zwar viel schneller
 als die Temperatur wächst: Wird die Temperatur in K doppelt so hoch, strahlt der Körper 16-mal so viel,
-bei dreifacher Temperatur 81-mal so viel. Außerdem rückt die stärkste Strahlung zu kürzeren Wellen.
-Der Mensch strahlt am stärksten im Wärme-Infrarot, die Sonne im sichtbaren Bereich.
+bei dreifacher Temperatur 81-mal so viel. Außerdem rückt die stärkste Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler, der alles abgibt, was er kann.
+Der Mensch strahlt am stärksten im Wärme-Infrarot, dem äußeren Teil des Infrarots, den die Wärmebildkamera zeigt. Die Sonne strahlt am stärksten im sichtbaren Bereich.
 
 Ein Körper nimmt auch Strahlung auf, die seine Umgebung abgibt. Strahlt er mehr ab, als er aufnimmt, kühlt er
 ab. Nur der Unterschied bestimmt, ob er wärmer oder kälter wird.
@@ -72,99 +72,41 @@ gegen 293 K.
 
 ### Übung
 
-- Aufgabe `leistung-vorhersage` (unten)
-
-- Aufgabe `kelvin-vergleich` (unten)
-
 - Aufgabe `eiswuerfel-strahlt` (unten)
 
 - Aufgabe `heiss-und-kalt` (unten)
 
+- Aufgabe `kelvin-vergleich` (unten)
+
 - Aufgabe `koerper-wellenlaenge` (unten)
 
-### Aufgabe leistung-vorhersage
+- Aufgabe `leistung-vorhersage` (unten)
 
-- Was zu tun ist: Ein Strahler wird erhitzt: Auf einer Skala in K stehen zwei Marken, vorher und nachher (Vielfache von 100 K, nachher das Doppelte oder Dreifache). Das Kind wählt aus vier Optionen, wievielmal so viel Leistung er danach abstrahlt.
-- Aufgabe: „Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab? {angaben}“
-- Antwortformat: Eine der vier Optionen wählen; danach „Prüfen“. Nach einer richtigen Antwort läuft die Erhitzung in Echtzeit.
-- Was als richtig zählt: Richtig ist das Verhältnis der Leistungen: Das Verhältnis der Temperaturen in K hoch vier.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Proportional gerechnet: doppelt so heiß, doppelt so viel Leistung.
-  - F2: Wie bei einer Fläche gerechnet: die Temperatur zum Quadrat.
-  - F3: Wie bei einem Körper gerechnet: die Temperatur hoch drei.
-- Link zu Nummer n: `../?leistung-vorhersage=n&via=tutor#leistung-vorhersage`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+### Aufgabe eiswuerfel-strahlt
 
-```
-Nr. | angaben | Lösung | F1 | F2 | F3
-1 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Zur Wahl stehen: 16-mal so viel, 4-mal so viel, 2-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-2 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Zur Wahl stehen: 9-mal so viel, 81-mal so viel, 3-mal so viel, 27-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-3 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 4-mal so viel, 16-mal so viel, 2-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-4 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Zur Wahl stehen: 9-mal so viel, 27-mal so viel, 3-mal so viel, 81-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-5 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Zur Wahl stehen: 4-mal so viel, 2-mal so viel, 16-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-6 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Zur Wahl stehen: 81-mal so viel, 9-mal so viel, 3-mal so viel, 27-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-7 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Zur Wahl stehen: 8-mal so viel, 4-mal so viel, 16-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-8 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Zur Wahl stehen: 27-mal so viel, 81-mal so viel, 9-mal so viel, 3-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-9 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Zur Wahl stehen: 4-mal so viel, 16-mal so viel, 8-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-10 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Zur Wahl stehen: 3-mal so viel, 9-mal so viel, 81-mal so viel, 27-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-11 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 2-mal so viel, 16-mal so viel, 4-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-12 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Zur Wahl stehen: 27-mal so viel, 81-mal so viel, 3-mal so viel, 9-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-13 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Zur Wahl stehen: 16-mal so viel, 2-mal so viel, 4-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-14 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Zur Wahl stehen: 3-mal so viel, 27-mal so viel, 81-mal so viel, 9-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-15 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Zur Wahl stehen: 8-mal so viel, 16-mal so viel, 4-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-16 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Zur Wahl stehen: 81-mal so viel, 9-mal so viel, 3-mal so viel, 27-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-17 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Zur Wahl stehen: 3-mal so viel, 27-mal so viel, 81-mal so viel, 9-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-18 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 4-mal so viel, 8-mal so viel, 16-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-19 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Zur Wahl stehen: 3-mal so viel, 27-mal so viel, 9-mal so viel, 81-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-20 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Zur Wahl stehen: 8-mal so viel, 2-mal so viel, 16-mal so viel, 4-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-21 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Zur Wahl stehen: 9-mal so viel, 81-mal so viel, 3-mal so viel, 27-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-22 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Zur Wahl stehen: 81-mal so viel, 3-mal so viel, 27-mal so viel, 9-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-23 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Zur Wahl stehen: 2-mal so viel, 4-mal so viel, 16-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-24 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 16-mal so viel, 8-mal so viel, 2-mal so viel, 4-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-25 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Zur Wahl stehen: 3-mal so viel, 81-mal so viel, 27-mal so viel, 9-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-26 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Zur Wahl stehen: 4-mal so viel, 8-mal so viel, 16-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-27 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Zur Wahl stehen: 9-mal so viel, 3-mal so viel, 27-mal so viel, 81-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-28 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Zur Wahl stehen: 2-mal so viel, 4-mal so viel, 16-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-29 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Zur Wahl stehen: 9-mal so viel, 3-mal so viel, 81-mal so viel, 27-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-30 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 16-mal so viel, 8-mal so viel, 4-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-31 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Zur Wahl stehen: 9-mal so viel, 3-mal so viel, 27-mal so viel, 81-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-32 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Zur Wahl stehen: 9-mal so viel, 3-mal so viel, 81-mal so viel, 27-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-33 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Zur Wahl stehen: 16-mal so viel, 4-mal so viel, 8-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-34 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Zur Wahl stehen: 9-mal so viel, 3-mal so viel, 81-mal so viel, 27-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-35 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Zur Wahl stehen: 2-mal so viel, 8-mal so viel, 4-mal so viel, 16-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-36 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Zur Wahl stehen: 3-mal so viel, 81-mal so viel, 9-mal so viel, 27-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-37 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 8-mal so viel, 4-mal so viel, 2-mal so viel, 16-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-38 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Zur Wahl stehen: 16-mal so viel, 4-mal so viel, 8-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-39 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Zur Wahl stehen: 9-mal so viel, 81-mal so viel, 27-mal so viel, 3-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-40 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Zur Wahl stehen: 4-mal so viel, 16-mal so viel, 2-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-41 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Zur Wahl stehen: 27-mal so viel, 3-mal so viel, 9-mal so viel, 81-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-42 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Zur Wahl stehen: 2-mal so viel, 8-mal so viel, 16-mal so viel, 4-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-43 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Zur Wahl stehen: 9-mal so viel, 27-mal so viel, 81-mal so viel, 3-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-44 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Zur Wahl stehen: 4-mal so viel, 16-mal so viel, 8-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-45 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Zur Wahl stehen: 27-mal so viel, 3-mal so viel, 81-mal so viel, 9-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-46 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Zur Wahl stehen: 2-mal so viel, 16-mal so viel, 8-mal so viel, 4-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-47 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Zur Wahl stehen: 81-mal so viel, 27-mal so viel, 9-mal so viel, 3-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-48 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Zur Wahl stehen: 4-mal so viel, 16-mal so viel, 2-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-49 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 8-mal so viel, 2-mal so viel, 16-mal so viel, 4-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-50 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Zur Wahl stehen: 81-mal so viel, 27-mal so viel, 3-mal so viel, 9-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-51 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Zur Wahl stehen: 2-mal so viel, 4-mal so viel, 16-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-52 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Zur Wahl stehen: 4-mal so viel, 8-mal so viel, 16-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-53 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Zur Wahl stehen: 3-mal so viel, 27-mal so viel, 9-mal so viel, 81-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-54 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Zur Wahl stehen: 16-mal so viel, 8-mal so viel, 4-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-55 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Zur Wahl stehen: 9-mal so viel, 27-mal so viel, 81-mal so viel, 3-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-56 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 2-mal so viel, 8-mal so viel, 4-mal so viel, 16-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-57 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Zur Wahl stehen: 8-mal so viel, 4-mal so viel, 2-mal so viel, 16-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-58 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Zur Wahl stehen: 9-mal so viel, 27-mal so viel, 3-mal so viel, 81-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-59 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Zur Wahl stehen: 8-mal so viel, 4-mal so viel, 2-mal so viel, 16-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-60 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Zur Wahl stehen: 9-mal so viel, 27-mal so viel, 81-mal so viel, 3-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-61 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Zur Wahl stehen: 81-mal so viel, 9-mal so viel, 27-mal so viel, 3-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-62 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 8-mal so viel, 4-mal so viel, 16-mal so viel, 2-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-63 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Zur Wahl stehen: 8-mal so viel, 16-mal so viel, 2-mal so viel, 4-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-64 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Zur Wahl stehen: 3-mal so viel, 9-mal so viel, 27-mal so viel, 81-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-65 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Zur Wahl stehen: 4-mal so viel, 8-mal so viel, 2-mal so viel, 16-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-66 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Zur Wahl stehen: 3-mal so viel, 9-mal so viel, 27-mal so viel, 81-mal so viel. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-67 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Zur Wahl stehen: 16-mal so viel, 4-mal so viel, 2-mal so viel, 8-mal so viel. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-```
+- Aufgabe: Mia sagt, ein Eiswürfel strahle nicht, denn er sei kalt. Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Er strahlt nichts ab, nimmt aber Wärme aus der Umgebung auf und schmilzt. – Aufnehmen und Abgeben laufen gleichzeitig. Der Eiswürfel strahlt auch dann, wenn er Wärme aufnimmt.
+  - ✓ Er strahlt Wärmestrahlung ab, nur viel weniger als ein warmer Körper. – Jeder Körper über 0 K strahlt. Ein Eiswürfel hat 273 K.
+  - ✗ Er strahlt erst, wenn er zu schmelzen beginnt und über 0 °C warm wird. – Jeder Körper über 0 K strahlt, auch Eis unter 0 °C. Schmelzen hat damit nichts zu tun.
+  - ✗ Er strahlt Kälte ab, und die Wärmebildkamera zeigt sie als dunkle Fläche. – Es gibt keine Kältestrahlung. Die Kamera zeigt, wie viel Wärmestrahlung der Körper abgibt.
+- Lösung: Er strahlt Wärmestrahlung ab, nur viel weniger als ein warmer Körper.
+- Erklärung: Wärmestrahlung hängt von der Temperatur ab und gibt es bei jedem Körper über 0 K.
+- Link: [../?via=tutor#eiswuerfel-strahlt](../?via=tutor#eiswuerfel-strahlt)
+
+### Aufgabe heiss-und-kalt
+
+- Aufgabe: Körper A hat 300 K, Körper B hat 6000 K. Was ist bei der Strahlung von B anders als bei A?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ B strahlt viel mehr ab, und die stärkste Strahlung hat eine längere Wellenlänge. – Die stärkste Strahlung rückt mit steigender Temperatur zu kürzeren Wellen, wie die Sonne zeigt.
+  - ✗ B strahlt etwa gleich viel ab, nur die Wellenlänge der Strahlung ist anders. – Die Leistung wächst stark mit der Temperatur: Hier ist sie viele tausendmal so groß.
+  - ✗ A strahlt gar nicht, denn 300 K ist zu kalt für Wärmestrahlung. – Auch bei 300 K strahlt ein Körper, etwa ein Mensch mit 310 K.
+  - ✓ B strahlt viel mehr ab, und seine stärkste Strahlung hat eine kürzere Welle. – Mehr Temperatur heißt mehr Leistung und kürzere Wellen für die stärkste Strahlung.
+- Lösung: B strahlt viel mehr ab, und seine stärkste Strahlung hat eine kürzere Welle.
+- Erklärung: Temperatur bestimmt zugleich, wie viel ein Körper strahlt und bei welcher Wellenlänge am stärksten.
+- Link: [../?via=tutor#heiss-und-kalt](../?via=tutor#heiss-und-kalt)
 
 ### Aufgabe kelvin-vergleich
 
@@ -181,44 +123,20 @@ Nr. | angaben | Lösung | F1 | F2 | F3
 ```
 Nr. | p.theta | p.tb | Zur Wahl | Lösung | F1
 1 | 50 | 310 | Körper A; Körper B; beide gleich | Körper A | Körper B
-2 | 45 | 300 | Körper A; Körper B; beide gleich | Körper A | Körper B
-3 | 27 | 300 | Körper A; Körper B; beide gleich | beide gleich | Körper B
-4 | 37 | 310 | Körper A; Körper B; beide gleich | beide gleich | Körper B
-5 | 25 | 290 | Körper A; Körper B; beide gleich | Körper A | Körper B
+2 | 47 | 320 | Körper A; Körper B; beide gleich | beide gleich | Körper B
+3 | 30 | 310 | Körper A; Körper B; beide gleich | Körper B | beide gleich
+4 | 10 | 290 | Körper A; Körper B; beide gleich | Körper B | beide gleich
+5 | 37 | 310 | Körper A; Körper B; beide gleich | beide gleich | Körper B
 6 | 40 | 300 | Körper A; Körper B; beide gleich | Körper A | Körper B
-7 | 70 | 340 | Körper A; Körper B; beide gleich | Körper A | Körper B
-8 | 77 | 350 | Körper A; Körper B; beide gleich | beide gleich | Körper B
-9 | 60 | 320 | Körper A; Körper B; beide gleich | Körper A | Körper B
-10 | 47 | 320 | Körper A; Körper B; beide gleich | beide gleich | Körper B
-11 | 30 | 290 | Körper A; Körper B; beide gleich | Körper A | Körper B
-12 | 80 | 350 | Körper A; Körper B; beide gleich | Körper A | Körper B
+7 | 20 | 300 | Körper A; Körper B; beide gleich | Körper B | beide gleich
+8 | 27 | 300 | Körper A; Körper B; beide gleich | beide gleich | Körper B
+9 | 25 | 290 | Körper A; Körper B; beide gleich | Körper A | Körper B
+10 | 0 | 280 | Körper A; Körper B; beide gleich | Körper B | beide gleich
+11 | 80 | 350 | Körper A; Körper B; beide gleich | Körper A | Körper B
+12 | 40 | 320 | Körper A; Körper B; beide gleich | Körper B | beide gleich
+13 | 60 | 320 | Körper A; Körper B; beide gleich | Körper A | Körper B
+14 | 30 | 290 | Körper A; Körper B; beide gleich | Körper A | Körper B
 ```
-
-### Aufgabe eiswuerfel-strahlt
-
-- Aufgabe: Mia sagt, ein Eiswürfel strahle nicht, denn er sei kalt. Was stimmt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er strahlt Wärmestrahlung ab, nur viel weniger als ein warmer Körper. – Jeder Körper über 0 K strahlt. Ein Eiswürfel hat 273 K.
-  - ✗ Mia hat recht, denn nur Körper über 100 °C geben Wärmestrahlung ab. – Es gibt keine Mindesttemperatur außer 0 K. Auch Körper unter 100 °C strahlen.
-  - ✗ Er strahlt, aber nur, wenn er in der Sonne liegt und Wärme aufnimmt. – Er strahlt auch im Schatten und im Dunkeln. Aufnehmen und Abgeben sind zwei getrennte Vorgänge.
-  - ✗ Er strahlt Kälte ab, und die Wärmebildkamera zeigt sie als dunkle Fläche. – Es gibt keine Kältestrahlung. Die Kamera zeigt, wie viel Wärmestrahlung der Körper abgibt.
-- Lösung: Er strahlt Wärmestrahlung ab, nur viel weniger als ein warmer Körper.
-- Erklärung: Wärmestrahlung hängt von der Temperatur ab und gibt es bei jedem Körper über 0 K.
-- Link: [../?via=tutor#eiswuerfel-strahlt](../?via=tutor#eiswuerfel-strahlt)
-
-### Aufgabe heiss-und-kalt
-
-- Aufgabe: Körper A hat 300 K, Körper B hat 6000 K. Was ist bei der Strahlung von B anders als bei A?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ B strahlt viel mehr ab, und die stärkste Strahlung hat eine kürzere Wellenlänge. – Mehr Temperatur heißt mehr Leistung und kürzere Wellen für die stärkste Strahlung.
-  - ✗ B strahlt viel mehr ab, und die stärkste Strahlung hat eine längere Wellenlänge. – Die stärkste Strahlung rückt mit steigender Temperatur zu kürzeren Wellen, wie die Sonne zeigt.
-  - ✗ B strahlt etwa gleich viel ab, nur die Wellenlänge der Strahlung ist anders. – Die Leistung wächst stark mit der Temperatur: Hier ist sie viele tausendmal so groß.
-  - ✗ A strahlt gar nicht, denn 300 K ist zu kalt für Wärmestrahlung. – Auch bei 300 K strahlt ein Körper, etwa ein Mensch mit 310 K.
-- Lösung: B strahlt viel mehr ab, und die stärkste Strahlung hat eine kürzere Wellenlänge.
-- Erklärung: Temperatur bestimmt zugleich, wie viel ein Körper strahlt und bei welcher Wellenlänge am stärksten.
-- Link: [../?via=tutor#heiss-und-kalt](../?via=tutor#heiss-und-kalt)
 
 ### Aufgabe koerper-wellenlaenge
 
@@ -227,3 +145,28 @@ Nr. | p.theta | p.tb | Zur Wahl | Lösung | F1
 - Lösung: 1. Sonne (5800 K), 2. Glühfaden (2800 K), 3. Herdplatte (570 K), 4. Mensch (310 K)
 - Erklärung: Je heißer ein Körper, desto kürzer die Wellenlänge seiner stärksten Strahlung.
 - Link: [../?via=tutor#koerper-wellenlaenge](../?via=tutor#koerper-wellenlaenge)
+
+### Aufgabe leistung-vorhersage
+
+- Was zu tun ist: Ein Strahler wird erhitzt: Auf einer Skala in K stehen zwei Marken, vorher und nachher (Vielfache von 100 K, nachher das Doppelte oder Dreifache). Das Kind gibt als Zahl an, wievielmal so viel Leistung er danach abstrahlt.
+- Aufgabe: „Zusatz für Schnelle. Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab? {angaben}“
+- Antwortformat: Eine Zahl eingeben; danach „Prüfen“. Nach einer richtigen Antwort läuft die Erhitzung in Echtzeit.
+- Was als richtig zählt: Richtig ist das Verhältnis der Leistungen: Das Verhältnis der Temperaturen in K hoch vier.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Proportional gerechnet: doppelt so heiß, doppelt so viel Leistung.
+  - F2: Wie bei einer Fläche gerechnet: die Temperatur zum Quadrat.
+  - F3: Wie bei einem Körper gerechnet: die Temperatur hoch drei.
+- Link zu Nummer n: `../?leistung-vorhersage=n&via=tutor#leistung-vorhersage`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | angaben | Lösung | F1 | F2 | F3
+1 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+2 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+3 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+4 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+5 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+6 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+7 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+8 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+```

@@ -58,12 +58,13 @@ Interaktiv: Die Leiste von kurzen zu langen Wellen: Gamma, Röntgen, Ultraviolet
 ### Was ein Sensor erfasst
 
 Dass du etwas nicht siehst, heißt nicht, dass es nicht strahlt. Die Fernbedienung sendet unsichtbares
-**Infrarot**. Die Handykamera zeigt es als hellen Punkt, denn ihr Sensor erfasst auch das **nahe Infrarot**
+**Infrarot**. Die Handykamera zeigt es bei vielen Handys als hellen Punkt (oft nur die Selfie-Kamera), denn ihr Sensor erfasst auch das **nahe Infrarot**
 neben dem Licht. Ein Sensor zeigt nur Strahlung aus dem **Bereich**, den er erfasst. Alles andere geht an
 ihm vorbei.
 
-Infrarot ist ein breiter Bereich. Weit außen liegt die **Wärmestrahlung**: Jeder Körper gibt sie ab, auch ein
-kalter Eiswürfel. Nur eine Wärmebildkamera zeigt sie. Die Mikrowellen von WLAN und Radar erfasst keiner der vier Sensoren der
+Infrarot ist ein breiter Bereich. Weit außen liegt das **Wärme-Infrarot**: Dort strahlen Körper bei
+Alltagstemperatur am stärksten, auch ein kalter Eiswürfel. Das ist die **Wärmestrahlung**, die jeder Körper wegen
+seiner Temperatur abgibt. Nur eine Wärmebildkamera zeigt sie. Die Mikrowellen von WLAN und Radar erfasst keiner der vier Sensoren der
 Tabelle. Glas hält Wärmestrahlung zurück: Durch eine Fensterscheibe sieht
 die Wärmebildkamera nur die Scheibe, obwohl du hindurchsiehst.
 
@@ -77,11 +78,13 @@ Welcher Sensor erfasst welche Bereiche:
 
 **Merke: Merke**
 
-Ein Sensor zeigt eine Quelle nur, wenn ihre Strahlung in seinem Bereich liegt. Infrarot ist nicht
-dasselbe wie Wärmestrahlung: Nur der äußere Teil ist Wärmestrahlung. Auch Tiere haben Sensoren:
+Ein Sensor zeigt eine Quelle nur, wenn ihre Strahlung in seinem Bereich liegt. Infrarot ist ein
+breiter Bereich: Körper bei Alltagstemperatur strahlen im äußeren Teil, dem Wärme-Infrarot. Auch Tiere haben Sensoren:
 Bienen sehen Ultraviolett, Grubenottern spüren Wärmestrahlung.
 
 ### Übung
+
+- Aufgabe `unsichtbare-strahlung` (unten)
 
 - Aufgabe `sensor-waehlen` (unten)
 
@@ -89,13 +92,25 @@ Bienen sehen Ultraviolett, Grubenottern spüren Wärmestrahlung.
 
 - Aufgabe `waermebild-fenster` (unten)
 
-- Aufgabe `unsichtbare-strahlung` (unten)
-
 - Aufgabe `sensor-forscherin` (unten)
+
+### Aufgabe unsichtbare-strahlung
+
+- Aufgabe: Welche Aussagen stimmen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ein Eiswürfel gibt keine Strahlung ab, weil er kalt ist. – Jeder Körper gibt Wärmestrahlung ab, auch ein kalter.
+  - ✓ Ein Sensor zeigt nur Strahlung aus dem Bereich, den er erfasst. – Außerhalb seines Bereichs bleibt die Strahlung für ihn unsichtbar.
+  - ✓ Bienen sehen Ultraviolett, das unser Auge nicht erfasst. – Bienen sehen Muster auf Blüten, die im sichtbaren Licht fehlen.
+  - ✓ Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen. – Sie sendet nahes Infrarot. Eine Handykamera zeigt es.
+  - ✗ Alles Infrarot ist Wärmestrahlung, die nur eine Wärmebildkamera zeigt. – Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
+- Lösung: Ein Sensor zeigt nur Strahlung aus dem Bereich, den er erfasst.; Bienen sehen Ultraviolett, das unser Auge nicht erfasst.; Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen.
+- Erklärung: Das Auge ist ein Sensor mit eigenem Bereich. Andere Sensoren und Tiere erfassen andere Bereiche.
+- Link: [../?via=tutor#unsichtbare-strahlung](../?via=tutor#unsichtbare-strahlung)
 
 ### Aufgabe sensor-waehlen
 
-- Was zu tun ist: Auf der Leiste steht eine Quelle im Bereich ihrer Strahlung. Das Kind wählt den Sensor (Handykamera, Wärmebildkamera, UV-Karte, Röntgenfilm oder keiner), der diese Strahlung sichtbar macht. Oder: Ein Wellenbild über einem Lineal in cm, die Berge sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen. Das Kind gibt an, wievielmal länger die Welle von B ist als die von A. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen. Das Kind gibt an, wievielmal mehr Energie je Teilchen die kürzere Strahlung A hat als B. Oder: Vier Quellen zum Ordnen nach Wellenlänge oder Energie je Teilchen. Das Kind tippt sie in der Reihenfolge an.
+- Was zu tun ist: Auf der Leiste steht eine Quelle im Bereich ihrer Strahlung. Das Kind wählt den Sensor (Handykamera, Wärmebildkamera, UV-Karte, Röntgenfilm oder keiner), der diese Strahlung sichtbar macht. Oder: Ein Wellenbild über einem Lineal in cm, Berge und Täler sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal länger die längere Welle ist als die kürzere. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal mehr Energie je Teilchen die Strahlung mit der kürzeren Welle hat als die mit der längeren. Oder: Vier Quellen zum Ordnen nach Wellenlänge oder Energie je Teilchen. Das Kind tippt sie in der Reihenfolge an.
 - Aufgabe: „Welcher Sensor macht die Strahlung der markierten Quelle sichtbar? {angaben}“
 - Antwortformat: Je nach Aufgabe: eine Option wählen, eine Zahl eingeben (Komma oder Punkt) oder die Quellen in der Reihenfolge antippen; danach „Prüfen“.
 - Was als richtig zählt: Richtig ist der Sensor, dessen Bereich die Strahlung erfasst, die Wellenlänge von Berg zu Berg (auf 1,5 mm genau), der Faktor 10 hoch Zahl der Striche zwischen den Marken, oder die Reihenfolge nach Wellenlänge, bei Energie umgekehrt.
@@ -124,67 +139,67 @@ Nr. | angaben | Lösung | F1 | F2 | F3
 4 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, UV-Testkarte, Handykamera, Wärmebildkamera, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
 5 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Handykamera, keiner der vier, Röntgenfilm. | Wärmebildkamera | – | Handykamera | keiner der vier
 6 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Röntgenfilm, Wärmebildkamera, Handykamera, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
-7 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: Röntgenfilm, Wärmebildkamera, UV-Testkarte, keiner der vier, Handykamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-8 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, Wärmebildkamera, keiner der vier, UV-Testkarte, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+7 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, Wärmebildkamera, UV-Testkarte, keiner der vier, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+8 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, Wärmebildkamera, keiner der vier, UV-Testkarte, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 9 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, keiner der vier, Röntgenfilm, Handykamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 10 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, keiner der vier, Röntgenfilm, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 11 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Handykamera, Röntgenfilm, Wärmebildkamera, keiner der vier, UV-Testkarte. | keiner der vier | Wärmebildkamera | Handykamera | –
 12 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, UV-Testkarte, keiner der vier, Handykamera, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 13 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, keiner der vier, Handykamera, Wärmebildkamera, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 14 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Handykamera, Röntgenfilm, Wärmebildkamera, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
-15 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, keiner der vier, Wärmebildkamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-16 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, keiner der vier, UV-Testkarte, Handykamera, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
+15 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, keiner der vier, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+16 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, keiner der vier, UV-Testkarte, Handykamera, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
 17 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Wärmebildkamera, Handykamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
 18 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, Handykamera, keiner der vier, UV-Testkarte, Wärmebildkamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 19 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Wärmebildkamera, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 20 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, keiner der vier, Wärmebildkamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
 21 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, UV-Testkarte, keiner der vier, Handykamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
-22 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: UV-Testkarte, Röntgenfilm, Wärmebildkamera, keiner der vier, Handykamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-23 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+22 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Röntgenfilm, Wärmebildkamera, keiner der vier, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+23 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 24 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Handykamera, keiner der vier, Wärmebildkamera, Röntgenfilm, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
 25 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, Handykamera, Wärmebildkamera, keiner der vier, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 26 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, keiner der vier, Röntgenfilm, Handykamera, UV-Testkarte. | keiner der vier | Wärmebildkamera | Handykamera | –
 27 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, Röntgenfilm, keiner der vier, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
 28 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 29 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Wärmebildkamera, Röntgenfilm, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
-30 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: Wärmebildkamera, Handykamera, UV-Testkarte, keiner der vier, Röntgenfilm. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-31 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Handykamera, Röntgenfilm, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+30 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, Handykamera, UV-Testkarte, keiner der vier, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
+31 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Handykamera, Röntgenfilm, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 32 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, Handykamera, Wärmebildkamera, keiner der vier, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
 33 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, UV-Testkarte, Handykamera, keiner der vier, Röntgenfilm. | Wärmebildkamera | – | Handykamera | keiner der vier
 34 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, Wärmebildkamera, Röntgenfilm, UV-Testkarte, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 35 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, UV-Testkarte, Handykamera, Röntgenfilm, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
 36 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Wärmebildkamera, Handykamera, Röntgenfilm, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 37 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Handykamera, keiner der vier, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
-38 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Wärmebildkamera, Röntgenfilm, Handykamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-39 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Handykamera, keiner der vier, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
+38 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Wärmebildkamera, Röntgenfilm, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+39 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Handykamera, keiner der vier, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
 40 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Handykamera, Röntgenfilm, Wärmebildkamera, UV-Testkarte, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
 41 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Handykamera, keiner der vier, UV-Testkarte, Wärmebildkamera, Röntgenfilm. | Wärmebildkamera | – | Handykamera | keiner der vier
 42 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
 43 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Röntgenfilm, Handykamera, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
 44 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 45 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Wärmebildkamera, Röntgenfilm, Handykamera. | Handykamera | Wärmebildkamera | – | keiner der vier
-46 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Wärmebildkamera, Handykamera, Röntgenfilm. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-47 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, Röntgenfilm, Handykamera, UV-Testkarte, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
+46 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Wärmebildkamera, Handykamera, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
+47 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, Röntgenfilm, Handykamera, UV-Testkarte, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
 48 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Handykamera, Röntgenfilm, UV-Testkarte, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 49 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Röntgenfilm, Wärmebildkamera, Handykamera, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 50 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Röntgenfilm, Wärmebildkamera, keiner der vier, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 51 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, keiner der vier, Röntgenfilm, Handykamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 52 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Röntgenfilm, Handykamera, UV-Testkarte, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
-53 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, keiner der vier, Röntgenfilm, UV-Testkarte. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-54 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, keiner der vier, UV-Testkarte, Wärmebildkamera, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+53 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, keiner der vier, Röntgenfilm, UV-Testkarte. | keiner der vier | Wärmebildkamera | Handykamera | –
+54 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, keiner der vier, UV-Testkarte, Wärmebildkamera, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 55 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, keiner der vier, Handykamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
 56 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, Handykamera, Röntgenfilm, keiner der vier, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 57 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, Röntgenfilm, Handykamera, UV-Testkarte, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 58 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Röntgenfilm, Handykamera, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 59 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, Röntgenfilm, keiner der vier, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
-60 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-61 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
+60 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+61 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
 62 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Wärmebildkamera, Handykamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 63 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Röntgenfilm, keiner der vier, Handykamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 64 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Röntgenfilm, Handykamera, keiner der vier, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 65 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Handykamera, keiner der vier, UV-Testkarte, Wärmebildkamera, Röntgenfilm. | Wärmebildkamera | – | Handykamera | keiner der vier
 66 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Handykamera, Wärmebildkamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
-67 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+67 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 ```
 
 ### Aufgabe herdplatte-handykamera
@@ -192,11 +207,11 @@ Nr. | angaben | Lösung | F1 | F2 | F3
 - Aufgabe: Nele hält ihre Handykamera vor eine Herdplatte, die gerade ausgeschaltet wurde. Auf dem Display ist nichts Besonderes zu sehen. Nele sagt, die Platte strahle nichts ab. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Platte strahlt Wärmestrahlung ab, aber die Handykamera erfasst sie nicht. – Wärmestrahlung liegt weit außen im Infrarot. Die Handykamera erfasst nur Licht und nahes Infrarot.
-  - ✗ Die Platte strahlt nichts ab, weil sie schon ausgeschaltet worden ist. – Jeder Körper gibt Wärmestrahlung ab, solange er warm ist. Auch ein ausgeschalteter Herd ist noch warm.
-  - ✗ Die Handykamera ist defekt, denn sie müsste jede Strahlung zeigen. – Keine Kamera zeigt jede Strahlung. Jeder Sensor erfasst nur seinen Bereich.
-  - ✗ Die Platte ist zu kalt, denn Wärmestrahlung gibt es erst ab 100 Grad. – Es gibt keine Mindesttemperatur. Auch ein Eiswürfel strahlt Wärme ab, nur schwächer.
-- Lösung: Die Platte strahlt Wärmestrahlung ab, aber die Handykamera erfasst sie nicht.
+  - ✗ Die Platte strahlt nichts mehr ab, weil sie schon ausgeschaltet worden ist. – Jeder Körper gibt Wärmestrahlung ab, solange er warm ist. Auch ein ausgeschalteter Herd ist noch warm.
+  - ✓ Die Platte strahlt Wärmestrahlung ab, die Handykamera sieht sie aber nicht. – Wärmestrahlung liegt weit außen im Infrarot. Die Handykamera erfasst nur Licht und nahes Infrarot.
+  - ✗ Die Handykamera ist defekt, denn eine Kamera müsste jede Strahlung zeigen. – Keine Kamera zeigt jede Strahlung. Jeder Sensor erfasst nur seinen Bereich.
+  - ✗ Die Platte ist zu kalt, denn Wärmestrahlung gibt es erst ab etwa 100 Grad. – Es gibt keine Mindesttemperatur. Auch ein Eiswürfel strahlt Wärme ab, nur schwächer.
+- Lösung: Die Platte strahlt Wärmestrahlung ab, die Handykamera sieht sie aber nicht.
 - Erklärung: Ob ein Sensor etwas zeigt, hängt vom Bereich der Strahlung ab. Dass er nichts zeigt, beweist nicht, dass nichts strahlt.
 - Link: [../?via=tutor#herdplatte-handykamera](../?via=tutor#herdplatte-handykamera)
 
@@ -213,23 +228,9 @@ Nr. | angaben | Lösung | F1 | F2 | F3
 - Erklärung: Ein Stoff kann für einen Bereich der Strahlung durchlässig sein und für einen anderen nicht.
 - Link: [../?via=tutor#waermebild-fenster](../?via=tutor#waermebild-fenster)
 
-### Aufgabe unsichtbare-strahlung
-
-- Aufgabe: Welche Aussagen stimmen?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen. – Sie sendet nahes Infrarot. Eine Handykamera zeigt es.
-  - ✗ Alles Infrarot ist Wärmestrahlung, die nur eine Wärmebildkamera zeigt. – Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
-  - ✗ Ein Eiswürfel gibt keine Strahlung ab, weil er kalt ist. – Jeder Körper gibt Wärmestrahlung ab, auch ein kalter.
-  - ✓ Ein Sensor zeigt nur Strahlung aus dem Bereich, den er erfasst. – Außerhalb seines Bereichs bleibt die Strahlung für ihn unsichtbar.
-  - ✓ Bienen sehen Ultraviolett, das unser Auge nicht erfasst. – Bienen sehen Muster auf Blüten, die im sichtbaren Licht fehlen.
-- Lösung: Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen.; Ein Sensor zeigt nur Strahlung aus dem Bereich, den er erfasst.; Bienen sehen Ultraviolett, das unser Auge nicht erfasst.
-- Erklärung: Das Auge ist ein Sensor mit eigenem Bereich. Andere Sensoren und Tiere erfassen andere Bereiche.
-- Link: [../?via=tutor#unsichtbare-strahlung](../?via=tutor#unsichtbare-strahlung)
-
 ### Aufgabe sensor-forscherin
 
-- Was zu tun ist: Auf der Leiste steht eine Quelle im Bereich ihrer Strahlung. Das Kind wählt den Sensor (Handykamera, Wärmebildkamera, UV-Karte, Röntgenfilm oder keiner), der diese Strahlung sichtbar macht. Oder: Ein Wellenbild über einem Lineal in cm, die Berge sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen. Das Kind gibt an, wievielmal länger die Welle von B ist als die von A. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen. Das Kind gibt an, wievielmal mehr Energie je Teilchen die kürzere Strahlung A hat als B. Oder: Vier Quellen zum Ordnen nach Wellenlänge oder Energie je Teilchen. Das Kind tippt sie in der Reihenfolge an.
+- Was zu tun ist: Auf der Leiste steht eine Quelle im Bereich ihrer Strahlung. Das Kind wählt den Sensor (Handykamera, Wärmebildkamera, UV-Karte, Röntgenfilm oder keiner), der diese Strahlung sichtbar macht. Oder: Ein Wellenbild über einem Lineal in cm, Berge und Täler sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal länger die längere Welle ist als die kürzere. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal mehr Energie je Teilchen die Strahlung mit der kürzeren Welle hat als die mit der längeren. Oder: Vier Quellen zum Ordnen nach Wellenlänge oder Energie je Teilchen. Das Kind tippt sie in der Reihenfolge an.
 - Aufgabe: „Eine Forscherin will die markierte Strahlung sichtbar machen. Welchen Sensor setzt sie ein? {angaben}“
 - Antwortformat: Je nach Aufgabe: eine Option wählen, eine Zahl eingeben (Komma oder Punkt) oder die Quellen in der Reihenfolge antippen; danach „Prüfen“.
 - Was als richtig zählt: Richtig ist der Sensor, dessen Bereich die Strahlung erfasst, die Wellenlänge von Berg zu Berg (auf 1,5 mm genau), der Faktor 10 hoch Zahl der Striche zwischen den Marken, oder die Reihenfolge nach Wellenlänge, bei Energie umgekehrt.
@@ -258,65 +259,65 @@ Nr. | angaben | Lösung | F1 | F2 | F3
 4 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, UV-Testkarte, Handykamera, Wärmebildkamera, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
 5 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Handykamera, keiner der vier, Röntgenfilm. | Wärmebildkamera | – | Handykamera | keiner der vier
 6 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Röntgenfilm, Wärmebildkamera, Handykamera, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
-7 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: Röntgenfilm, Wärmebildkamera, UV-Testkarte, keiner der vier, Handykamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-8 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, Wärmebildkamera, keiner der vier, UV-Testkarte, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+7 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, Wärmebildkamera, UV-Testkarte, keiner der vier, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+8 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, Wärmebildkamera, keiner der vier, UV-Testkarte, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 9 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, keiner der vier, Röntgenfilm, Handykamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 10 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, keiner der vier, Röntgenfilm, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 11 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Handykamera, Röntgenfilm, Wärmebildkamera, keiner der vier, UV-Testkarte. | keiner der vier | Wärmebildkamera | Handykamera | –
 12 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, UV-Testkarte, keiner der vier, Handykamera, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 13 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, keiner der vier, Handykamera, Wärmebildkamera, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 14 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Handykamera, Röntgenfilm, Wärmebildkamera, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
-15 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, keiner der vier, Wärmebildkamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-16 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, keiner der vier, UV-Testkarte, Handykamera, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
+15 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, keiner der vier, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+16 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, keiner der vier, UV-Testkarte, Handykamera, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
 17 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Wärmebildkamera, Handykamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
 18 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, Handykamera, keiner der vier, UV-Testkarte, Wärmebildkamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 19 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Wärmebildkamera, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 20 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, keiner der vier, Wärmebildkamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
 21 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, UV-Testkarte, keiner der vier, Handykamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
-22 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: UV-Testkarte, Röntgenfilm, Wärmebildkamera, keiner der vier, Handykamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-23 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+22 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Röntgenfilm, Wärmebildkamera, keiner der vier, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+23 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 24 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Handykamera, keiner der vier, Wärmebildkamera, Röntgenfilm, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
 25 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, Handykamera, Wärmebildkamera, keiner der vier, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 26 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, keiner der vier, Röntgenfilm, Handykamera, UV-Testkarte. | keiner der vier | Wärmebildkamera | Handykamera | –
 27 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, Röntgenfilm, keiner der vier, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
 28 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 29 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Wärmebildkamera, Röntgenfilm, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
-30 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: Wärmebildkamera, Handykamera, UV-Testkarte, keiner der vier, Röntgenfilm. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-31 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Handykamera, Röntgenfilm, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+30 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, Handykamera, UV-Testkarte, keiner der vier, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
+31 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Handykamera, Röntgenfilm, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 32 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Röntgenfilm, Handykamera, Wärmebildkamera, keiner der vier, UV-Testkarte. | Handykamera | Wärmebildkamera | – | keiner der vier
 33 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, UV-Testkarte, Handykamera, keiner der vier, Röntgenfilm. | Wärmebildkamera | – | Handykamera | keiner der vier
 34 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, Wärmebildkamera, Röntgenfilm, UV-Testkarte, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 35 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, UV-Testkarte, Handykamera, Röntgenfilm, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
 36 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Wärmebildkamera, Handykamera, Röntgenfilm, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 37 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Handykamera, keiner der vier, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
-38 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Wärmebildkamera, Röntgenfilm, Handykamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-39 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Handykamera, keiner der vier, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
+38 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Wärmebildkamera, Röntgenfilm, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+39 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Handykamera, keiner der vier, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
 40 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: Handykamera, Röntgenfilm, Wärmebildkamera, UV-Testkarte, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
 41 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Handykamera, keiner der vier, UV-Testkarte, Wärmebildkamera, Röntgenfilm. | Wärmebildkamera | – | Handykamera | keiner der vier
 42 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
 43 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Röntgenfilm, Handykamera, keiner der vier. | Handykamera | Wärmebildkamera | – | keiner der vier
 44 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 45 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Wärmebildkamera, Röntgenfilm, Handykamera. | Handykamera | Wärmebildkamera | – | keiner der vier
-46 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Wärmebildkamera, Handykamera, Röntgenfilm. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-47 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, Röntgenfilm, Handykamera, UV-Testkarte, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
+46 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Wärmebildkamera, Handykamera, Röntgenfilm. | keiner der vier | Wärmebildkamera | Handykamera | –
+47 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Wärmebildkamera, Röntgenfilm, Handykamera, UV-Testkarte, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
 48 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Handykamera, Röntgenfilm, UV-Testkarte, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 49 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Röntgenfilm, Wärmebildkamera, Handykamera, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 50 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Röntgenfilm, Wärmebildkamera, keiner der vier, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 51 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, keiner der vier, Röntgenfilm, Handykamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 52 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, Röntgenfilm, Handykamera, UV-Testkarte, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
-53 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, keiner der vier, Röntgenfilm, UV-Testkarte. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-54 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, keiner der vier, UV-Testkarte, Wärmebildkamera, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+53 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, keiner der vier, Röntgenfilm, UV-Testkarte. | keiner der vier | Wärmebildkamera | Handykamera | –
+54 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: Röntgenfilm, keiner der vier, UV-Testkarte, Wärmebildkamera, Handykamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 55 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, keiner der vier, Handykamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
 56 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Wärmebildkamera, Handykamera, Röntgenfilm, keiner der vier, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
 57 | Auf der Leiste ist die Quelle „Radar im Auto“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, Röntgenfilm, Handykamera, UV-Testkarte, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 58 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, keiner der vier, Röntgenfilm, Handykamera, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 59 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Handykamera, Wärmebildkamera, Röntgenfilm, keiner der vier, UV-Testkarte. | Wärmebildkamera | – | Handykamera | keiner der vier
-60 | Auf der Leiste ist die Quelle „Schwarzlicht-Lampe“ im Bereich „Ultraviolett“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | UV-Testkarte | Wärmebildkamera | Handykamera | keiner der vier
-61 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
+60 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+61 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: UV-Testkarte, Handykamera, Röntgenfilm, Wärmebildkamera, keiner der vier. | keiner der vier | Wärmebildkamera | Handykamera | –
 62 | Auf der Leiste ist die Quelle „TV-Fernbedienung“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Wärmebildkamera, Handykamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 63 | Auf der Leiste ist die Quelle „Eiswürfel“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Wärmebildkamera, Röntgenfilm, keiner der vier, Handykamera. | Wärmebildkamera | – | Handykamera | keiner der vier
 64 | Auf der Leiste ist die Quelle „Nachtsicht-Lampe“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: UV-Testkarte, Röntgenfilm, Handykamera, keiner der vier, Wärmebildkamera. | Handykamera | Wärmebildkamera | – | keiner der vier
 65 | Auf der Leiste ist die Quelle „Herdplatte, 60 °C“ im Bereich „Wärme-Infrarot“ markiert. Zur Wahl stehen: Handykamera, keiner der vier, UV-Testkarte, Wärmebildkamera, Röntgenfilm. | Wärmebildkamera | – | Handykamera | keiner der vier
 66 | Auf der Leiste ist die Quelle „Lichtschranke am Tor“ im Bereich „nahes Infrarot“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Handykamera, Wärmebildkamera, Röntgenfilm. | Handykamera | Wärmebildkamera | – | keiner der vier
-67 | Auf der Leiste ist die Quelle „WLAN-Router“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
+67 | Auf der Leiste ist die Quelle „Handy (Telefonat)“ im Bereich „Mikrowellen“ markiert. Zur Wahl stehen: keiner der vier, UV-Testkarte, Röntgenfilm, Handykamera, Wärmebildkamera. | keiner der vier | Wärmebildkamera | Handykamera | –
 ```

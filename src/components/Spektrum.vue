@@ -244,7 +244,7 @@ const beschreibung = computed(() => {
         <template v-else-if="l.art === 'regler'">
           <circle cx="184" :cy="l.ziel" r="5" class="regler-punkt" />
           <polyline :points="`190,${l.ziel} 193,${l.y} 197,${l.y}`" class="leit" />
-          <text x="200" :y="l.y + 4" class="text fett">dein Wert</text>
+          <text x="200" :y="l.y + 4" class="text fett">○ dein Wert</text>
         </template>
         <template v-else>
           <polyline :points="`${(l as { x: number }).x},${l.ziel} 192,${l.y} 197,${l.y}`" class="leit gestrichelt" />

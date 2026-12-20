@@ -29,7 +29,7 @@ blocks:
           Die Wellen der Strahlung sind sehr verschieden lang: von Bruchteilen eines Atoms bis zu Kilometern. Für die
           kurzen gibt es kleine Einheiten: 1 µm (Mikrometer) ist ein Tausendstel mm, 1 nm (Nanometer) ein Tausendstel
           µm und 1 pm (Pikometer) ein Tausendstel nm. Die Leiste hat jetzt eine **Skala**. Die Striche sind keine
-          gleichen Längen: **Von Strich zu Strich wird die Wellenlänge zehnmal so lang.** Stelle den Regler: Die Marke „dein Wert“ wandert, der Bereich wechselt, das
+          gleichen Längen: **Von Strich zu Strich wird die Wellenlänge zehnmal so lang.** Beschriftet ist nur jeder dritte Strich: Von einer Beschriftung zur nächsten wird die Welle 1000-mal so lang. Stelle den Regler: Die Marke „dein Wert“ wandert, der Bereich wechselt, das
           Wellenbild wird enger oder weiter.
       - type: vue-component
         id: leiste-skala
@@ -142,7 +142,7 @@ blocks:
             info: Die Striche sind keine gleichen Längen, sie sind Faktoren. Halb so lang wäre ein kleiner Schritt.
           - text: Die Welle von A ist zwanzigmal kürzer, denn zwei Striche sind 2 · 10.
             correct: false
-            info: Faktoren werden malgenommen, nicht addiert. Zwei Striche sind 10 · 10.
+            info: Faktoren werden malgenommen, nicht addiert.
           - text: Die Welle von A ist doppelt so lang, denn oben steht die längere Welle.
             correct: false
             info: Oben auf der Leiste stehen die kurzen Wellen, unten die langen.

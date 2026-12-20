@@ -24,12 +24,13 @@ blocks:
         props:
           name: Die Bereiche der Strahlung von Gamma bis Radiowellen, kurze Wellen oben, mit Quellen und Sensoren zum Zuschalten.
           art: baender
-          geraete: [fernbedienung, ueberwachung, mensch, eiswuerfel, sonnenbrand, router, radar, zahnarzt]
+          geraete:
+            [fernbedienung, ueberwachung, lichtschranke, mensch, eiswuerfel, sonnenbrand, router, radar, zahnarzt]
           sensoren: [handykamera, waermebild, uvkarte, roentgenfilm]
         nojs: |
           Die Leiste von kurzen zu langen Wellen: Gamma, Röntgen, Ultraviolett, sichtbar (das Fenster des Auges), nahes
           Infrarot, Wärme-Infrarot, Mikrowellen, Radiowellen. Quellen: Röntgen (Zahnarzt) (Röntgen), Sonnenbrand-UV
-          (Ultraviolett), TV-Fernbedienung und Nachtsicht-Lampe (nahes Infrarot), Mensch und Eiswürfel (Wärme-Infrarot),
+          (Ultraviolett), TV-Fernbedienung, Nachtsicht-Lampe und Lichtschranke am Tor (nahes Infrarot), Mensch und Eiswürfel (Wärme-Infrarot),
           WLAN-Router und Radar im Auto (Mikrowellen). Handykamera erfasst sichtbar und nahes Infrarot, Wärmebildkamera nur Wärme-Infrarot,
           UV-Testkarte nur Ultraviolett, Röntgenfilm nur Röntgen.
   - type: section
@@ -85,7 +86,7 @@ blocks:
           - text: Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen.
             correct: true
             info: Sie sendet nahes Infrarot. Eine Handykamera zeigt es.
-          - text: Alles Infrarot ist Wärmestrahlung, die nur eine Wärmebildkamera zeigt.
+          - text: Infrarot ist immer Wärmestrahlung, die man mit der Wärmebildkamera sieht.
             correct: false
             info: Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
         explanation: Das Auge ist ein Sensor mit eigenem Bereich. Andere Sensoren und Tiere erfassen andere Bereiche.

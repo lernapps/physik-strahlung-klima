@@ -48,7 +48,7 @@ blocks:
           Anpassung Jahrzehnte bis Jahrhunderte.
       - type: table
         caption: Treibhauseffekt und Ozonloch sind verschieden
-        header: [Frage, Treibhauseffekt, Ozonloch]
+        header: [Frage, Treibhaus­effekt, Ozonloch]
         rows:
           - ["Strahlung", "Wärme der Erde", "UV der Sonne"]
           - ["Ursache", "CO₂, Methan", "FCKW"]

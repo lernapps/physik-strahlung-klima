@@ -85,9 +85,6 @@ blocks:
         id: eiswuerfel-strahlt
         text: Mia sagt, ein Eiswürfel strahle nicht, denn er sei kalt. Was stimmt?
         options:
-          - text: Er strahlt Wärmestrahlung ab, nur viel weniger als ein warmer Körper.
-            correct: true
-            info: Jeder Körper über 0 K strahlt. Ein Eiswürfel hat 273 K.
           - text: Mia hat recht, denn nur Körper über 100 °C geben Wärmestrahlung ab.
             correct: false
             info: Es gibt keine Mindesttemperatur außer 0 K. Auch Körper unter 100 °C strahlen.
@@ -97,12 +94,15 @@ blocks:
           - text: Er strahlt Kälte ab, und die Wärmebildkamera zeigt sie als dunkle Fläche.
             correct: false
             info: Es gibt keine Kältestrahlung. Die Kamera zeigt, wie viel Wärmestrahlung der Körper abgibt.
+          - text: Er strahlt Wärmestrahlung ab, nur viel weniger als ein warmer Körper.
+            correct: true
+            info: Jeder Körper über 0 K strahlt. Ein Eiswürfel hat 273 K.
         explanation: Wärmestrahlung hängt von der Temperatur ab und gibt es bei jedem Körper über 0 K.
       - type: single-choice
         id: heiss-und-kalt
         text: Körper A hat 300 K, Körper B hat 6000 K. Was ist bei der Strahlung von B anders als bei A?
         options:
-          - text: B strahlt viel mehr ab, und die stärkste Strahlung hat eine kürzere Wellenlänge.
+          - text: B strahlt viel mehr ab, und seine stärkste Strahlung hat eine kürzere Welle.
             correct: true
             info: Mehr Temperatur heißt mehr Leistung und kürzere Wellen für die stärkste Strahlung.
           - text: B strahlt viel mehr ab, und die stärkste Strahlung hat eine längere Wellenlänge.

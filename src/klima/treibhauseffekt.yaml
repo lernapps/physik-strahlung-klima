@@ -80,12 +80,12 @@ blocks:
         id: treibhaus-oder-ozon
         text: Welche Aussage passt zum Treibhauseffekt?
         options:
-          - text: Treibhausgase halten einen Teil der Wärmestrahlung der Erde zurück.
-            correct: true
-            info: Dadurch muss der Boden wärmer werden, bis er genug abgibt.
           - text: Durch das Ozonloch kommt mehr Sonnenwärme zur Erde und erwärmt sie.
             correct: false
             info: Das Ozonloch lässt mehr UV-Strahlung durch, das ist etwas anderes als der Treibhauseffekt.
+          - text: Treibhausgase halten einen Teil der Wärmestrahlung der Erde fest.
+            correct: true
+            info: Dadurch muss der Boden wärmer werden, bis er genug abgibt.
           - text: Treibhausgase erzeugen Wärme, sobald die Sonne sie bescheint.
             correct: false
             info: Treibhausgase erzeugen keine Wärme. Sie halten Wärmestrahlung der Erde zurück.
@@ -107,9 +107,6 @@ blocks:
         id: natuerlich-menschengemacht
         text: Welche Aussagen stimmen?
         options:
-          - text: Ohne natürlichen Treibhauseffekt wäre die Erde im Mittel rund 33 K kälter.
-            correct: true
-            info: Statt etwa 15 °C hätte sie etwa −18 °C.
           - text: Der Treibhauseffekt entsteht erst durch den Menschen.
             correct: false
             info: Den natürlichen Effekt gibt es schon immer. Der Mensch verstärkt ihn.
@@ -119,21 +116,24 @@ blocks:
           - text: Das Ozonloch erklärt die Erwärmung seit 1850.
             correct: false
             info: Das Ozonloch betrifft UV-Strahlung und gibt es erst seit etwa 1980.
+          - text: Ohne natürlichen Treibhauseffekt wäre die Erde im Mittel rund 33 K kälter.
+            correct: true
+            info: Statt etwa 15 °C hätte sie etwa −18 °C.
         explanation: Natürlicher und menschengemachter Treibhauseffekt wirken auf dieselbe Weise, nur ist der zweite zusätzlich.
       - type: single-choice
         id: spanne-sensitivitaet
         text: Der IPCC gibt für eine Verdopplung des CO₂-Gehalts 3 K an, wahrscheinlich zwischen 2,5 und 4 K. Was bedeutet das?
         options:
-          - text: Die Erwärmung ist nicht auf den Zehntelgrad bekannt, sie liegt sehr wahrscheinlich in dieser Spanne.
-            correct: true
-            info: Die Spanne zeigt die Unsicherheit der Forschung. Auch 2,5 K sind eine deutliche Erwärmung.
           - text: Es sind zwischen 2,5 und 4 Verdopplungen nötig, bis es 3 K wärmer wird.
             correct: false
             info: Die Zahlen geben die Erwärmung je Verdopplung an, nicht die Zahl der Verdopplungen.
-          - text: Die Forschung weiß gar nichts, deshalb kann man nichts sagen.
+          - text: Der Wert ist nicht genau bekannt, er liegt wahrscheinlich in der Spanne.
+            correct: true
+            info: Die Spanne zeigt die Unsicherheit der Forschung. Auch 2,5 K sind eine deutliche Erwärmung.
+          - text: Die Forschung weiß dazu nichts Sicheres, deshalb kann man nichts sagen.
             correct: false
             info: Die Forschung kennt die Richtung und eine Spanne sicher. Nur der genaue Wert ist unsicher.
-          - text: Die Erde wird genau 3 K wärmer, die Spanne ist nur ein Messfehler.
+          - text: Die Erde wird genau 3 K wärmer, die Spanne ist nur ein kleiner Messfehler.
             correct: false
             info: Es ist kein Messfehler, sondern eine Unsicherheit, weil das Klima viele Rückkopplungen hat.
         explanation: Eine Spanne sagt, wie sicher ein Wert ist. Eine kleine Unsicherheit nimmt nicht die Aussage weg.

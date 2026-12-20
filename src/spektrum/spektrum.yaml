@@ -11,7 +11,8 @@ blocks:
         text: |
           Nach dieser Seite kannst du das Spektrum der Strahlung nach der Wellenlänge ordnen. Du kennst die Skala der
           Leiste und weißt, dass jeder Strich der Faktor 10 ist. Hier stehen alle Bereiche und einige Geräte auf der
-          Skala. Stelle den Regler auf ein Gerät und lies Bereich und Wellenlänge ab.
+          Skala. Stelle den Regler in die Nähe eines Geräts und lies Bereich und Wellenlänge ab. Oben auf der Leiste
+          steht die Strahlung mit viel Energie je Teilchen. Was das heißt, steht unter der Leiste.
       - type: vue-component
         id: leiste-spektrum
         component: Spektrum
@@ -31,20 +32,20 @@ blocks:
     blocks:
       - type: table
         caption: Die Bereiche von kurzen zu langen Wellen
-        header: [Bereich, Wellenlänge, Beispiel]
+        header: [Bereich mit Beispiel, Wellenlänge]
         rows:
-          - ["Gamma", "unter 0,01 nm", "Kobalt-60"]
-          - ["Röntgen", "0,01 bis 10 nm", "Zahnarzt"]
-          - ["Ultraviolett", "10 bis 380 nm", "Sonnenbrand"]
-          - ["sichtbar", "380 bis 780 nm", "Licht"]
-          - ["nahes Infrarot", "0,78 bis 1,4 µm", "Fernbedienung"]
-          - ["Wärme-Infrarot", "1,4 µm bis 1 mm", "Körperwärme"]
-          - ["Mikrowellen", "1 mm bis 1 m", "Handy und WLAN"]
-          - ["Radiowellen", "über 1 m", "UKW-Radio"]
+          - ["Gamma (Kobalt-60)", "unter 0,01 nm"]
+          - ["Röntgen (Zahnarzt)", "0,01 bis 10 nm"]
+          - ["Ultraviolett (Sonnenbrand)", "10 bis 380 nm"]
+          - ["sichtbar (Licht)", "380 bis 780 nm"]
+          - ["nahes Infrarot (Fernbedienung)", "0,78 bis 1,4 µm"]
+          - ["Wärme-Infrarot (Körperwärme)", "1,4 µm bis 1 mm"]
+          - ["Mikrowellen (Handy, WLAN)", "1 mm bis 1 m"]
+          - ["Radiowellen (UKW-Radio)", "über 1 m"]
       - type: text
         text: |
-          Die Grenzen sind Absprachen, keine Naturgrenzen. Alle Bereiche sind Strahlung derselben Art, sie
-          unterscheiden sich in der Wellenlänge. Im luftleeren Raum sind alle gleich schnell, mit
+          Die Grenzen sind Absprachen, keine Naturgrenzen. Alle Bereiche sind Strahlung derselben Art, der
+          **elektromagnetischen Strahlung**. Sie unterscheiden sich in der Wellenlänge. Im luftleeren Raum sind alle gleich schnell, mit
           Lichtgeschwindigkeit (rund 300 000 km/s).
 
           Strahlung kommt in kleinen Portionen, den **Teilchen der Strahlung** (Photonen). Wie viel **Energie je
@@ -70,9 +71,9 @@ blocks:
           frage: Ordne vier Quellen.
         examples:
           accepted:
-            - { answer: [radiosender, mikrowelle, radar, mensch], seed: 1 }
+            - { answer: [handy, radar, mensch, fernbedienung], seed: 1 }
           rejected:
-            - { answer: [mensch, radar, mikrowelle, radiosender], seed: 1 }
+            - { answer: [fernbedienung, mensch, radar, handy], seed: 1 }
       - type: generated
         id: energie-faktor
         given:
@@ -101,26 +102,23 @@ blocks:
         id: tempo-strahlung
         text: Eine Röntgenwelle und eine Radiowelle laufen durch den luftleeren Raum. Was stimmt?
         options:
-          - text: Beide sind gleich schnell, sie unterscheiden sich in Wellenlänge und Energie.
-            correct: true
-            info: Alle Strahlung dieser Art läuft im luftleeren Raum mit Lichtgeschwindigkeit.
           - text: Die Röntgenwelle ist schneller, denn sie trägt mehr Energie je Teilchen.
             correct: false
             info: Mehr Energie heißt nicht mehr Tempo. Das Tempo ist für alle Wellenlängen gleich.
-          - text: Die Radiowelle ist schneller, denn sie hat die längere Welle.
+          - text: Die Radiowelle ist schneller, denn sie hat die längere Welle von beiden.
             correct: false
             info: Die Länge der Welle hat keinen Einfluss auf das Tempo im luftleeren Raum.
-          - text: Die Röntgenwelle ist langsamer, denn sie ist die kürzere Welle.
+          - text: Die Röntgenwelle ist langsamer, denn sie ist die kürzere der beiden Wellen.
             correct: false
             info: Kurze Wellen laufen nicht langsamer. Alle Wellen laufen gleich schnell.
+          - text: Beide laufen gleich schnell, nur Wellenlänge und Energie sind verschieden.
+            correct: true
+            info: Alle Strahlung dieser Art läuft im luftleeren Raum mit Lichtgeschwindigkeit.
         explanation: Wellenlänge und Energie je Teilchen ändern sich von Bereich zu Bereich, das Tempo nicht.
       - type: multiple-choice
         id: spektrum-aussagen
         text: Welche Aussagen stimmen?
         options:
-          - text: Sichtbares Licht liegt zwischen Ultraviolett und nahem Infrarot.
-            correct: true
-            info: Auf der Leiste liegt das Fenster des Auges zwischen diesen beiden Bereichen.
           - text: Mikrowellen haben kürzere Wellen als Röntgenstrahlung.
             correct: false
             info: Mikrowellen sind viel länger. Röntgenstrahlung steht fast ganz oben.
@@ -130,4 +128,7 @@ blocks:
           - text: Die Grenzen zwischen den Bereichen sind Absprachen.
             correct: true
             info: Ein Bereich geht ohne Sprung in den nächsten über.
+          - text: Sichtbares Licht liegt zwischen Ultraviolett und nahem Infrarot.
+            correct: true
+            info: Auf der Leiste liegt das Fenster des Auges zwischen diesen beiden Bereichen.
         explanation: Das Spektrum ist ein Band von Wellenlängen, das die Physik in benannte Bereiche teilt.

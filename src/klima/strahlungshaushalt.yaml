@@ -116,9 +116,6 @@ blocks:
         id: schnee-wald
         text: Neuschnee hat eine Albedo von etwa 0,85, ein Wald von etwa 0,12. Auf beide scheint gleich viel Sonne. Was stimmt?
         options:
-          - text: Der Wald nimmt viel mehr Strahlung auf, weil er weniger zurückwirft.
-            correct: true
-            info: Der Wald nimmt etwa 88 % auf, der Schnee nur etwa 15 %.
           - text: Der Schnee nimmt mehr Strahlung auf, denn hell heißt, dass viel Licht angenommen wird.
             correct: false
             info: Hell heißt, dass viel zurückgeworfen wird. Aufgenommen wird der Rest.
@@ -128,4 +125,7 @@ blocks:
           - text: Der Schnee gibt keine Wärmestrahlung ab, denn er ist kalt und hell.
             correct: false
             info: Jeder Körper gibt Wärmestrahlung ab, auch Schnee.
+          - text: Der Wald nimmt viel mehr Strahlung auf, weil er weniger zurückwirft.
+            correct: true
+            info: Der Wald nimmt etwa 88 % auf, der Schnee nur etwa 15 %.
         explanation: Aufnahme = Strahlung mal (1 minus Albedo). Eine kleine Albedo heißt viel Aufnahme.

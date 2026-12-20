@@ -149,7 +149,7 @@ const beschreibung = computed(
       />
     </label>
 
-    <svg class="erde" viewBox="0 0 360 340" role="img" :aria-label="beschreibung">
+    <svg class="erde" viewBox="0 0 360 354" role="img" :aria-label="beschreibung">
       <circle cx="16" cy="10" r="7" class="sonne" />
       <text v-if="!ohneWerte" x="352" y="14" text-anchor="end" class="text">Zahlen in W/m²</text>
       <rect x="8" :y="BODEN" width="344" height="18" class="boden" />
@@ -164,12 +164,12 @@ const beschreibung = computed(
         <text :x="p.x" y="268" text-anchor="middle" class="text fett">{{ p.name }}</text>
         <text v-if="!ohneWerte" :x="p.x" y="284" text-anchor="middle" class="text">{{ zahl(p.w, 0) }}</text>
       </g>
-      <text x="20" y="296" class="text">Temperatur der Erdoberfläche in °C</text>
-      <rect x="20" y="312" width="320" height="6" class="boden" />
-      <path :d="`M${TX(celsius)},310 l-6,-9 h12 z`" class="pfeilkopf" />
+      <text x="20" y="306" class="text">Temperatur der Erdoberfläche in °C</text>
+      <rect x="20" y="326" width="320" height="6" class="boden" />
+      <path :d="`M${TX(celsius)},324 l-6,-9 h12 z`" class="pfeilkopf" />
       <g v-for="c in tickC" :key="c">
-        <line :x1="TX(c)" y1="318" :x2="TX(c)" :y2="c % 10 === 0 ? 326 : 323" class="strich" />
-        <text v-if="c % 20 === 0 || c === -30" :x="TX(c)" y="338" text-anchor="middle" class="text">{{ c }}</text>
+        <line :x1="TX(c)" y1="332" :x2="TX(c)" :y2="c % 10 === 0 ? 340 : 337" class="strich" />
+        <text v-if="c % 20 === 0 || c === -30" :x="TX(c)" y="352" text-anchor="middle" class="text">{{ c }}</text>
       </g>
     </svg>
 

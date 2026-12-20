@@ -54,7 +54,7 @@ test("Skala: in Aufgaben stehen die Marken ohne Zahl, man liest sie ab", async (
 
 test("Wellenbild mit Lineal: Berge als Punkte, Zahlen in cm", async () => {
   const html = await render({ name: "Welle", art: "welle", welle: { laenge: 2, start: 1, zahl: 3 } });
-  expect((html.match(/<circle/g) ?? []).length).toBe(3);
+  expect((html.match(/<circle/g) ?? []).length).toBe(6);
   expect(html).toContain(">cm<");
 });
 

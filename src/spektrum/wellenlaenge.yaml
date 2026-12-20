@@ -13,7 +13,7 @@ blocks:
           nur einen Bereich erfasst. Jetzt fragst du, was die Bereiche unterscheidet.
 
           Strahlung breitet sich als Welle aus. Die **Wellenlänge** ist der Abstand von einem Wellenberg bis zum
-          nächsten Wellenberg. Hier misst du sie an einem Lineal: Die Punkte markieren die Berge.
+          nächsten Wellenberg. Hier misst du sie an einem Lineal: Die Punkte markieren Berge und Täler.
       - type: vue-component
         id: welle-lineal
         component: Spektrum
@@ -22,13 +22,14 @@ blocks:
           art: welle
           welle: { laenge: 3, start: 1, zahl: 3 }
         nojs: |
-          Ein Wellenbild über einem Lineal in cm mit drei Wellen. Die Berge liegen bei 1 cm, 4 cm und 7 cm. Der
+          Ein Wellenbild über einem Lineal in cm mit drei Bergen und drei Tälern. Die Berge liegen bei 1 cm, 4 cm und 7 cm, die Täler bei 2,5 cm, 5,5 cm und 8,5 cm. Der
           Abstand von Berg zu Berg ist 3 cm, das ist die Wellenlänge.
       - type: text
         text: |
-          Die Wellen der Strahlung sind sehr verschieden lang: von Bruchteilen eines Atoms bis zu Kilometern. Darum
-          hat die Leiste jetzt eine **Skala**. Die Striche sind keine gleichen Längen: **Von Strich zu Strich wird die
-          Wellenlänge zehnmal so lang.** Stelle den Regler: Die Marke „dein Wert“ wandert, der Bereich wechselt, das
+          Die Wellen der Strahlung sind sehr verschieden lang: von Bruchteilen eines Atoms bis zu Kilometern. Für die
+          kurzen gibt es kleine Einheiten: 1 µm (Mikrometer) ist ein Tausendstel mm, 1 nm (Nanometer) ein Tausendstel
+          µm und 1 pm (Pikometer) ein Tausendstel nm. Die Leiste hat jetzt eine **Skala**. Die Striche sind keine
+          gleichen Längen: **Von Strich zu Strich wird die Wellenlänge zehnmal so lang.** Stelle den Regler: Die Marke „dein Wert“ wandert, der Bereich wechselt, das
           Wellenbild wird enger oder weiter.
       - type: vue-component
         id: leiste-skala
@@ -48,18 +49,17 @@ blocks:
     blocks:
       - type: text
         text: |
-          Für die kurzen Wellen gibt es kleine Einheiten. Jede ist tausendmal so klein wie die vorige: 1 mm sind 1000 µm
-          (Mikrometer), 1 µm sind 1000 nm (Nanometer), 1 nm sind 1000 pm (Pikometer). Licht hat Wellenlängen von
-          einigen hundert nm. Das Wellenbild der Leiste ist gestaucht und nicht maßstäblich: Es zeigt nur, dass kürzere
-          Wellen enger liegen.
+          Jede der kleinen Einheiten ist tausendmal so klein wie die vorige: 1 mm sind 1000 µm, 1 µm sind 1000 nm, 1 nm
+          sind 1000 pm. Licht hat Wellenlängen von einigen hundert nm. Das Wellenbild der Leiste ist gestaucht: Es zeigt
+          nur, dass kürzere Wellen enger liegen.
       - type: note
         title: Merke
         blocks:
           - type: text
             text: |
               Liegen zwei Marken zwei Striche auseinander, ist die eine Welle nicht doppelt so lang wie die andere,
-              sondern hundertmal so lang: zweimal mal 10. Die Wellenlänge misst du von Berg zu Berg, nicht von Berg zu
-              Tal und nicht über das ganze Bild.
+              sondern hundertmal so lang: zweimal der Faktor 10, also 10 · 10. Die Wellenlänge misst du von Berg zu
+              Berg, nicht von Berg zu Tal und nicht über das ganze Bild.
   - type: section
     id: uebung
     title: Übung
@@ -82,7 +82,7 @@ blocks:
         component: SpektrumAufgabe
         props:
           art: faktor
-          frage: Wievielmal so lang ist die Welle von B wie die von A?
+          frage: Wievielmal so lang ist die längere der beiden Wellen wie die kürzere?
         examples:
           accepted:
             - { answer: 10000, seed: 1 }
@@ -117,15 +117,15 @@ blocks:
         id: striche-zaehlen
         text: Lena sagt, die Marke von A liege auf der Leiste zwei Striche über der Marke von B, also sei die Welle von A nur halb so lang wie die von B. Was stimmt?
         options:
-          - text: Die Welle von A ist hundertmal kürzer, denn jeder Strich heißt zehnmal.
-            correct: true
-            info: Zwei Striche sind zweimal der Faktor 10, also 10 · 10 = 100.
-          - text: Lena hat recht, zwei Striche über B heißt halb so lang wie B.
+          - text: Lena hat recht, denn zwei Striche über B heißt halb so lang wie B.
             correct: false
             info: Die Striche sind keine gleichen Längen, sie sind Faktoren. Halb so lang wäre ein kleiner Schritt.
           - text: Die Welle von A ist zwanzigmal kürzer, denn zwei Striche sind 2 · 10.
             correct: false
             info: Faktoren werden malgenommen, nicht addiert. Zwei Striche sind 10 · 10.
+          - text: A hat eine hundertmal kürzere Welle, denn jeder Strich heißt zehnmal.
+            correct: true
+            info: Zwei Striche sind zweimal der Faktor 10, also 10 · 10 = 100.
           - text: Die Welle von A ist doppelt so lang, denn oben steht die längere Welle.
             correct: false
             info: Oben auf der Leiste stehen die kurzen Wellen, unten die langen.
@@ -134,9 +134,6 @@ blocks:
         id: wellenlaenge-aussagen
         text: Welche Aussagen über die Wellenlänge stimmen?
         options:
-          - text: Sie ist der Abstand von einem Wellenberg zum nächsten Wellenberg.
-            correct: true
-            info: Das ist die Definition. Ebenso gut passt der Abstand von Tal zu Tal.
           - text: Sie ist der Abstand von einem Wellenberg zum nächsten Wellental.
             correct: false
             info: Das ist nur eine halbe Wellenlänge.
@@ -146,4 +143,7 @@ blocks:
           - text: Radiowellen sind kürzer als die Wellen des Lichts.
             correct: false
             info: Radiowellen sind länger, sie liegen auf der Leiste unten.
+          - text: Sie ist der Abstand von einem Wellenberg zum nächsten Wellenberg.
+            correct: true
+            info: Das ist die Definition. Ebenso gut passt der Abstand von Tal zu Tal.
         explanation: Die Wellenlänge ist ein Abstand und wird in m, mm, µm oder nm angegeben, je nach Strahlung.

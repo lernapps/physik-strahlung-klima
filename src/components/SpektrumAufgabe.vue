@@ -64,7 +64,7 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
     />
     <Spektrum
       v-else-if="art === 'messen'"
-      name="Ein Wellenbild über einem Lineal in cm. Die Berge der Welle sind mit Punkten markiert."
+      name="Ein Wellenbild über einem Lineal in cm. Die Berge und Täler der Welle sind mit Punkten markiert."
       art="welle"
       :welle="task.welle!"
     />
@@ -74,6 +74,7 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
       art="skala"
       :marken="task.marken"
       ohne-wert
+      wenig-beschriftung
     />
 
     <fieldset v-if="art === 'sensor'" class="optionen">

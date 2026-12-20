@@ -56,8 +56,8 @@ const POOL: readonly { quelle: GeraetId; sensor: SensorId | typeof KEINER }[] = 
   { quelle: "ueberwachung", sensor: "handykamera" },
   { quelle: "herdplatte", sensor: "waermebild" },
   { quelle: "lichtschranke", sensor: "handykamera" },
-  { quelle: "schwarzlicht", sensor: "uvkarte" },
   { quelle: "router", sensor: KEINER },
+  { quelle: "handy", sensor: KEINER },
 ];
 
 function sensorAufgabe(seed: number): Task {
@@ -120,11 +120,17 @@ function faktorAufgabe(seed: number, energie: boolean): Task {
   return {
     art: energie ? "energie" : "faktor",
     form: `${k}`,
-    // A liegt immer oben (kurze Welle), B unten
-    marken: [
-      { name: "Strahlung A", lambda: 10 ** kurz },
-      { name: "Strahlung B", lambda: 10 ** lang },
-    ],
+    // Welche Marke A heißt, wechselt mit der Nummer: Die kürzere Welle ist mal A, mal B
+    marken:
+      seed % 2 === 1
+        ? [
+            { name: "Strahlung A", lambda: 10 ** kurz },
+            { name: "Strahlung B", lambda: 10 ** lang },
+          ]
+        : [
+            { name: "Strahlung A", lambda: 10 ** lang },
+            { name: "Strahlung B", lambda: 10 ** kurz },
+          ],
     optionen: [],
     richtig: 10 ** k,
     toleranz: 0,
@@ -148,9 +154,8 @@ const ALLTAG: Partial<Record<GeraetId, number>> = {
   zahnarzt: 9,
   kobalt: 10,
 };
-const GRUPPE_M: GeraetId[] = ["handy", "mikrowelle"];
+const GRUPPE_M: GeraetId[] = ["radiosender", "handy", "mikrowelle", "radar"];
 const GRUPPE_W: GeraetId[] = ["mensch", "fernbedienung", "sonne", "sonnenbrand"];
-const REST: GeraetId[] = ["radiosender", "radar", "zahnarzt", "kobalt"];
 
 const KRITERIEN = {
   lang: "Ordne nach der Wellenlänge: Die längste Welle kommt zuerst.",
@@ -169,10 +174,8 @@ function geordnet(ids: readonly GeraetId[], k: Kriterium): GeraetId[] {
 
 function ordnenAufgabe(seed: number): Task {
   const next = zufall(seed);
-  const m = GRUPPE_M[Math.floor(next() * GRUPPE_M.length)] as GeraetId;
-  const w = GRUPPE_W[Math.floor(next() * GRUPPE_W.length)] as GeraetId;
-  const rest = mische(next, REST).slice(0, 2);
-  const ids = [m, w, ...rest];
+  // zwei Quellen aus den Wellen unterhalb von Infrarot und zwei aus Infrarot bis UV: Auch innerhalb einer Gruppe muss man ordnen
+  const ids = [...mische(next, GRUPPE_M).slice(0, 2), ...mische(next, GRUPPE_W).slice(0, 2)];
   const k = KRITERIUM_LISTE[(seed - 1) % KRITERIUM_LISTE.length] as Kriterium;
   return {
     art: "ordnen",
@@ -316,7 +319,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
       if (answer === KEINER)
         return task.daten["quelle"] === "eiswuerfel"
           ? "Auch ein kalter Körper strahlt: Jeder Körper gibt Wärmestrahlung ab. Vergleiche den Bereich der Quelle mit den Bereichen der vier Sensoren."
-          : `Einer der vier Sensoren erfasst den Bereich „${band}“. Vergleiche den Bereich der Quelle „${quelle}“ mit den Bereichen der Sensoren.`;
+          : `Du glaubst, dass die Quelle „${quelle}“ in keinem der Bereiche der Sensoren liegt. Prüfe das: Vergleiche den Bereich der Quelle mit den Bereichen der vier Sensoren in der Tabelle der Seite.`;
       const s = SENSOREN.find((x) => x.id === answer);
       if (s === undefined) return "Wähle einen Sensor oder „keiner der vier“.";
       if (answer === "waermebild")
@@ -330,7 +333,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
         return "Das ist der Abstand von einem Berg zu einem Tal, nur eine halbe Welle. Die Wellenlänge misst du von einem Berg zum nächsten Berg.";
       if (typeof answer === "number" && nahAn(answer, rund(num(task, "l") * num(task, "n"), 3)))
         return "Das ist die Länge des ganzen Bildes, es zeigt mehrere Wellen hintereinander. Die Wellenlänge ist nur das Stück von einem Berg zum nächsten.";
-      return "Lies am Lineal die Stellen von zwei Bergen ab, die nebeneinander liegen (markiert mit Punkten). Der Abstand der beiden Stellen ist die Wellenlänge, in cm.";
+      return "Lies am Lineal die Stellen von zwei Bergen ab, die nebeneinander liegen. Berge sind die höchsten Stellen der Welle, Täler die tiefsten, beide sind mit Punkten markiert. Der Abstand der beiden Berge ist die Wellenlänge, in cm.";
     }
     case "faktor": {
       const k = num(task, "k");
@@ -345,7 +348,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
     case "energie": {
       const k = num(task, "k");
       if (typeof answer === "number" && answer < 1)
-        return "Du hast es andersherum gerechnet. Kürzere Wellen tragen mehr Energie je Teilchen, nicht weniger. Strahlung A liegt oben auf der Leiste.";
+        return "Du hast es andersherum gerechnet. Kürzere Wellen tragen mehr Energie je Teilchen, nicht weniger. Gefragt ist die Strahlung mit der kürzeren Welle.";
       if (nahAn(answer, k))
         return "Du hast die Striche gezählt und die Zahl genommen. Jeder Strich ist ein Faktor 10 in der Wellenlänge, und die Energie je Teilchen ändert sich umgekehrt zur Wellenlänge.";
       if (nahAn(answer, 10 ** (k + 1)))
@@ -357,7 +360,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
         return "Das ist die Reihenfolge nach dem Gefühl, wie stark eine Quelle wirkt. Die Leiste ordnet nach der Wellenlänge, und die Energie je Teilchen hängt von ihr ab.";
       if (Array.isArray(answer) && nahAn(answer, [...(task.richtig as string[])].reverse()))
         return "Die Reihenfolge ist genau umgekehrt. Prüfe noch einmal, was bei dieser Aufgabe zuerst kommt, und wo kurze Wellen auf der Leiste stehen.";
-      return "Prüfe die Reihenfolge: Suche die Bereiche der Quellen auf der Leiste und lies ab, wie lang die Wellen dort sind.";
+      return "Prüfe die Reihenfolge: Suche die Quellen in der Tabelle oder auf der Leiste der Seite und lies ab, wie lang ihre Wellen sind. Kurze Wellen stehen auf der Leiste oben, und mit der Wellenlänge ändert sich auch die Energie je Teilchen.";
     }
   }
 }
@@ -368,10 +371,10 @@ export function angaben(task: Task): string {
     case "sensor":
       return `Auf der Leiste ist die Quelle „${task.marken[0]?.name}“ im Bereich „${task.daten["band"]}“ markiert. Zur Wahl stehen: ${task.optionen.map((o) => o.name).join(", ")}.`;
     case "messen":
-      return `Ein Wellenbild mit ${task.daten["n"]} Wellen steht über einem Lineal in cm. Der erste Berg liegt bei ${zahl(num(task, "start"), 1)} cm, der zweite bei ${zahl(num(task, "start") + num(task, "l"), 1)} cm.`;
+      return `Ein Wellenbild mit ${task.daten["n"]} Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei ${zahl(num(task, "start"), 1)} cm, das erste Tal bei ${zahl(num(task, "start") + num(task, "l") / 2, 2)} cm.`;
     case "faktor":
     case "energie":
-      return `Auf der Leiste liegt Strahlung A bei ${laenge(10 ** num(task, "kurz"))} und Strahlung B bei ${laenge(10 ** num(task, "lang"))}.`;
+      return `Auf der Leiste liegt ${task.marken[0]?.name} bei ${laenge(task.marken[0]?.lambda ?? 1)} und ${task.marken[1]?.name} bei ${laenge(task.marken[1]?.lambda ?? 1)}.`;
     default:
       return `${task.daten["text"]} Zur Wahl stehen: ${task.optionen.map((o) => o.name).join(", ")}.`;
   }
@@ -421,11 +424,11 @@ const ABOUT: Record<Art, string> = {
   sensor:
     "Auf der Leiste steht eine Quelle im Bereich ihrer Strahlung. Das Kind wählt den Sensor (Handykamera, Wärmebildkamera, UV-Karte, Röntgenfilm oder keiner), der diese Strahlung sichtbar macht.",
   messen:
-    "Ein Wellenbild über einem Lineal in cm, die Berge sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an.",
+    "Ein Wellenbild über einem Lineal in cm, Berge und Täler sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an.",
   faktor:
-    "Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen. Das Kind gibt an, wievielmal länger die Welle von B ist als die von A.",
+    "Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal länger die längere Welle ist als die kürzere.",
   energie:
-    "Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen. Das Kind gibt an, wievielmal mehr Energie je Teilchen die kürzere Strahlung A hat als B.",
+    "Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal mehr Energie je Teilchen die Strahlung mit der kürzeren Welle hat als die mit der längeren.",
   ordnen:
     "Vier Quellen zum Ordnen nach Wellenlänge oder Energie je Teilchen. Das Kind tippt sie in der Reihenfolge an.",
 };

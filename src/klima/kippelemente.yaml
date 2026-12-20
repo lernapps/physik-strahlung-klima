@@ -85,16 +85,16 @@ blocks:
         id: spanne-groenland
         text: Für das Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
         options:
-          - text: Die Schwelle ist nur ungefähr bekannt, sie liegt wahrscheinlich irgendwo in dieser Spanne.
-            correct: true
-            info: Die Spanne zeigt die Unsicherheit. Die 1,5 K sind die beste Schätzung, nicht ein genauer Wert.
           - text: Genau bei 1,5 K Erwärmung kippt der Eisschild sofort und vollständig.
             correct: false
             info: Eine Schätzung ist kein genauer Wert, und das Kippen dauert beim Eisschild Jahrtausende.
           - text: Unter 0,8 K Erwärmung ist jedes Risiko für den Eisschild sicher ausgeschlossen.
             correct: false
             info: Auch eine Untergrenze ist eine Schätzung. Die Forschung hält ein Kippen auch dort nicht für ausgeschlossen.
-          - text: Der Eisschild kippt irgendwann in den nächsten 0,8 bis 3 Jahren.
+          - text: Die Schwelle ist nur ungefähr bekannt, sie liegt wohl in dieser Spanne.
+            correct: true
+            info: Die Spanne zeigt die Unsicherheit. Die 1,5 K sind die beste Schätzung, nicht ein genauer Wert.
+          - text: Der Eisschild kippt irgendwann innerhalb der nächsten 0,8 bis 3 Jahre.
             correct: false
             info: Die Zahlen sind Erwärmung in K, keine Jahre.
         explanation: Eine Spanne sagt, wie unsicher eine Schätzung ist. Unsicherheit heißt nicht, dass es harmlos ist.
@@ -115,18 +115,18 @@ blocks:
         id: kippen-aussagen
         text: Welche Aussagen zu Kippelementen stimmen?
         options:
-          - text: Ab einer Schwelle verstärkt sich die Änderung von selbst.
-            correct: true
-            info: Das ist die Rückkopplung. Sie macht aus einer kleinen Änderung eine große.
-          - text: Nach dem Kippen reicht es meist nicht, die Erwärmung auf den alten Wert zu senken.
-            correct: true
-            info: Der Weg zurück liegt woanders als der Weg hin, wie bei der Kugel.
           - text: Kippelemente reagieren immer ganz langsam und gleichmäßig auf die Erwärmung.
             correct: false
             info: Nahe der Schwelle kann eine kleine Änderung eine große Folge haben.
           - text: Wo die Schwellen liegen, ist genau berechnet.
             correct: false
             info: Es sind Schätzungen mit Spannen von oft mehreren Kelvin.
+          - text: Ab einer Schwelle verstärkt sich die Änderung von selbst.
+            correct: true
+            info: Das ist die Rückkopplung. Sie macht aus einer kleinen Änderung eine große.
+          - text: Nach dem Kippen reicht es meist nicht, die Erwärmung auf den alten Wert zu senken.
+            correct: true
+            info: Der Weg zurück liegt woanders als der Weg hin, wie bei der Kugel.
         explanation: Kippelemente sind unsicher und können sich selbst verstärken. Darum vermeidet man, sich den Schwellen zu nähern.
       - type: ordering
         id: kette-groenland

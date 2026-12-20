@@ -35,6 +35,8 @@ const props = defineProps<{
   marken?: { name: string; lambda: number }[];
   /** Marken ohne Zahl: man liest sie an der Skala ab. */
   ohneWert?: boolean;
+  /** Nur der Strich „1 m“ trägt eine Beschriftung (in Aufgaben, die die Skala lesen lassen). */
+  wenigBeschriftung?: boolean;
   /** Das Wellenbild mit Lineal der Ansicht „welle“: Wellenlänge und Lage des ersten Bergs in cm, Zahl der Wellen. */
   welle?: { laenge: number; start: number; zahl: number };
 }>();
@@ -75,7 +77,7 @@ const PRO = 25;
 const H = OBEN * 2 + (LOG_MAX - LOG_MIN) * PRO;
 const y = (lambda: number): number => OBEN + lage(lambda) * (LOG_MAX - LOG_MIN) * PRO;
 const potenzen = Array.from({ length: LOG_MAX - LOG_MIN + 1 }, (_, i) => LOG_MIN + i);
-const beschriftet: Record<number, string> = {
+const alleBeschriftet: Record<number, string> = {
   [-12]: "1 pm",
   [-9]: "1 nm",
   [-6]: "1 µm",
@@ -83,6 +85,7 @@ const beschriftet: Record<number, string> = {
   0: "1 m",
   3: "1 km",
 };
+const beschriftet = computed<Record<number, string>>(() => (props.wenigBeschriftung ? { 0: "1 m" } : alleBeschriftet));
 const LANE = [166, 173, 180];
 const sensorKlammern = computed(() =>
   aktiv.value.map((s, i) => ({ s, x: LANE[i % LANE.length] as number, y0: y(s.von), y1: y(s.bis) })),
@@ -150,7 +153,8 @@ const lineal = computed(() => {
   // der erste Berg steht bei `start` cm: die Sinuskurve hat ihren Gipfel eine Viertelperiode nach der Phase
   const phase = LX + w.start * CM - (w.laenge * CM) / 4;
   const berge = Array.from({ length: w.zahl }, (_, i) => LX + (w.start + i * w.laenge) * CM);
-  return { w, breite, phase, berge };
+  const taeler = berge.map((x) => x + (w.laenge * CM) / 2);
+  return { w, breite, phase, berge, taeler };
 });
 const teilstriche = Array.from({ length: 33 }, (_, i) => i * 0.5);
 
@@ -192,9 +196,7 @@ const beschreibung = computed(() => {
               <span aria-hidden="true">{{ aktiv.length === 0 ? "◆" : istErfasst(m.lambda) ? "●" : "○" }}</span>
               {{ m.name }}{{ markeText(m.lambda) }}
             </span>
-            <span v-for="s in z.sensoren" :key="s.id" class="sensor"
-              ><span aria-hidden="true">▤</span> {{ s.name }}</span
-            >
+            <span v-for="s in z.sensoren" :key="s.id" class="sensor">Sensor: {{ s.name }}</span>
           </span>
         </li>
       </ol>
@@ -246,7 +248,7 @@ const beschreibung = computed(() => {
         </template>
         <template v-else>
           <polyline :points="`${(l as { x: number }).x},${l.ziel} 192,${l.y} 197,${l.y}`" class="leit gestrichelt" />
-          <text x="200" :y="l.y + 4" class="text">▤ {{ l.name }}</text>
+          <text x="200" :y="l.y + 4" class="text">{{ l.name }}</text>
         </template>
       </g>
       <g v-if="energie">
@@ -258,7 +260,8 @@ const beschreibung = computed(() => {
     <!-- Wellenbild mit Lineal -->
     <svg v-else class="lineal" viewBox="0 0 340 130" role="img" :aria-label="beschreibung">
       <path :d="wellenPfad(lineal.w.laenge * CM, LX, LX + lineal.breite, 46, 28, lineal.phase)" class="welle" />
-      <circle v-for="(x, i) in lineal.berge" :key="i" :cx="x" cy="18" r="3.5" class="punkt" />
+      <circle v-for="(x, i) in lineal.berge" :key="`b${i}`" :cx="x" cy="18" r="3.5" class="punkt" />
+      <circle v-for="(x, i) in lineal.taeler" :key="`t${i}`" :cx="x" cy="74" r="3.5" class="punkt" />
       <line x1="12" y1="84" :x2="12 + 16 * CM" y2="84" class="achse" />
       <g v-for="t in teilstriche" :key="t">
         <line :x1="LX + t * CM" y1="84" :x2="LX + t * CM" :y2="t % 1 === 0 ? 100 : 94" class="strich" />

@@ -53,7 +53,13 @@ Regeln für jede neue Übung: keine Zahl der Zeichnung im Aufgabentext; Rückmel
 
 ## Figures
 
-Alle Zeichnungen sind Komponenten oder eigene SVG, ohne eigene Farben (nur die Variablen der Laufzeit), Unterscheidung durch Form, Strichart, Muster und Beschriftung. Die Leiste steht aufrecht, kurze Wellen oben, Zehnerstriche beschriftet mit 1 pm, 1 nm, 1 µm, 1 mm, 1 m, 1 km. Das Wellenbild ist nicht maßstäblich (sagt die Seite). Schrift 12 px im viewBox. Jede Komponente hat einen `nojs`-Text und `describe`.
+Alle Zeichnungen sind Komponenten oder eigene SVG, ohne eigene Farben (nur die Variablen der Laufzeit), Unterscheidung durch Form, Strichart, Muster und Beschriftung. Die Leiste steht aufrecht, kurze Wellen oben, Zehnerstriche beschriftet mit 1 pm, 1 nm, 1 µm, 1 mm, 1 m, 1 km. Das Wellenbild ist nicht maßstäblich (sagt die Seite). Schrift 14 px im viewBox (bei 360 px etwa 11,5 px). Jede Komponente hat einen `nojs`-Text und `describe`.
+
+Anzeige-Komponenten (alle in `src/components/`, Rechnung in `Strahlung.ts`):
+- `Spektrum`: `art` `baender` (Bereiche als Liste, ◆ Quelle, ● erfasst, ○ nicht erfasst, Sensoren zuschaltbar), `skala` (1 pm bis 1 km, Zehnerstriche, Marken, Regler mit Wellenbild, Pfeil Energie nur mit `energie`), `welle` (Wellenbild mit Lineal in cm). Geräte und Sensoren: Ids aus `GERAETE` und `SENSOREN`.
+- `Waermestrahler`: Regler und Knöpfe für Körper, zwei logarithmische Zeiger-Skalen (Leistung je m², stärkste Wellenlänge).
+- `Strahlungsbilanz`: `luft` aus oder an, Regler Albedo und CO₂ (in Verdopplungen), Pfeile mit Dicke und Zahl, Thermometer; nach einer Änderung läuft die Temperatur in Echtzeit ins Gleichgewicht (Runde 2 s, 6 Runden).
+- `Kipplandschaft`: Kugel in zwei Mulden, Regler 0 bis 10; die linke Mulde verschwindet bei etwa 8, die rechte bei etwa 2; eine Modellzeiteinheit dauert 0,5 s.
 
 ## Sources
 
@@ -70,4 +76,7 @@ BfS, Mobilfunk: „Wirkungen“, „Vorsorge“, „SAR-Werte von Handys“ (bfs
 ## Rules learned from mistakes
 
 - Aus `physik-bewegung-kraft` (.vibe/laientest.md): Zahlen der Zeichnung nicht in den Aufgabentext; Rückmeldung nennt nie das Ergebnis; Optionen gleich lang und die richtige nicht immer an derselben Stelle; Digitalanzeige nur, wenn das Ablesen nicht der Zweck ist; Zeitmarken und Beschriftungen bei 360 px prüfen.
+- Ein boolescher Prop einer Komponente ist ohne Angabe `false` (Vue). Darum heißen „aus“-Schalter `ohneWerte`, `ohneWert`: Der Standard zeigt die Zahlen. (Fehler beim Bau: `zeigeWerte !== false` zeigte nie etwas.)
+- Eine Zeichnung mit Beschriftungen prüft man bei 360 px für 10 Aufgaben je Komponente, nicht nur für die erste (Überlappung von „vorher“ und „nachher“, abgeschnittene Namen).
+- Ein Wert im YAML einer Tabelle mit Komma (`0,01`) steht in Anführungszeichen, sonst teilt YAML die Zelle.
 - `git commit` in dieser Umgebung braucht `-c commit.gpgsign=false` (GPG nicht verfügbar).

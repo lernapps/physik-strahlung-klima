@@ -108,7 +108,7 @@ test("faktor und energie: die Marken liegen auf unbeschrifteten Strichen, der Fa
     for (const seed of seeds) {
       const t = gen(art, seed);
       const [a, b] = t.marken;
-      expect(Math.log10(b!.lambda / a!.lambda)).toBeCloseTo(Math.log10(t.richtig as number), 8);
+      expect(Math.abs(Math.log10(b!.lambda / a!.lambda))).toBeCloseTo(Math.log10(t.richtig as number), 8);
       expect(t.richtig).toBeGreaterThanOrEqual(100);
       for (const marke of t.marken) {
         const d = Math.round(Math.log10(marke.lambda));

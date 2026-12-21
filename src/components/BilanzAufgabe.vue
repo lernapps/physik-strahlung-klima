@@ -155,7 +155,7 @@ const plaetze = computed(() => {
             ? "Deine Antwort in W/m² (mit Vorzeichen)"
             : "Deine Antwort in W/m²"
       }}</span>
-      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="checked" @input="eingabe" />
+      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="richtig" @input="eingabe" />
     </label>
 
     <Strahlungsbilanz

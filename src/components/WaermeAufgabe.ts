@@ -75,7 +75,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
     return "Mit dem Quadrat wächst eine Fläche, wenn man die Länge ändert. Hier gilt eine andere Regel. Prüfe sie am Regler der Seite, mit der Temperatur in K.";
   if (answer === task.f ** 3)
     return "Das ist noch nicht die Regel. Prüfe am Regler der Seite, um wie viel die Leistung wächst, wenn du die Temperatur in K verdoppelst, und übertrage es.";
-  return "Lies an der Skala die Temperatur in K vorher und nachher ab. Wie oft passt die alte in die neue? Dann gilt die Regel der Seite für die Leistung.";
+  return "Lies an der Skala die Temperatur in K vorher und nachher ab. Wie oft passt die alte in die neue? Dann nimm dieses Verhältnis so oft mit sich selbst mal, wie die Regel im Abschnitt „Strahlung und Temperatur“ sagt.";
 }
 
 export function angaben(task: Task): string {
@@ -83,7 +83,7 @@ export function angaben(task: Task): string {
 }
 
 export const show = (answer: Answer, _task?: Task, _props?: Props, _lang?: string): string =>
-  `${zahl(answer, 0)}-mal so viel`;
+  `${zahl(answer, 2)}-mal so viel`;
 
 export function describe(task: Task, props: Props, _lang: string): { task: string; solution: string } {
   return { task: `${props.frage} ${angaben(task)}`, solution: show(task.richtig) };

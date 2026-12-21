@@ -25,6 +25,11 @@ const gruppe = useId();
 const gewaehlt = ref<(Mulde | undefined)[]>([undefined, undefined, undefined]);
 const vollstaendig = (g: (Mulde | undefined)[]): Mulde[] | undefined =>
   g.every((m) => m !== undefined) ? (g as Mulde[]) : undefined;
+/** Gesperrt nur nach einer richtigen Antwort: Nach einer falschen ändert man die Wahl und prüft noch einmal. */
+const geloest = computed(() => {
+  const a = vollstaendig(gewaehlt.value);
+  return props.checked && a !== undefined && check(task.value, a);
+});
 const anzeige = ref<number>(task.value.verlauf[0] as number);
 const zeigeLandschaft = ref(false);
 let timer: ReturnType<typeof setTimeout>[] = [];
@@ -107,7 +112,7 @@ const marken = computed(() => task.value.verlauf.map((v, i) => ({ v, n: i + 1, y
           :name="`${gruppe}-${n}`"
           :value="m"
           :checked="gewaehlt[n - 1] === m"
-          :disabled="checked"
+          :disabled="geloest"
           @change="waehle(n - 1, m)"
         />
         <span>{{ m === "links" ? "Zustand A (links)" : "Zustand B (rechts)" }}</span>

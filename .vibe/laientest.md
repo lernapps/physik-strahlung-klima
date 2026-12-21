@@ -194,3 +194,45 @@ Bleibt, mit Begründung:
 
 Messung 360 px: je Übung Nummern 1 bis 5, Seite mit eingeschalteter Handykamera bei 360 und 1280 px: kein
 waagerechtes Scrollen (scrollWidth = Breite), nichts überlappt.
+
+## Kapitel 2, erste Seite `klima/waermestrahlung`, und Fachprüfung aller Klima-Seiten
+
+Der Laie las beim ersten Abruf versehentlich versteckte Inhalte des Abschnitts „Übung“ (Rückmeldungen, Daten); seine
+Zahlen „ohne Seite“ für die Auswahlfragen zählen darum nur schwach. Ohne die Seite: Kelvin-Ordnen 0 von 5,
+Leistung 0 von 5; „heiss-und-kalt“ und „koerper-wellenlaenge“ gelöst (Alltag: Glut erst rot, dann weiß; Liste schon
+nach K geordnet).
+
+| Fund | Maßnahme |
+|---|---|
+| Laie: Nach einer falschen Antwort waren Eingabe und Auswahl gesperrt (alle Übungskomponenten), neu versuchen ging nicht. | Gesperrt wird nur nach einer richtigen Antwort, in `SpektrumAufgabe`, `BilanzAufgabe`, `WaermeAufgabe`, `KippAufgabe`. |
+| Laie und Fach: „heiss-und-kalt“ und „koerper-wellenlaenge“ ohne Seite lösbar. | Neu: Sterne Beteigeuze (rötlich) und Rigel (bläulich) mit der Fehlvorstellung „Rot ist warm“; Körper nach der Wellenlänge der stärksten Strahlung (500 nm bis 10 µm, gemischte Einheiten) nach Temperatur ordnen. |
+| Laie: Für die Faktoren 1,5 und 2,5 fehlte die Regel, die Seite nannte nur 16 und 81; „5“ falsch, Lösung zeigte „5-mal“. | Regel im Text („viermal mit sich selbst mal“), Frage „auf zwei Stellen nach dem Komma“, Lösung mit zwei Stellen; Rückmeldung nennt den Abschnitt „Strahlung und Temperatur“. |
+| Laie: Marken bei 150 K und 250 K zwischen den Strichen. | Striche alle 50 K, längere alle 100 K. |
+| Laie: „logarithmisch“ unerklärt; „der Wärmestrahler unten ist so eine Platte“, aber keine Platte zu sehen. | „wächst in Zehnerschritten“; „zeigt so eine Platte als zwei Skalen“. |
+| Fach: Herdplatte „glüht dunkelrot“, der Knopf zeigt 570 K (glüht nicht). | „bei über 500 °C glüht die Platte dunkelrot“. |
+| Fach: „Ordne nach der Wärmestrahlung“ nur bei gleicher Größe eindeutig. | „Alle drei sind gleich große, ideale Strahler.“ |
+| Fach: „Nur die FCKW gehören zu beidem“ (Lachgas, Halone auch). | „Vor allem die FCKW …“. |
+| Fach: Meereis ohne Schwelle gilt nur für das arktische Sommer-Meereis. | „arktische Sommer-Meereis“. |
+| Fach: Spanne Grönland, Option „unter 0,8 K ungefähr ausgeschlossen“ vertretbar; Option „Jahre“ ein Strohmann. | Neue falsche Optionen: „unter 0,8 K sicher ausgeschlossen, über 3 K wohl sicher“ und „Spanne so groß, dass man sie nicht beachten muss“. |
+| Fach: −19 °C und −18 °C uneinheitlich. | „etwa −18 °C (im Modell −19 °C)“. |
+| Fach: „kette-co2“ steht im Text (Wiederholen). | Neu: Was geschieht nach einem Sprung von 280 auf 560 ppm mit dem Pfeil „ins All“? Er wird erst kleiner und wächst dann wieder auf den alten Wert (Gleichgewicht). |
+| Fach: Zuordnung Kippelemente an Stichwörtern lösbar; bei 360 px schnitt die Auswahl lange rechte Seiten ab. | Rechte Seiten kurz (höchstens 34 Zeichen); die vollen Sätze stehen in der Erklärung. |
+
+Bleibt, mit Begründung:
+
+- **Laufzeit:** Ordnen, wenn die Startreihenfolge schon die richtige ist, meldet „Bringe zuerst die Einträge in die
+  richtige Reihenfolge“ (Laie verwirrt). Die Mischung macht die Laufzeit des Explainers, nicht die App; gemeldet an den
+  Orchestrator.
+- **Ketten ordnen** (`ausgleich-schritte`, `kette-permafrost`) und **Zuordnung Kippelemente:** Erklär-Bausteine, mit
+  Sprachlogik teilweise lösbar (wie Runde 1); Grönland und Westantarktis trennt nur die Seite.
+- **`spanne-sensitivitaet`:** Die richtige Option ist die vorsichtige; die Aufgabe prüft das Lesen einer Spanne, das
+  der Baustein verlangt.
+- **`albedo-temperatur`:** Ablesen am Regler; der naive Löser „1 K je Hundertstel“ liegt auf allen Nummern um mehr als
+  die Toleranz daneben.
+- **Wärmestrahler-Aufgabe:** 45 ablesbare Paare, nicht 67 (Skala in 50-K-Schritten).
+- **Kelvin-Vergleich:** braucht nur die Umrechnung in K; dass mehr Temperatur mehr Strahlung heißt, ist Alltag. Der
+  Baustein verlangt genau den Vergleich mit K.
+
+Anteil über Wiederholen (Fachprüfung, vor der Überarbeitung): waermestrahlung 40 %, strahlungshaushalt 83 %,
+treibhauseffekt 40 %, kippelemente 40 %. Danach: waermestrahlung 4 von 5 (Sterne, Ordnen nach Wellenlänge, Kelvin,
+Leistung), treibhauseffekt 3 von 5 (Pfeil „ins All“, Spanne, CO₂).

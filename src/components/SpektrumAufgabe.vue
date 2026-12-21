@@ -4,7 +4,8 @@
 // Rückmeldung und „Neue Aufgabe“ kommen vom Explainer.
 import { computed, ref, useId, watch } from "vue";
 import Spektrum from "./Spektrum.vue";
-import { frageText, generate, liesZahl } from "./SpektrumAufgabe.ts";
+import { check, frageText, generate, liesZahl } from "./SpektrumAufgabe.ts";
+import type { Answer } from "./SpektrumAufgabe.ts";
 
 const props = defineProps<{
   /** sensor: Sensor wählen; quelle: Strahlung zum Sensor finden; messen: Wellenlänge am Lineal; faktor: wievielmal länger; energie: wievielmal mehr Energie; ordnen: Quellen sortieren. */
@@ -24,31 +25,39 @@ const gruppe = useId();
 const text = ref("");
 const gewaehlt = ref<string[]>([]);
 const option = ref<string | undefined>(undefined);
+/** Die zuletzt gesendete Antwort. Gesperrt wird nur nach einer richtigen: Nach einer falschen ändert man sie. */
+const aktuell = ref<Answer | undefined>(undefined);
+const geloest = computed(() => props.checked && aktuell.value !== undefined && check(task.value, aktuell.value));
+function sende(a: Answer | undefined): void {
+  aktuell.value = a;
+  emit("answer", a);
+}
 watch(
   () => props.seed,
   () => {
     text.value = "";
     gewaehlt.value = [];
     option.value = undefined;
+    aktuell.value = undefined;
   },
 );
 
 function eingabe(e: Event): void {
   text.value = (e.target as HTMLInputElement).value;
-  emit("answer", liesZahl(text.value));
+  sende(liesZahl(text.value));
 }
 function waehle(id: string): void {
   option.value = id;
-  emit("answer", id);
+  sende(id);
 }
 function antippen(id: string): void {
-  if (gewaehlt.value.includes(id) || props.checked) return;
+  if (gewaehlt.value.includes(id) || geloest.value) return;
   gewaehlt.value = [...gewaehlt.value, id];
-  emit("answer", gewaehlt.value.length === task.value.optionen.length ? gewaehlt.value : undefined);
+  sende(gewaehlt.value.length === task.value.optionen.length ? gewaehlt.value : undefined);
 }
 function zuruecksetzen(): void {
   gewaehlt.value = [];
-  emit("answer", undefined);
+  sende(undefined);
 }
 const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
 </script>
@@ -92,7 +101,7 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
           :name="gruppe"
           :value="o.id"
           :checked="option === o.id"
-          :disabled="checked"
+          :disabled="geloest"
           @change="waehle(o.id)"
         />
         <span>{{ o.name }}</span>
@@ -101,7 +110,7 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
 
     <label v-else-if="art !== 'ordnen'" class="zahl">
       <span>Deine Antwort ({{ einheit }})</span>
-      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="checked" @input="eingabe" />
+      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="geloest" @input="eingabe" />
     </label>
 
     <div v-else class="ordnen">
@@ -115,13 +124,13 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
           :key="o.id"
           type="button"
           class="knopf"
-          :disabled="gewaehlt.includes(o.id) || checked"
+          :disabled="gewaehlt.includes(o.id) || geloest"
           @click="antippen(o.id)"
         >
           {{ o.name }}
         </button>
       </div>
-      <button type="button" class="knopf zurueck" :disabled="gewaehlt.length === 0 || checked" @click="zuruecksetzen">
+      <button type="button" class="knopf zurueck" :disabled="gewaehlt.length === 0 || geloest" @click="zuruecksetzen">
         Neu ordnen
       </button>
     </div>

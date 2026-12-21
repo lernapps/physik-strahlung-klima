@@ -13,8 +13,8 @@ blocks:
           Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der ersten Seite und die Temperatur in °C.
 
           Stell dir vor, du schaltest eine Herdplatte ein. Erst spürst du darüber nur Wärme. Nach einer Weile, bei über 500 °C, glüht die Platte dunkelrot. Sie hat schon vorher gestrahlt, nur
-          unsichtbar. Der **Wärmestrahler** unten ist so eine
-          Platte, deren Temperatur du einstellst.
+          unsichtbar. Der **Wärmestrahler** unten zeigt
+          so eine Platte als zwei Skalen; ihre Temperatur stellst du ein.
 
           Für den Vergleich brauchst du die Temperatur in **Kelvin** (K): **K = °C + 273**. Ein Eiswürfel (0 °C) hat
           273 K, ein Mensch (37 °C) 310 K. Der Regler und die Knöpfe stellen die Temperatur des Strahlers ein. Die obere Skala
@@ -40,10 +40,12 @@ blocks:
       - type: text
         text: |
           **Jeder Körper gibt Wärmestrahlung ab**, auch ein Eiswürfel. Nur bei 0 K, dem kältesten möglichen Wert
-          (−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, und zwar viel schneller
-          als die Temperatur wächst: Wird die Temperatur in K doppelt so hoch, strahlt der Körper 16-mal so viel,
-          bei dreifacher Temperatur 81-mal so viel. Außerdem rückt die stärkste Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler, der alles abgibt, was er kann.
-          Der Mensch strahlt am stärksten im Wärme-Infrarot, dem äußeren Teil des Infrarots, den die Wärmebildkamera zeigt. Die Sonne strahlt am stärksten im sichtbaren Bereich.
+          (−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, viel schneller als die
+          Temperatur wächst. Die Regel: Nimm das Verhältnis der Temperaturen in K viermal mit sich selbst mal.
+          Doppelte Temperatur: 2 · 2 · 2 · 2 = 16-mal so viel, dreifache: 81-mal so viel. Außerdem rückt die stärkste
+          Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler, der so viel abgibt, wie bei
+          seiner Temperatur möglich ist. Der Mensch strahlt am stärksten im Wärme-Infrarot, die Sonne im sichtbaren
+          Bereich.
 
           Ein Körper nimmt auch Strahlung auf, die seine Umgebung abgibt. Strahlt er mehr ab, als er aufnimmt, kühlt er
           ab. Nur der Unterschied bestimmt, ob er wärmer oder kälter wird.
@@ -121,7 +123,7 @@ blocks:
         component: WaermeAufgabe
         props:
           art: vorhersage
-          frage: Zusatz für Schnelle. Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab?
+          frage: Zusatz für Schnelle. Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab? Auf zwei Stellen nach dem Komma.
         examples:
           accepted:
             - { answer: 16, seed: 1 }

@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -117,8 +117,9 @@ Gepäckkontrolle: Lehrbuchwissen, Wellenlängen gerundet).
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Ja, weiter zum Plan. Zusatztest (keine konstante Antwort, nicht die größte Zahl über 30 %): ja; Aufgaben mit 2 Antworten möglichst vermeiden, sonst Begründung im Bericht. albedo-vorhersage als Zahl nur, wenn die Seite die Rechnung vorher zeigt. UV-Prüflampe und Gepäck-Röntgen: Fachprüfung bestätigt mit Quelle, sonst nur Band (Orchestrator)
 
 ### Answers
 
@@ -135,24 +136,35 @@ Gepäckkontrolle: Lehrbuchwissen, Wellenlängen gerundet).
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+- Muster des Leitfadens bleiben (Sensor wählen, Messen, Faktor, Ordnen, Bilanz lesen, Vorhersage, Kugel). Geändert
+  wird nur, was der naive Löser als zu leicht zeigt; jede Falle lehrt die Seite vorher (Nachtrag Orchestrator).
+- Einführung mit Geschichte beim ersten Einsatz, im Abschnitt `einstieg` vor dem Bedienen: `Spektrum` Bänder
+  (`sensoren`: Abend im Wohnzimmer, die Fernbedienung geht nicht, das Handy zeigt das Lämpchen), `Spektrum` Skala und
+  Wellenbild (`wellenlaenge`: Wellen am Seil/Badesee, eine Leiste wie ein Lineal mit Zehnersprüngen), `Waermestrahler`
+  (`waermestrahlung`: Herdplatte wird heiß, erst warm, dann rot), `Strahlungsbilanz` (`strahlungshaushalt`: Konto mit
+  Einnahmen und Ausgaben, Sonne zahlt ein, Erde gibt aus), `Kipplandschaft` (`kippelemente`: Kugel in einer
+  Schüssel, die man schräg hält). Danach: was man sieht, was man bedient.
+- Kugel-Aufgabe: neue Form der Antwort (Zustand nach jeder Stellung, drei Mal A oder B); Skizze in
+  `.vibe/sketches/runde-2.md`. Die Seite zeigt den Weg vorher (Stellung für Stellung prüfen).
+- Albedo-Vorhersage: Zahleneingabe wie bei `verdopplung`; die Seite zeigt die Rechnung vorher als Beispiel.
+- Flächen vergleichen: drei Antworten statt zwei. Einheiten: Datei `src/data/einheitpaare.yaml`.
+- Prüfen: je Generator mehrere naive Löser (`naive` im Logikmodul, `test/naiv/` für generated), jeder ≥70 % falsch,
+  keine konstante Antwort über 30 %; 360 px mit 5 Seeds je geänderter Komponente; fremder Laientest nach der ersten
+  überarbeiteten Seite jedes Kapitels; Fachprüfung (UV-Prüflampe, Gepäck-Röntgen mit Quelle, sonst nur Band).
+- Voraussetzungen unverändert (Recap-Seiten aus Runde 1).
 
 ## Code
 
@@ -173,7 +185,16 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Gemeinsam: Test-Helfer für mehrere naive Strategien je Generator (je ≥70 % falsch, keine konstante Antwort über 30 %) für Komponenten und generated-Blöcke; alter Stand im localStorage bricht keine Seite. Kein Sub-Agent (gemeinsame Dateien).
+- [ ] Musterseite spektrum/sensoren: Geschichte für die Spektrum-Leiste (Bänder), Sensor-Pool mit fünf Antworten je ≤25 %, neue Quellen auf der Leiste, nichts Ungenutztes. Kein Sub-Agent.
+- [ ] spektrum/wellenlaenge: Geschichte für Skala und Wellenbild, einheit-umrechnen in beide Richtungen, messen mit ≥67 Aufgaben. Kein Sub-Agent.
+- [ ] spektrum/spektrum und mobilfunk-roentgen: energie-faktor mit B kürzer oder länger, sar-prozent mit ≥67 Werten, nichts Ungenutztes. Kein Sub-Agent.
+- [ ] klima/waermestrahlung: Geschichte für den Wärmestrahler, kelvin-vergleich ausgeglichen mit ≥67 Paaren, WaermeAufgabe mit mehr Fällen. Kein Sub-Agent.
+- [ ] klima/strahlungshaushalt: Geschichte für die Strahlungsbilanz, bilanz-lesen je ein Drittel, albedo-vorhersage als Zahl (Rechnung vorher auf der Seite), flaechen-vergleich mit drei Antworten, albedo-temperatur neu. Kein Sub-Agent.
+- [ ] klima/treibhauseffekt: co2-vorhersage mit allen Paaren der Skala, nichts Ungenutztes. Kein Sub-Agent.
+- [ ] klima/kippelemente: Geschichte für die Kipplandschaft, Kugel-Aufgabe mit Zustand nach jeder Stellung, erzeugte Verläufe. Kein Sub-Agent.
+- [ ] Recap-Seiten und alle Seiten: gleiche Bedienung und Begriffe je Komponente, Liste je Komponente im Inhaltsleitfaden. Kein Sub-Agent.
+<!-- tasks: slices (9 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether

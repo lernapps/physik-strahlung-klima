@@ -100,7 +100,7 @@ const marken = computed(() => task.value.verlauf.map((v, i) => ({ v, n: i + 1, y
       </g>
     </svg>
     <fieldset v-for="n in 3" :key="n" class="optionen">
-      <legend>Wo liegt die Kugel nach Stellung {{ n }}?</legend>
+      <legend>Nach Stellung {{ n }}</legend>
       <label v-for="m in ['links', 'rechts'] as const" :key="m" class="option">
         <input
           type="radio"
@@ -158,8 +158,9 @@ const marken = computed(() => task.value.verlauf.map((v, i) => ({ v, n: i + 1, y
   stroke-width: 2;
 }
 .optionen {
-  display: grid;
-  gap: 0.375rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem 1rem;
   border: 1px solid var(--page-border);
   border-radius: 0.5rem;
   padding: 0.5rem 0.75rem;

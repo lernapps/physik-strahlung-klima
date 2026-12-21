@@ -37,7 +37,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          **Natürlicher Treibhauseffekt:** Ohne Lufthülle hätte die Erde etwa −18 °C, mit ihr sind es rund 15 °C. Die
+          **Natürlicher Treibhauseffekt:** Ohne Lufthülle hätte die Erde etwa −18 °C (im Modell −19 °C), mit ihr sind es rund 15 °C. Die
           Lufthülle macht sie um etwa 33 K wärmer. Er macht Leben möglich.
 
           **Menschengemachter Treibhauseffekt:** Der Mensch bringt durch Kohle, Öl und Gas zusätzliches CO₂ in die Luft.
@@ -61,7 +61,7 @@ blocks:
             text: |
               Treibhausgase erzeugen keine Wärme, sie halten Wärmestrahlung zurück. Der Name kommt vom Gewächshaus. Dort
               hält das Glas aber vor allem warme Luft fest, die Vorgänge sind nicht dieselben. Das Ozonloch ist ein
-              anderes Problem: Es lässt mehr UV durch und erwärmt die Erde nicht. Nur die FCKW gehören zu beidem, denn
+              anderes Problem: Es lässt mehr UV durch und erwärmt die Erde nicht. Vor allem die FCKW gehören zu beidem, denn
               sie zerstören Ozon und sind auch Treibhausgase.
   - type: section
     id: uebung
@@ -86,14 +86,13 @@ blocks:
         explanation: Natürlicher und menschengemachter Treibhauseffekt wirken auf dieselbe Weise, nur ist der zweite zusätzlich.
       - type: ordering
         id: kette-co2
-        text: Ordne die Kette der Folgen, wenn der CO₂-Gehalt steigt.
+        text: Der CO₂-Gehalt springt von 280 auf 560 ppm. Ordne, was danach mit dem Pfeil „ins All“ und der Temperatur geschieht.
         items:
-          - "Der CO₂-Gehalt der Luft steigt."
-          - "Die Luft hält mehr Wärmestrahlung der Erde zurück."
-          - "Die Gegenstrahlung zum Boden wird größer."
-          - "Die Erdoberfläche wird wärmer."
-          - "Die Erde strahlt mehr ab, bis ein neues Gleichgewicht erreicht ist."
-        explanation: Mehr Treibhausgas heißt mehr Gegenstrahlung. Der Boden wird wärmer, bis er genug abstrahlt.
+          - "Der Pfeil „ins All“ wird kleiner, die Luft hält mehr zurück."
+          - "Die Erde gibt weniger ins All ab, als sie von der Sonne aufnimmt."
+          - "Der Boden wird wärmer und strahlt mehr ab."
+          - "Der Pfeil „ins All“ wächst, bis er wieder so groß ist wie vorher."
+        explanation: Im neuen Gleichgewicht geht wieder so viel ins All, wie die Erde aufnimmt, wie vor dem Sprung. Nur der Boden ist jetzt wärmer.
       - type: single-choice
         id: treibhaus-oder-ozon
         text: Welche Aussage passt zum Treibhauseffekt?

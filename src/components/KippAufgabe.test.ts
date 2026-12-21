@@ -86,7 +86,7 @@ test("die Rückmeldung nennt die Lösung nicht, die Tutor-Tabelle passt zur Prü
 test("die Anzeige rendert die Skala mit drei Stellungen und je Stellung zwei Optionen, ohne die Landschaft", async () => {
   const { default: KippAufgabe } = await import(/* @vite-ignore */ datei);
   const html: string = await renderToString(createSSRApp(KippAufgabe, { ...props, seed: 1, checked: false }));
-  expect(html).toContain("Wo liegt die Kugel");
+  expect(html).toContain("Nach Stellung 3");
   expect((html.match(/type="radio"/g) ?? []).length).toBe(6);
   expect((html.match(/<circle/g) ?? []).length).toBe(3);
   expect(html).not.toContain("Die Kipplandschaft");

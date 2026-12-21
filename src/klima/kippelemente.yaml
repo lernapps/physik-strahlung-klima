@@ -42,7 +42,7 @@ blocks:
           für Stellung vor: Wo liegt die Kugel gerade, und verschwindet jetzt ihre Mulde?
 
           **Beispiel Grönland-Eisschild:** Taut die Oberfläche, liegt sie tiefer, und tiefer ist die Luft wärmer. Dadurch
-          taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das Meereis hat eine Rückkopplung (weniger Eis wirft weniger Sonne zurück, das Wasser wird
+          taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das arktische Sommer-Meereis hat eine Rückkopplung (weniger Eis wirft weniger Sonne zurück, das Wasser wird
           wärmer), ist aber kein Kippelement: Es hat keine Schwelle.
       - type: table
         caption: Kippelemente, Schwelle der Erwärmung und Spanne (Schätzungen)
@@ -118,15 +118,15 @@ blocks:
           - text: Der Eisschild kippt wohl ungefähr bei 1,5 K und ist danach nach wenigen Jahren verschwunden.
             correct: false
             info: Eine Schätzung ist kein genauer Wert, und das Kippen dauert beim Eisschild Jahrtausende.
-          - text: Unter 0,8 K Erwärmung ist ein Kippen des Eisschilds ungefähr ausgeschlossen.
+          - text: Unter 0,8 K ist ein Kippen sicher ausgeschlossen, über 3 K ist es wohl sicher.
             correct: false
-            info: Auch eine Untergrenze ist eine Schätzung. Die Forschung hält ein Kippen auch dort nicht für ausgeschlossen.
+            info: Die Grenzen der Spanne sind selbst Schätzungen, keine scharfen Linien. Sicher ist auf keiner Seite etwas.
           - text: Die Schwelle ist nur ungefähr bekannt, sie liegt wohl in dieser Spanne.
             correct: true
             info: Die Spanne zeigt die Unsicherheit. Die 1,5 K sind die beste Schätzung, nicht ein genauer Wert.
-          - text: Der Eisschild kippt wahrscheinlich irgendwann innerhalb der nächsten 0,8 bis 3 Jahre.
+          - text: Die Spanne ist so groß, dass man die Schätzung wohl nicht beachten muss.
             correct: false
-            info: Die Zahlen sind Erwärmung in K, keine Jahre.
+            info: Unsicher heißt nicht harmlos. Die Erwärmung liegt schon heute in der Spanne.
         explanation: Eine Spanne sagt, wie unsicher eine Schätzung ist. Unsicherheit heißt nicht, dass es harmlos ist.
       - type: vue-component
         id: kugel-rueckwaerts

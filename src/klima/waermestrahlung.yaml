@@ -12,8 +12,7 @@ blocks:
           Nach dieser Seite kannst du beschreiben, wie ein Körper Wärmestrahlung abgibt und wie das mit seiner
           Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der ersten Seite und die Temperatur in °C.
 
-          Stell dir vor, du schaltest eine Herdplatte ein und hältst die Hand darüber. Erst spürst du Wärme, sehen
-          kannst du nichts. Nach einer Weile glüht die Platte dunkelrot. Sie hat schon vorher gestrahlt, nur
+          Stell dir vor, du schaltest eine Herdplatte ein. Erst spürst du darüber nur Wärme. Nach einer Weile, bei über 500 °C, glüht die Platte dunkelrot. Sie hat schon vorher gestrahlt, nur
           unsichtbar. Der **Wärmestrahler** unten ist so eine
           Platte, deren Temperatur du einstellst.
 
@@ -78,27 +77,27 @@ blocks:
         explanation: Wärmestrahlung hängt von der Temperatur ab und gibt es bei jedem Körper über 0 K.
       - type: single-choice
         id: heiss-und-kalt
-        text: Körper A hat 300 K, Körper B hat 6000 K. Was ist bei der Strahlung von B anders als bei A?
+        text: Der Stern Beteigeuze leuchtet rötlich, der Stern Rigel bläulich-weiß. Was folgt daraus für ihre Oberflächen?
         options:
-          - text: B strahlt viel mehr ab, und die stärkste Strahlung hat eine längere Wellenlänge.
+          - text: Beteigeuze ist heißer, denn Rot ist die Farbe von Glut und Wärme.
             correct: false
-            info: Die stärkste Strahlung rückt mit steigender Temperatur zu kürzeren Wellen, wie die Sonne zeigt.
-          - text: B strahlt etwa gleich viel ab, nur die Wellenlänge der Strahlung ist anders.
-            correct: false
-            info: "Die Leistung wächst stark mit der Temperatur: Hier ist sie viele tausendmal so groß."
-          - text: A strahlt gar nicht, denn 300 K ist zu kalt für Wärmestrahlung.
-            correct: false
-            info: Auch bei 300 K strahlt ein Körper, etwa ein Mensch mit 310 K.
-          - text: B strahlt viel mehr ab, und seine stärkste Strahlung hat eine kürzere Welle.
+            info: Rot heißt lange Wellen. Die stärkste Strahlung liegt bei kühleren Körpern bei längeren Wellen.
+          - text: Rigel ist heißer und strahlt je m² mehr ab, denn Blau heißt kürzere Wellen.
             correct: true
-            info: Mehr Temperatur heißt mehr Leistung und kürzere Wellen für die stärkste Strahlung.
-        explanation: Temperatur bestimmt zugleich, wie viel ein Körper strahlt und bei welcher Wellenlänge am stärksten.
+            info: Je heißer ein Körper, desto kürzer die Welle seiner stärksten Strahlung und desto mehr Leistung je m².
+          - text: Rigel ist heißer, strahlt je m² aber weniger ab, denn Blau ist schwächer.
+            correct: false
+            info: Mit der Temperatur steigt auch die Leistung je m², und zwar stark.
+          - text: Beide sind gleich heiß, die Farbe hängt nur vom Abstand zur Erde ab.
+            correct: false
+            info: Der Abstand ändert die Helligkeit, nicht die Farbe. Die Farbe zeigt die Wellenlänge der stärksten Strahlung.
+        explanation: Die Farbe eines glühenden Körpers zeigt, wo seine stärkste Strahlung liegt, und damit seine Temperatur.
       - type: generated
         id: kelvin-vergleich
         given:
           p: { pick: 1, from: { data: kelvinkoerper } }
         task:
-          text: "Körper A hat {{p.a}} {{p.ea}}, Körper B hat {{p.b}} {{p.eb}}, Körper C hat {{p.c}} {{p.ec}}. Ordne sie nach der Wärmestrahlung, die sie abgeben: die stärkste zuerst."
+          text: "Körper A hat {{p.a}} {{p.ea}}, Körper B hat {{p.b}} {{p.eb}}, Körper C hat {{p.c}} {{p.ec}}. Alle drei sind gleich große, ideale Strahler. Ordne sie nach der Wärmestrahlung, die sie abgeben: die stärkste zuerst."
         answer: { value: "p.richtig", compare: order }
         mistakes:
           - {
@@ -110,13 +109,13 @@ blocks:
           - "In K: Körper A {{p.ka}} K, Körper B {{p.kb}} K, Körper C {{p.kc}} K (°C + 273). Je höher die Temperatur in K, desto mehr Wärmestrahlung."
       - type: ordering
         id: koerper-wellenlaenge
-        text: Ordne die Körper nach der Wellenlänge ihrer stärksten Strahlung, die kürzeste zuerst.
+        text: Vier Körper strahlen am stärksten bei diesen Wellenlängen. Ordne die Körper nach ihrer Temperatur, den heißesten zuerst.
         items:
-          - "Sonne (5800 K)"
-          - "Glühfaden (2800 K)"
-          - "Herdplatte (570 K)"
-          - "Mensch (310 K)"
-        explanation: Je heißer ein Körper, desto kürzer die Wellenlänge seiner stärksten Strahlung.
+          - "Körper mit 500 nm"
+          - "Körper mit 2 µm"
+          - "Körper mit 5 µm"
+          - "Körper mit 10 µm"
+        explanation: Je kürzer die Welle der stärksten Strahlung, desto heißer der Körper. 500 nm sind 0,5 µm, die kürzeste der vier.
       - type: vue-component
         id: leistung-vorhersage
         component: WaermeAufgabe

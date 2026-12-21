@@ -103,7 +103,7 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
 }
 
 export const about = {
-  task: "Ein Strahler wird erhitzt: Auf einer Skala in K stehen zwei Marken, vorher und nachher (Vielfache von 100 K, nachher das Doppelte oder Dreifache). Das Kind gibt als Zahl an, wievielmal so viel Leistung er danach abstrahlt.",
+  task: "Ein Strahler wird erhitzt: Auf einer Skala in K stehen zwei Marken, vorher und nachher (Vielfache von 50 K, nachher das 1,5-, 2-, 2,5-, 3- oder 4-Fache). Das Kind gibt als Zahl an, wievielmal so viel Leistung er danach abstrahlt.",
   answer: "Eine Zahl eingeben; danach „Prüfen“. Nach einer richtigen Antwort läuft die Erhitzung in Echtzeit.",
   correct: "Richtig ist das Verhältnis der Leistungen: Das Verhältnis der Temperaturen in K hoch vier.",
   mistakes: FEHLER.map((f) => f.text),

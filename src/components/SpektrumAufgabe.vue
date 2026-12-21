@@ -4,7 +4,7 @@
 // Rückmeldung und „Neue Aufgabe“ kommen vom Explainer.
 import { computed, ref, useId, watch } from "vue";
 import Spektrum from "./Spektrum.vue";
-import { check, frageText, generate, liesZahl } from "./SpektrumAufgabe.ts";
+import { angaben, check, frageText, generate, liesZahl } from "./SpektrumAufgabe.ts";
 import type { Answer } from "./SpektrumAufgabe.ts";
 
 const props = defineProps<{
@@ -65,6 +65,7 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
 <template>
   <div class="spektrum-aufgabe">
     <p>{{ frageText(task, props) }}</p>
+    <p class="nur-text">{{ angaben(task) }}</p>
 
     <Spektrum
       v-if="art === 'sensor' || art === 'quelle'"
@@ -138,6 +139,14 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
 </template>
 
 <style scoped>
+.nur-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 .spektrum-aufgabe {
   display: grid;
   gap: 0.75rem;

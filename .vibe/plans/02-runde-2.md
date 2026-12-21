@@ -206,7 +206,7 @@ Gepäckkontrolle: Lehrbuchwissen, Wellenlängen gerundet).
 - [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
       Creator: Musterseite: Ja, die anderen Seiten folgen diesem Muster. Röntgenfilm überall gleich benennen; Handykamera mit nahem Infrarot für die App festlegen; Fenster-Aufgabe in Ordnung (Orchestrator)
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [ ] Fremder Laientest der ganzen App (Brief whole-app.md), Funde einarbeiten
 - [ ] Laientest und Fachprüfung Kapitel 2 (erste Seite waermestrahlung, Fachprüfung aller Klima-Seiten) einarbeiten, Bericht in .vibe/laientest.md
 - [ ] Run `npx --no -- lernapps check` until it passes.

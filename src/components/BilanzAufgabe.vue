@@ -4,7 +4,7 @@
 // Nach einer richtigen Vorhersage läuft die Erde in Echtzeit (eine Runde 2 s) in ihr neues Gleichgewicht und bleibt dort.
 import { computed, ref, watch } from "vue";
 import Strahlungsbilanz from "./Strahlungsbilanz.vue";
-import { check, frageText, generate } from "./BilanzAufgabe.ts";
+import { angaben, check, frageText, generate } from "./BilanzAufgabe.ts";
 import { liesZahl } from "./SpektrumAufgabe.ts";
 import { paarPlaetze, zahl } from "./Strahlung.ts";
 
@@ -82,7 +82,7 @@ const plaetze = computed(() => {
       class="zeichnung"
       viewBox="0 0 360 262"
       role="img"
-      aria-label="Die Erde mit drei Pfeilen: Sonne, zurück und Erde (abgegeben), mit Zahlen in W/m² und dem Rückstrahlvermögen."
+      :aria-label="`Die Erde mit drei Pfeilen. ${angaben(task)}`"
     >
       <text x="352" y="14" text-anchor="end" class="text">Zahlen in W/m²</text>
       <rect x="8" y="196" width="344" height="18" class="boden" />
@@ -102,7 +102,7 @@ const plaetze = computed(() => {
       class="zeichnung klein"
       viewBox="0 0 360 112"
       role="img"
-      aria-label="Eine Skala des Rückstrahlvermögens in Prozent mit zwei Marken: vorher und nachher."
+      :aria-label="`Eine Skala des Rückstrahlvermögens in Prozent mit zwei Marken. ${angaben(task)}`"
     >
       <line x1="20" y1="60" x2="340" y2="60" class="achse" />
       <g v-for="i in 11" :key="i">
@@ -127,7 +127,7 @@ const plaetze = computed(() => {
       class="zeichnung klein"
       viewBox="0 0 360 112"
       role="img"
-      aria-label="Eine Skala des CO₂-Gehalts in ppm mit zwei Marken: vorher und nachher."
+      :aria-label="`Eine Skala des CO₂-Gehalts in ppm mit zwei Marken. ${angaben(task)}`"
     >
       <line x1="20" y1="60" x2="340" y2="60" class="achse" />
       <g v-for="p in [140, 280, 560, 1120]" :key="p">

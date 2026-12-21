@@ -5,7 +5,7 @@
 // gleich der Endzustand da.
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Waermestrahler from "./Waermestrahler.vue";
-import { check, generate } from "./WaermeAufgabe.ts";
+import { angaben, check, generate } from "./WaermeAufgabe.ts";
 import { liesZahl } from "./SpektrumAufgabe.ts";
 import { LAUF_MS, laufT, paarPlaetze } from "./Strahlung.ts";
 
@@ -89,7 +89,7 @@ const plaetze = computed(() => paarPlaetze(px(task.value.T1), px(task.value.T2),
       class="skala"
       viewBox="0 0 360 120"
       role="img"
-      aria-label="Eine Skala der Temperatur in K von 0 bis 1500 mit zwei Marken: vorher und nachher."
+      :aria-label="`Eine Skala der Temperatur in K von 0 bis 1500 mit zwei Marken. ${angaben(task)}`"
     >
       <line :x1="X0" y1="60" :x2="X0 + 320" y2="60" class="achse" />
       <g v-for="t in striche" :key="t">

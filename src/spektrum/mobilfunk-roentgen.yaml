@@ -101,7 +101,7 @@ blocks:
         mistakes:
           - {
               value: "s * 100",
-              message: "Du hast den SAR-Wert mit 100 multipliziert, als wäre der Grenzwert 1 W/kg. Der Grenzwert steht in der Erklärung.",
+              message: "Du hast den SAR-Wert mit 100 multipliziert, als wäre der Grenzwert 1 W/kg. Der Grenzwert steht im Abschnitt „Was die Quellen sagen“.",
             }
           - {
               value: "s * 2",

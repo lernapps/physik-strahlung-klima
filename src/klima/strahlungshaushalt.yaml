@@ -125,7 +125,7 @@ blocks:
             }
           - {
               value: "p.kehr",
-              message: "Du hast vorher durch nachher geteilt. Gefragt ist, wievielmal so viel die Fläche danach aufnimmt: nachher durch vorher.",
+              message: "Gefragt ist, wievielmal so viel die Fläche danach aufnimmt. Nach dem Schmelzen wirft sie weniger zurück: Nimmt sie dann mehr oder weniger auf als vorher?",
             }
         hint: "Welcher Anteil der Strahlung wird vorher aufgenommen, welcher nachher?"
         steps:

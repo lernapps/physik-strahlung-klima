@@ -169,4 +169,9 @@ test("liesZahl liest Komma, Punkt und Tausendertrennung", () => {
   expect(liesZahl("2.5")).toBe(2.5);
   expect(liesZahl("")).toBeUndefined();
   expect(liesZahl("abc")).toBeUndefined();
+  expect(liesZahl("+6")).toBe(6);
+  expect(liesZahl("\u22122")).toBe(-2);
+  expect(liesZahl("238 W/m²")).toBe(238);
+  expect(liesZahl("6,3 K")).toBe(6.3);
+  expect(liesZahl("1000 mal")).toBe(1000);
 });

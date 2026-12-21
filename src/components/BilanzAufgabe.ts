@@ -230,7 +230,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
       if (Math.abs(answer - (num(task, "ein") - num(task, "abgabe"))) <= 1)
         return "Du hast die ganze Strahlung der Sonne als aufgenommen gezählt. Ein Teil wird zurückgeworfen: Das Rückstrahlvermögen sagt, welcher Anteil. Rechne zuerst aus, wie viel die Erde aufnimmt.";
       if (Math.abs(answer + Number(task.richtig)) <= 1 && Number(task.richtig) !== 0)
-        return "Prüfe das Vorzeichen: Gefragt ist aufgenommen minus abgegeben. Gibt die Erde mehr ab, als sie aufnimmt, ist die Zahl negativ.";
+        return "Gefragt ist aufgenommen minus abgegeben, in dieser Reihenfolge. Rechne beide Zahlen aus und ziehe die Abgabe von der Aufnahme ab.";
       return "Rechne in zwei Schritten: Aufgenommen wird Sonne mal (1 − Rückstrahlvermögen). Davon ziehst du ab, was die Erde abgibt.";
     }
     case "albedo": {
@@ -243,7 +243,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
     }
     default: {
       if (typeof answer === "number" && Math.abs(answer + Number(task.richtig)) < 0.05)
-        return "Das Vorzeichen stimmt nicht: Steigt der CO₂-Gehalt, wird es wärmer, sinkt er, wird es kälter.";
+        return "Lies an der Skala ab, ob der CO₂-Gehalt von „vorher“ nach „nachher“ steigt oder sinkt. Mehr CO₂ hält mehr Wärmestrahlung zurück, weniger CO₂ weniger: Daraus folgt das Vorzeichen.";
       if (typeof answer === "number" && Math.abs(answer - rund(JE_VERDOPPLUNG * (num(task, "f") - 1), 1)) < 0.05)
         return "Du hast wie bei einer Geraden gerechnet. Die Erwärmung hängt nicht von der Zahl der ppm ab, sondern davon, wie oft sich der CO₂-Gehalt verdoppelt oder halbiert hat. Lies an der Skala ab, wie viele Schritte es sind.";
       return "Zähle an der Skala, wie oft sich der CO₂-Gehalt verdoppelt (oder halbiert) hat. Jede Verdopplung bringt dieselbe Erwärmung, nämlich die auf der Seite genannte. Beachte das Vorzeichen.";

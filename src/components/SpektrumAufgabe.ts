@@ -568,9 +568,16 @@ export const about = {
   mistakes: FEHLER.map((f) => f.text),
 };
 
-/** Liest eine Zahl, wie Lernende sie tippen: „1000“, „1.000“, „1 000“, „0,001“, „2,5“. */
+/**
+ * Liest eine Zahl, wie Lernende sie tippen: „1000“, „1.000“, „1 000“, „0,001“, „2,5“, „+6“, „−2“ (auch mit dem
+ * Minuszeichen U+2212) und mit Einheit dahinter („238 W/m²“, „6 K“, „4 cm“).
+ */
 export function liesZahl(text: string): number | undefined {
-  let t = text.trim().replace(/\s/g, "").replace("−", "-");
+  let t = text
+    .trim()
+    .replace(/[\u2212\u2013]/g, "-")
+    .replace(/\s/g, "")
+    .replace(/(W\/m²|W\/m2|mal|cm|nm|µm|K|°C|%)$/i, "");
   if (t === "") return undefined;
   if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, "");
   const n = Number(t.replace(",", "."));

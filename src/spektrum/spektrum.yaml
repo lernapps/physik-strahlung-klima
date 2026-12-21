@@ -108,7 +108,7 @@ blocks:
         mistakes:
           - {
               value: "p.umgekehrt",
-              message: "Du hast das Verhältnis umgedreht. Die kürzere Welle trägt mehr Energie je Teilchen, nicht weniger. Prüfe, welche der beiden Wellen kürzer ist.",
+              message: "Prüfe, welche der beiden Wellen kürzer ist, wenn beide in derselben Einheit stehen. Die kürzere Welle trägt mehr Energie je Teilchen.",
             }
           - {
               value: "p.roh",

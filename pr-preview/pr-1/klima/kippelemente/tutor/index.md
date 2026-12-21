@@ -131,10 +131,10 @@ woanders als der Weg hin. Die Schwellen sind unsicher, darum spricht die Unsiche
 - Aufgabe: Für das Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Genau bei 1,5 K Erwärmung kippt der Eisschild sofort und vollständig. – Eine Schätzung ist kein genauer Wert, und das Kippen dauert beim Eisschild Jahrtausende.
-  - ✗ Unter 0,8 K Erwärmung ist jedes Risiko für den Eisschild sicher ausgeschlossen. – Auch eine Untergrenze ist eine Schätzung. Die Forschung hält ein Kippen auch dort nicht für ausgeschlossen.
+  - ✗ Der Eisschild kippt wohl ungefähr bei 1,5 K und ist danach nach wenigen Jahren verschwunden. – Eine Schätzung ist kein genauer Wert, und das Kippen dauert beim Eisschild Jahrtausende.
+  - ✗ Unter 0,8 K Erwärmung ist ein Kippen des Eisschilds ungefähr ausgeschlossen. – Auch eine Untergrenze ist eine Schätzung. Die Forschung hält ein Kippen auch dort nicht für ausgeschlossen.
   - ✓ Die Schwelle ist nur ungefähr bekannt, sie liegt wohl in dieser Spanne. – Die Spanne zeigt die Unsicherheit. Die 1,5 K sind die beste Schätzung, nicht ein genauer Wert.
-  - ✗ Der Eisschild kippt irgendwann innerhalb der nächsten 0,8 bis 3 Jahre. – Die Zahlen sind Erwärmung in K, keine Jahre.
+  - ✗ Der Eisschild kippt wahrscheinlich irgendwann innerhalb der nächsten 0,8 bis 3 Jahre. – Die Zahlen sind Erwärmung in K, keine Jahre.
 - Lösung: Die Schwelle ist nur ungefähr bekannt, sie liegt wohl in dieser Spanne.
 - Erklärung: Eine Spanne sagt, wie unsicher eine Schätzung ist. Unsicherheit heißt nicht, dass es harmlos ist.
 - Link: [../?via=tutor#spanne-groenland](../?via=tutor#spanne-groenland)

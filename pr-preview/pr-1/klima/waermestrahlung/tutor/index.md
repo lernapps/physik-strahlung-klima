@@ -49,7 +49,7 @@ Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der ersten Seite u
 Für den Vergleich brauchst du die Temperatur in **Kelvin** (K): **K = °C + 273**. Ein Eiswürfel (0 °C) hat
 273 K, ein Mensch (37 °C) 310 K. Der Regler stellt die Temperatur eines Strahlers ein. Die obere Skala
 zeigt, wie viel Leistung je m² er abstrahlt (so viele Watt Strahlung gehen von einem Quadratmeter seiner Oberfläche aus), die untere, bei welcher Wellenlänge die Strahlung am
-stärksten ist. Beide Skalen wachsen in Zehnerschritten: Jeder Strich ist zehnmal so viel wie der davor. Sage vorher, was die
+stärksten ist. Beide Skalen wachsen in Zehnerschritten: Jeder Strich ist zehnmal so viel wie der davor, an der oberen Skala ist nur jeder zweite beschriftet. Sage vorher, was die
 Leistung tut, wenn du die Temperatur in K verdoppelst, und prüfe es: zum Beispiel von 300 K auf 600 K.
 
 Interaktiv: Ein Strahler mit der Temperatur in K. Eiswürfel 273 K: 315 W/m², stärkste Strahlung bei 10,6 µm. Mensch 310 K: 524 W/m², bei 9,35 µm. Herdplatte 570 K: 6 · 10³ W/m², bei 5,1 µm. Glühfaden 2800 K: 3,5 · 10⁶ W/m², bei 1,03 µm. Sonne 5800 K: 6,4 · 10⁷ W/m², bei 500 nm. Verdoppelt man die Temperatur in K, wird die Leistung 16-mal so groß.
@@ -114,7 +114,7 @@ gegen 293 K.
 - Antwortformat: eine Antwort wählen
 - Tipp der App: „Wie rechnest du °C in K um?“
 - Lösungsweg:
-  - Körper A hat {p.theta} °C + 273 = {p.theta} + 273 K. Vergleiche das mit {p.tb} K: Je höher die Temperatur in K, desto mehr Leistung strahlt der Körper ab.
+  - Körper A hat {p.theta} °C + 273 = {p.theta} + 273 K. Vergleiche das mit {p.tb} K. Der Körper mit der höheren Temperatur in K strahlt mehr ab, bei gleicher Temperatur strahlen beide gleich viel.
 - Typische Fehler und was die App sagt:
   - F1: „Du hast die Zahlen verglichen, aber eine ist in °C und die andere in K. Rechne beide in K um, dann vergleichst du.“
 - Link zu Nummer n: `../?kelvin-vergleich=n&via=tutor#kelvin-vergleich`

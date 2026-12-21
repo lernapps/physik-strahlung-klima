@@ -129,13 +129,13 @@ sie zerstören Ozon und sind auch Treibhausgase.
 
 ### Aufgabe spanne-sensitivitaet
 
-- Aufgabe: Der IPCC gibt für eine Verdopplung des CO₂-Gehalts 3 K an, wahrscheinlich zwischen 2,5 und 4 K. Was bedeutet das?
+- Aufgabe: Der IPCC nennt für die Erwärmung bei einer Verdopplung des CO₂-Gehalts einen besten Wert und eine Spanne („wahrscheinlich zwischen … und …“). Was bedeutet das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es sind zwischen 2,5 und 4 Verdopplungen nötig, bis es 3 K wärmer wird. – Die Zahlen geben die Erwärmung je Verdopplung an, nicht die Zahl der Verdopplungen.
-  - ✗ Die Forschung weiß dazu nichts Sicheres, deshalb kann man nichts sagen. – Die Forschung kennt die Richtung sicher und die Spanne mit hoher Wahrscheinlichkeit. Nur der genaue Wert ist unsicher.
+  - ✗ Es sind wahrscheinlich mehrere Verdopplungen nötig, bis es überhaupt wärmer wird. – Die Zahlen geben die Erwärmung je Verdopplung an, nicht die Zahl der Verdopplungen.
+  - ✗ Die Forschung weiß dazu wahrscheinlich nichts Sicheres, deshalb kann man nichts sagen. – Die Forschung kennt die Richtung sicher und die Spanne mit hoher Wahrscheinlichkeit. Nur der genaue Wert ist unsicher.
   - ✓ Der Wert ist nicht genau bekannt, er liegt wahrscheinlich in der Spanne. – Die Spanne zeigt die Unsicherheit der Forschung. Auch 2,5 K sind eine deutliche Erwärmung.
-  - ✗ Die Erde wird genau 3 K wärmer, die Spanne ist nur ein kleiner Messfehler. – Es ist kein Messfehler, sondern eine Unsicherheit, weil das Klima viele Rückkopplungen hat.
+  - ✗ Die Erde wird wahrscheinlich genau um den besten Wert wärmer, die Spanne ist nur ein kleiner Messfehler. – Es ist kein Messfehler, sondern eine Unsicherheit, weil das Klima viele Rückkopplungen hat.
 - Lösung: Der Wert ist nicht genau bekannt, er liegt wahrscheinlich in der Spanne.
 - Erklärung: Eine Spanne sagt, wie sicher ein Wert ist. Eine kleine Unsicherheit nimmt nicht die Aussage weg.
 - Link: [../?via=tutor#spanne-sensitivitaet](../?via=tutor#spanne-sensitivitaet)

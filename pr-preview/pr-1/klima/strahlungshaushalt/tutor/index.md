@@ -49,7 +49,7 @@ abgibt, und was das Rückstrahlvermögen damit zu tun hat. Du kennst Wärmestrah
 Die Sonne strahlt im Mittel **340 W/m²** auf die Erde (gemittelt über die ganze Kugel, Tag und Nacht). Ein
 Teil wird zurückgeworfen. Das **Rückstrahlvermögen** (**Albedo**) sagt, welcher Anteil: 0,30 heißt 30 %. Den
 Rest nimmt die Erde auf, und sie strahlt Wärme ab. Im **Gleichgewicht** gibt sie genauso viel ab, wie sie
-aufnimmt. Diese Zeichnung hat noch keine Lufthülle. Stelle die Albedo um und sieh zu: Das Thermometer
+aufnimmt. Diese Zeichnung hat noch keine Lufthülle (die Luft um die Erde). Stelle die Albedo um und sieh zu: Das Thermometer
 nähert sich dem neuen Gleichgewicht, in sechs Runden zu je 2 s (zusammen 12 s). Sage vorher, in welche Richtung es geht.
 
 Interaktiv: Die Sonne strahlt 340 W/m² auf die Erde. Bei einer Albedo von 0,30 werden 102 W/m² zurückgeworfen, die Erde nimmt 238 W/m² auf und gibt im Gleichgewicht 238 W/m² Wärmestrahlung ab. Ihre Oberfläche hat dann etwa −19 °C. Bei einer Albedo von 0,40 nimmt sie nur 204 W/m² auf und kühlt auf etwa −28 °C ab.
@@ -84,6 +84,8 @@ gleich sind.
 - Aufgabe `flaechen-vergleich` (unten)
 
 - Aufgabe `schmelzen-aufnahme` (unten)
+
+- Aufgabe `albedo-temperatur` (unten)
 
 - Aufgabe `albedo-vorhersage` (unten)
 
@@ -230,6 +232,30 @@ Nr. | p.a1 | p.a2 | Lösung | F1
 6 | 0,8 | 0,3 | 3,5 (erlaubte Abweichung: 0,05) | 2,7
 7 | 0,9 | 0,3 | 7 (erlaubte Abweichung: 0,05) | 3
 8 | 0,7 | 0,1 | 3 (erlaubte Abweichung: 0,05) | 7
+```
+
+### Aufgabe albedo-temperatur
+
+- Aufgabe: „Das Rückstrahlvermögen der Erde ändert sich von {p.a1} auf {p.a2}, die Erde hat keine Lufthülle. Um wie viel K ändert sich ihre Temperatur im Gleichgewicht? Probiere es am Regler der Seite, Vorzeichen: wärmer plus, kälter minus.“
+- Antwortformat: eine Zahl eintippen (K)
+- Tipp der App: „Stelle am Regler der Seite die beiden Werte ein und lies die Temperaturen am Thermometer ab. Die Änderung ist der Unterschied.“
+- Lösungsweg:
+  - Am Regler der Seite liest du bei {p.a1} und bei {p.a2} die beiden Temperaturen ab. Der Unterschied ist die Änderung: {answer} K.
+- Typische Fehler und was die App sagt:
+  - F1: „So klein ist die Änderung nicht. Prüfe am Regler der Seite, um wie viel K sich die Erde ändert, wenn du das Rückstrahlvermögen um 0,1 änderst.“
+- Link zu Nummer n: `../?albedo-temperatur=n&via=tutor#albedo-temperatur`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
+
+```
+Nr. | p.a1 | p.a2 | Lösung | F1
+1 | 0,5 | 0,3 | 20,5 K (erlaubte Abweichung: 1,5 K) | 2
+2 | 0,2 | 0,3 | −8,6 K (erlaubte Abweichung: 1,5 K) | −1
+3 | 0,3 | 0,1 | 16,5 K (erlaubte Abweichung: 1,5 K) | 2
+4 | 0,3 | 0,4 | −9,6 K (erlaubte Abweichung: 1,5 K) | −1
+5 | 0,4 | 0,5 | −10,9 K (erlaubte Abweichung: 1,5 K) | −1
+6 | 0,3 | 0,2 | 8,6 K (erlaubte Abweichung: 1,5 K) | 1
+7 | 0,4 | 0,2 | 18,3 K (erlaubte Abweichung: 1,5 K) | 2
+8 | 0,3 | 0,5 | −20,5 K (erlaubte Abweichung: 1,5 K) | −2
 ```
 
 ### Aufgabe albedo-vorhersage

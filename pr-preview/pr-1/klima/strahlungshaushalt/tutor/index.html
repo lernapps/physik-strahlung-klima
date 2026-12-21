@@ -53,7 +53,7 @@ abgibt, und was das Rückstrahlvermögen damit zu tun hat. Du kennst Wärmestrah
 <p>Die Sonne strahlt im Mittel <strong>340 W/m²</strong> auf die Erde (gemittelt über die ganze Kugel, Tag und Nacht). Ein
 Teil wird zurückgeworfen. Das <strong>Rückstrahlvermögen</strong> (<strong>Albedo</strong>) sagt, welcher Anteil: 0,30 heißt 30 %. Den
 Rest nimmt die Erde auf, und sie strahlt Wärme ab. Im <strong>Gleichgewicht</strong> gibt sie genauso viel ab, wie sie
-aufnimmt. Diese Zeichnung hat noch keine Lufthülle. Stelle die Albedo um und sieh zu: Das Thermometer
+aufnimmt. Diese Zeichnung hat noch keine Lufthülle (die Luft um die Erde). Stelle die Albedo um und sieh zu: Das Thermometer
 nähert sich dem neuen Gleichgewicht, in sechs Runden zu je 2 s (zusammen 12 s). Sage vorher, in welche Richtung es geht.</p>
 <p>Interaktiv: Die Sonne strahlt 340 W/m² auf die Erde. Bei einer Albedo von 0,30 werden 102 W/m² zurückgeworfen, die Erde nimmt 238 W/m² auf und gibt im Gleichgewicht 238 W/m² Wärmestrahlung ab. Ihre Oberfläche hat dann etwa −19 °C. Bei einer Albedo von 0,40 nimmt sie nur 204 W/m² auf und kühlt auf etwa −28 °C ab.</p>
 <h3>Aufnahme und Abgabe</h3>
@@ -83,6 +83,8 @@ gleich sind.</p>
 <li><p>Aufgabe <code>flaechen-vergleich</code> (unten)</p>
 </li>
 <li><p>Aufgabe <code>schmelzen-aufnahme</code> (unten)</p>
+</li>
+<li><p>Aufgabe <code>albedo-temperatur</code> (unten)</p>
 </li>
 <li><p>Aufgabe <code>albedo-vorhersage</code> (unten)</p>
 </li>
@@ -235,6 +237,32 @@ gleich sind.</p>
 6 | 0,8 | 0,3 | 3,5 (erlaubte Abweichung: 0,05) | 2,7
 7 | 0,9 | 0,3 | 7 (erlaubte Abweichung: 0,05) | 3
 8 | 0,7 | 0,1 | 3 (erlaubte Abweichung: 0,05) | 7
+</code></pre>
+<h3>Aufgabe albedo-temperatur</h3>
+<ul>
+<li>Aufgabe: „Das Rückstrahlvermögen der Erde ändert sich von {p.a1} auf {p.a2}, die Erde hat keine Lufthülle. Um wie viel K ändert sich ihre Temperatur im Gleichgewicht? Probiere es am Regler der Seite, Vorzeichen: wärmer plus, kälter minus.“</li>
+<li>Antwortformat: eine Zahl eintippen (K)</li>
+<li>Tipp der App: „Stelle am Regler der Seite die beiden Werte ein und lies die Temperaturen am Thermometer ab. Die Änderung ist der Unterschied.“</li>
+<li>Lösungsweg:<ul>
+<li>Am Regler der Seite liest du bei {p.a1} und bei {p.a2} die beiden Temperaturen ab. Der Unterschied ist die Änderung: {answer} K.</li>
+</ul>
+</li>
+<li>Typische Fehler und was die App sagt:<ul>
+<li>F1: „So klein ist die Änderung nicht. Prüfe am Regler der Seite, um wie viel K sich die Erde ändert, wenn du das Rückstrahlvermögen um 0,1 änderst.“</li>
+</ul>
+</li>
+<li>Link zu Nummer n: <code>../?albedo-temperatur=n&amp;via=tutor#albedo-temperatur</code></li>
+<li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. <code>{answer}</code> ist die Lösung.</li>
+</ul>
+<pre><code>Nr. | p.a1 | p.a2 | Lösung | F1
+1 | 0,5 | 0,3 | 20,5 K (erlaubte Abweichung: 1,5 K) | 2
+2 | 0,2 | 0,3 | −8,6 K (erlaubte Abweichung: 1,5 K) | −1
+3 | 0,3 | 0,1 | 16,5 K (erlaubte Abweichung: 1,5 K) | 2
+4 | 0,3 | 0,4 | −9,6 K (erlaubte Abweichung: 1,5 K) | −1
+5 | 0,4 | 0,5 | −10,9 K (erlaubte Abweichung: 1,5 K) | −1
+6 | 0,3 | 0,2 | 8,6 K (erlaubte Abweichung: 1,5 K) | 1
+7 | 0,4 | 0,2 | 18,3 K (erlaubte Abweichung: 1,5 K) | 2
+8 | 0,3 | 0,5 | −20,5 K (erlaubte Abweichung: 1,5 K) | −2
 </code></pre>
 <h3>Aufgabe albedo-vorhersage</h3>
 <ul>

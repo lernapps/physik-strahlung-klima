@@ -199,13 +199,16 @@ Gepäckkontrolle: Lehrbuchwissen, Wellenlängen gerundet).
 - [x] klima/strahlungshaushalt: Geschichte für die Strahlungsbilanz, bilanz-lesen je ein Drittel, albedo-vorhersage als Zahl (Rechnung vorher auf der Seite), flaechen-vergleich mit drei Antworten, albedo-temperatur neu. Kein Sub-Agent.
 - [x] klima/treibhauseffekt: co2-vorhersage mit allen Paaren der Skala, nichts Ungenutztes. Kein Sub-Agent.
 - [x] klima/kippelemente: Geschichte für die Kipplandschaft, Kugel-Aufgabe mit Zustand nach jeder Stellung, erzeugte Verläufe. Kein Sub-Agent.
-- [ ] Recap-Seiten und alle Seiten: gleiche Bedienung und Begriffe je Komponente, Liste je Komponente im Inhaltsleitfaden. Kein Sub-Agent.
+- [x] Recap-Seiten und alle Seiten: gleiche Bedienung und Begriffe je Komponente, Liste je Komponente im Inhaltsleitfaden. Kein Sub-Agent.
 <!-- tasks: slices (9 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
+      Creator: Musterseite: Ja, die anderen Seiten folgen diesem Muster. Röntgenfilm überall gleich benennen; Handykamera mit nahem Infrarot für die App festlegen; Fenster-Aufgabe in Ordnung (Orchestrator)
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [ ] Fremder Laientest der ganzen App (Brief whole-app.md), Funde einarbeiten
+- [ ] Laientest und Fachprüfung Kapitel 2 (erste Seite waermestrahlung, Fachprüfung aller Klima-Seiten) einarbeiten, Bericht in .vibe/laientest.md
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 

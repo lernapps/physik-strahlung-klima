@@ -193,12 +193,12 @@ Gepäckkontrolle: Lehrbuchwissen, Wellenlängen gerundet).
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Gemeinsam: Test-Helfer für mehrere naive Strategien je Generator (je ≥70 % falsch, keine konstante Antwort über 30 %) für Komponenten und generated-Blöcke; alter Stand im localStorage bricht keine Seite. Kein Sub-Agent (gemeinsame Dateien).
 - [x] Musterseite spektrum/sensoren: Geschichte für die Spektrum-Leiste (Bänder), Sensor-Pool mit fünf Antworten je ≤25 %, neue Quellen auf der Leiste, nichts Ungenutztes. Kein Sub-Agent.
-- [ ] spektrum/wellenlaenge: Geschichte für Skala und Wellenbild, einheit-umrechnen in beide Richtungen, messen mit ≥67 Aufgaben. Kein Sub-Agent.
-- [ ] spektrum/spektrum und mobilfunk-roentgen: energie-faktor mit B kürzer oder länger, sar-prozent mit ≥67 Werten, nichts Ungenutztes. Kein Sub-Agent.
-- [ ] klima/waermestrahlung: Geschichte für den Wärmestrahler, kelvin-vergleich ausgeglichen mit ≥67 Paaren, WaermeAufgabe mit mehr Fällen. Kein Sub-Agent.
-- [ ] klima/strahlungshaushalt: Geschichte für die Strahlungsbilanz, bilanz-lesen je ein Drittel, albedo-vorhersage als Zahl (Rechnung vorher auf der Seite), flaechen-vergleich mit drei Antworten, albedo-temperatur neu. Kein Sub-Agent.
-- [ ] klima/treibhauseffekt: co2-vorhersage mit allen Paaren der Skala, nichts Ungenutztes. Kein Sub-Agent.
-- [ ] klima/kippelemente: Geschichte für die Kipplandschaft, Kugel-Aufgabe mit Zustand nach jeder Stellung, erzeugte Verläufe. Kein Sub-Agent.
+- [x] spektrum/wellenlaenge: Geschichte für Skala und Wellenbild, einheit-umrechnen in beide Richtungen, messen mit ≥67 Aufgaben. Kein Sub-Agent.
+- [x] spektrum/spektrum und mobilfunk-roentgen: energie-faktor mit B kürzer oder länger, sar-prozent mit ≥67 Werten, nichts Ungenutztes. Kein Sub-Agent.
+- [x] klima/waermestrahlung: Geschichte für den Wärmestrahler, kelvin-vergleich ausgeglichen mit ≥67 Paaren, WaermeAufgabe mit mehr Fällen. Kein Sub-Agent.
+- [x] klima/strahlungshaushalt: Geschichte für die Strahlungsbilanz, bilanz-lesen je ein Drittel, albedo-vorhersage als Zahl (Rechnung vorher auf der Seite), flaechen-vergleich mit drei Antworten, albedo-temperatur neu. Kein Sub-Agent.
+- [x] klima/treibhauseffekt: co2-vorhersage mit allen Paaren der Skala, nichts Ungenutztes. Kein Sub-Agent.
+- [x] klima/kippelemente: Geschichte für die Kipplandschaft, Kugel-Aufgabe mit Zustand nach jeder Stellung, erzeugte Verläufe. Kein Sub-Agent.
 - [ ] Recap-Seiten und alle Seiten: gleiche Bedienung und Begriffe je Komponente, Liste je Komponente im Inhaltsleitfaden. Kein Sub-Agent.
 <!-- tasks: slices (9 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.

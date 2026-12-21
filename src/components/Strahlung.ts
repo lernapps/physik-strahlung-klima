@@ -152,7 +152,7 @@ export const SENSOREN: readonly Sensor[] = [
   },
   {
     id: "roentgenfilm",
-    name: "Röntgenfilm",
+    name: "Röntgenfilm in Hülle",
     von: 1e-11,
     bis: 1e-8,
     baender: ["roentgen"],

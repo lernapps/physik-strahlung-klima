@@ -546,7 +546,7 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
 
 const ABOUT: Record<Art, string> = {
   sensor:
-    "Auf der Leiste mit Bereichen ohne Namen (nur das Fenster des Auges ist benannt) ist eine Strahlung X markiert. Das Kind findet den Bereich über die Lage zum Fenster des Auges und wählt den Sensor (Handykamera, Wärmebildkamera, UV-Testkarte, Röntgenfilm oder keiner), der sie erfasst.",
+    "Auf der Leiste mit Bereichen ohne Namen (nur das Fenster des Auges ist benannt) ist eine Strahlung X markiert. Das Kind findet den Bereich über die Lage zum Fenster des Auges und wählt den Sensor (Handykamera, Wärmebildkamera, UV-Testkarte, Röntgenfilm in Hülle oder keiner), der sie erfasst.",
   quelle:
     "Ein Sensor ist gegeben, auf der Leiste mit Bereichen ohne Namen liegen vier Strahlungen. Das Kind wählt die eine, die der Sensor erfasst.",
   messen:

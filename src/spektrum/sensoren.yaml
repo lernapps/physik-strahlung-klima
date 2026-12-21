@@ -34,7 +34,7 @@ blocks:
           Infrarot, Wärme-Infrarot, Mikrowellen, Radiowellen. Quellen: Röntgen (Zahnarzt) (Röntgen), Sonnenbrand-UV
           (Ultraviolett), Sonnenlicht (sichtbar), TV-Fernbedienung und Nachtsicht-Lampe (nahes Infrarot), Mensch und Eiswürfel (Wärme-Infrarot),
           WLAN-Router und Radar im Auto (Mikrowellen), UKW-Radiosender (Radiowellen). Gamma hat keine Quelle. Handykamera erfasst sichtbar und nahes Infrarot, Wärmebildkamera nur Wärme-Infrarot,
-          UV-Testkarte nur Ultraviolett, Röntgenfilm nur Röntgen.
+          UV-Testkarte nur Ultraviolett, Röntgenfilm in Hülle nur Röntgen.
   - type: section
     id: erklaerung
     title: Was ein Sensor erfasst
@@ -43,13 +43,14 @@ blocks:
         text: |
           Dass du etwas nicht siehst, heißt nicht, dass es nicht strahlt. Ein Sensor zeigt nur Strahlung aus dem
           **Bereich**, den er erfasst. Die Fernbedienung und die Nachtsicht-Lampe (sie leuchtet nachts für
-          Überwachungskameras) senden **nahes Infrarot**, direkt unter dem Fenster des Auges. Die Handykamera erfasst es bei vielen Handys (oft nur die Selfie-Kamera).
+          Überwachungskameras) senden **nahes Infrarot**, direkt unter dem Fenster des Auges. Die Handykamera erfasst es bei vielen Handys (oft nur die Selfie-Kamera); in dieser App ist mit
+          „Handykamera“ eine wie die von Ben gemeint.
 
           Weiter unten liegt das **Wärme-Infrarot**: Dort strahlen Körper bei
           Alltagstemperatur am stärksten, ein Mensch und auch ein Eiswürfel: Kalt heißt nur kälter als wir, auch Eis
           hat eine Temperatur. Das ist die **Wärmestrahlung**, die
           jeder Körper wegen seiner Temperatur abgibt. Nur eine Wärmebildkamera zeigt sie. Über dem Fenster liegen
-          Ultraviolett (die UV-Testkarte zeigt es, es macht Sonnenbrand) und Röntgen (der Röntgenfilm beim Zahnarzt). Die
+          Ultraviolett (die UV-Testkarte zeigt es, es macht Sonnenbrand) und Röntgen (der Röntgenfilm in Hülle beim Zahnarzt: Die lichtdichte Hülle hält Licht und Ultraviolett ab). Die
           Mikrowellen von WLAN und Radar, die Radiowellen des UKW-Senders und Gamma (ganz oben, von radioaktiven
           Stoffen) erfasst keiner der vier Sensoren der Tabelle. Glas hält Wärmestrahlung zurück:
           Durch eine Fensterscheibe sieht die Wärmebildkamera nur die Scheibe, obwohl du hindurchsiehst.
@@ -61,10 +62,10 @@ blocks:
         header: [Sensor, Erfasst]
         rows:
           - [Auge, sichtbar]
-          - [Handykamera, "sichtbar, nahes Infrarot (bei vielen)"]
+          - [Handykamera, "sichtbar, nahes Infrarot"]
           - [Wärmebildkamera, Wärme-Infrarot]
           - [UV-Testkarte, Ultraviolett]
-          - [Röntgenfilm (in lichtdichter Hülle), Röntgen]
+          - [Röntgenfilm in Hülle, Röntgen]
       - type: note
         title: Merke
         blocks:

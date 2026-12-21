@@ -187,7 +187,7 @@ const beschreibung = computed(
       </div>
       <div>
         <dt>zurück</dt>
-        <dd>der Teil, den Wolken, Eis und Land zurückwerfen (die Albedo von heute)</dd>
+        <dd>der Teil, den Wolken, Eis und Land zurückwerfen (so viel, wie die Albedo sagt)</dd>
       </div>
       <div v-if="!luft">
         <dt>Erde</dt>

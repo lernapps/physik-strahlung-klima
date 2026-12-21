@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: physik/elektromagnetische-strahlung
+title: Unsichtbare Strahlung und Klima
+intro: |
+  Unser Auge sieht nur einen kleinen Teil der Strahlung. Auf der **Spektrum-Leiste** ordnest du Strahlung nach ihrer
+  Wellenlänge, setzt Sensoren und Geräte darauf und siehst, was Kameras und Antennen mehr erfassen als wir. In der
+  **Strahlungsbilanz** der Erde (was ankommt und was abgegeben wird) stellst du den CO₂-Gehalt der Luft ein. Du sagst
+  vorher, was passiert, und siehst nach, ob es stimmt.
+languages: [de]
+chapters: [spektrum, klima]

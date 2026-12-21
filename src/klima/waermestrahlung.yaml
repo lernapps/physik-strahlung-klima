@@ -1,0 +1,126 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wärmestrahlung
+description: "Wärmestrahlung beschreiben und erklären, wie sie mit der Temperatur eines Körpers zusammenhängt."
+competencies: [waermestrahlung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ausprobieren
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du beschreiben, wie ein Körper Wärmestrahlung abgibt und wie das mit seiner
+          Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der ersten Seite und die Temperatur in °C.
+
+          Für den Vergleich brauchst du die Temperatur in **Kelvin** (K): **K = °C + 273**. Ein Eiswürfel (0 °C) hat
+          273 K, ein Mensch (37 °C) 310 K. Der Regler stellt die Temperatur eines Strahlers ein. Die obere Skala
+          zeigt, wie viel Leistung je m² er abstrahlt (so viele Watt Strahlung gehen von einem Quadratmeter seiner Oberfläche aus), die untere, bei welcher Wellenlänge die Strahlung am
+          stärksten ist. Beide Skalen wachsen in Zehnerschritten: Jeder Strich ist zehnmal so viel wie der davor, an der oberen Skala ist nur jeder zweite beschriftet. Sage vorher, was die
+          Leistung tut, wenn du die Temperatur in K verdoppelst, und prüfe es: zum Beispiel von 300 K auf 600 K.
+      - type: vue-component
+        id: strahler
+        component: Waermestrahler
+        props:
+          name: Ein Strahler mit Regler für die Temperatur und zwei Skalen für die abgestrahlte Leistung und die Wellenlänge der stärksten Strahlung.
+          T: 310
+          stellbar: true
+          koerper: true
+        nojs: |
+          Ein Strahler mit der Temperatur in K. Eiswürfel 273 K: 315 W/m², stärkste Strahlung bei 10,6 µm. Mensch 310 K:
+          524 W/m², bei 9,35 µm. Herdplatte 570 K: 6 · 10³ W/m², bei 5,1 µm. Glühfaden 2800 K: 3,5 · 10⁶ W/m², bei
+          1,03 µm. Sonne 5800 K: 6,4 · 10⁷ W/m², bei 500 nm. Verdoppelt man die Temperatur in K, wird die Leistung 16-mal so groß.
+  - type: section
+    id: erklaerung
+    title: Strahlung und Temperatur
+    blocks:
+      - type: text
+        text: |
+          **Jeder Körper gibt Wärmestrahlung ab**, auch ein Eiswürfel. Nur bei 0 K, dem kältesten möglichen Wert
+          (−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, und zwar viel schneller
+          als die Temperatur wächst: Wird die Temperatur in K doppelt so hoch, strahlt der Körper 16-mal so viel,
+          bei dreifacher Temperatur 81-mal so viel. Außerdem rückt die stärkste Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler, der alles abgibt, was er kann.
+          Der Mensch strahlt am stärksten im Wärme-Infrarot, dem äußeren Teil des Infrarots, den die Wärmebildkamera zeigt. Die Sonne strahlt am stärksten im sichtbaren Bereich.
+
+          Ein Körper nimmt auch Strahlung auf, die seine Umgebung abgibt. Strahlt er mehr ab, als er aufnimmt, kühlt er
+          ab. Nur der Unterschied bestimmt, ob er wärmer oder kälter wird.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Für Verhältnisse zählt die Temperatur in K. 40 °C sind nicht doppelt so heiß wie 20 °C: Es sind 313 K
+              gegen 293 K.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: eiswuerfel-strahlt
+        text: Mia sagt, ein Eiswürfel strahle nicht, denn er sei kalt. Was stimmt?
+        options:
+          - text: Er strahlt nichts ab, nimmt aber Wärme aus der Umgebung auf und schmilzt.
+            correct: false
+            info: Aufnehmen und Abgeben laufen gleichzeitig. Der Eiswürfel strahlt auch dann, wenn er Wärme aufnimmt.
+          - text: Er strahlt Wärmestrahlung ab, nur viel weniger als ein warmer Körper.
+            correct: true
+            info: Jeder Körper über 0 K strahlt. Ein Eiswürfel hat 273 K.
+          - text: Er strahlt erst, wenn er zu schmelzen beginnt und über 0 °C warm wird.
+            correct: false
+            info: Jeder Körper über 0 K strahlt, auch Eis unter 0 °C. Schmelzen hat damit nichts zu tun.
+          - text: Er strahlt Kälte ab, und die Wärmebildkamera zeigt sie als dunkle Fläche.
+            correct: false
+            info: Es gibt keine Kältestrahlung. Die Kamera zeigt, wie viel Wärmestrahlung der Körper abgibt.
+        explanation: Wärmestrahlung hängt von der Temperatur ab und gibt es bei jedem Körper über 0 K.
+      - type: single-choice
+        id: heiss-und-kalt
+        text: Körper A hat 300 K, Körper B hat 6000 K. Was ist bei der Strahlung von B anders als bei A?
+        options:
+          - text: B strahlt viel mehr ab, und die stärkste Strahlung hat eine längere Wellenlänge.
+            correct: false
+            info: Die stärkste Strahlung rückt mit steigender Temperatur zu kürzeren Wellen, wie die Sonne zeigt.
+          - text: B strahlt etwa gleich viel ab, nur die Wellenlänge der Strahlung ist anders.
+            correct: false
+            info: "Die Leistung wächst stark mit der Temperatur: Hier ist sie viele tausendmal so groß."
+          - text: A strahlt gar nicht, denn 300 K ist zu kalt für Wärmestrahlung.
+            correct: false
+            info: Auch bei 300 K strahlt ein Körper, etwa ein Mensch mit 310 K.
+          - text: B strahlt viel mehr ab, und seine stärkste Strahlung hat eine kürzere Welle.
+            correct: true
+            info: Mehr Temperatur heißt mehr Leistung und kürzere Wellen für die stärkste Strahlung.
+        explanation: Temperatur bestimmt zugleich, wie viel ein Körper strahlt und bei welcher Wellenlänge am stärksten.
+      - type: generated
+        id: kelvin-vergleich
+        given:
+          p: { pick: 1, from: { data: kelvinpaare } }
+        task:
+          text: "Körper A hat eine Temperatur von {{p.theta}} °C, Körper B von {{p.tb}} K. Welcher strahlt mehr Wärmestrahlung ab?"
+        answer: { value: "p.richtig", compare: { choice: [Körper A, Körper B, beide gleich] } }
+        mistakes:
+          - {
+              value: "p.fehler",
+              message: "Du hast die Zahlen verglichen, aber eine ist in °C und die andere in K. Rechne beide in K um, dann vergleichst du.",
+            }
+        hint: "Wie rechnest du °C in K um?"
+        steps:
+          - "Körper A hat {{p.theta}} °C + 273 = {{p.theta}} + 273 K. Vergleiche das mit {{p.tb}} K. Der Körper mit der höheren Temperatur in K strahlt mehr ab, bei gleicher Temperatur strahlen beide gleich viel."
+      - type: ordering
+        id: koerper-wellenlaenge
+        text: Ordne die Körper nach der Wellenlänge ihrer stärksten Strahlung, die kürzeste zuerst.
+        items:
+          - "Sonne (5800 K)"
+          - "Glühfaden (2800 K)"
+          - "Herdplatte (570 K)"
+          - "Mensch (310 K)"
+        explanation: Je heißer ein Körper, desto kürzer die Wellenlänge seiner stärksten Strahlung.
+      - type: vue-component
+        id: leistung-vorhersage
+        component: WaermeAufgabe
+        props:
+          art: vorhersage
+          frage: Zusatz für Schnelle. Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab?
+        examples:
+          accepted:
+            - { answer: 16, seed: 1 }
+          rejected:
+            - { answer: 2, seed: 1 }
+            - { answer: 8, seed: 1 }

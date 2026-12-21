@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Temperatur messen, Absorption, Emission und Transmission."
+recap: [physik/temperatur, physik/absorption-emission-transmission]
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Temperatur messen:** Ich kann Temperaturen mit einem Thermometer messen und in Grad Celsius
+      angeben. **Absorption, Emission, Transmission:** Ich kann Absorption, Emission und Transmission von Strahlung
+      unterscheiden und an Beispielen erklären. In diesem Kapitel kommt die Temperatur in Kelvin dazu.
+  - type: self-test
+    question: Eine Wand in der Sonne wird warm. Was tut sie mit der Strahlung der Sonne?
+    options:
+      - text: Sie nimmt einen Teil auf (Absorption) und wird dadurch wärmer.
+        correct: true
+        info: Aufgenommene Strahlung erwärmt den Körper. Ein Rest wird zurückgeworfen.
+      - text: Sie lässt die Strahlung ganz hindurch (Transmission).
+        correct: false
+        info: Dann würde die Wand nicht warm. Eine Wand ist undurchsichtig, sie lässt Licht nicht hindurch.
+    right: Richtig. Darauf baut die nächste Seite auf.
+    wrong: Wiederhole noch einmal, was Absorption und Transmission heißen.

@@ -1,0 +1,14 @@
+- { theta: 40, tb: 300, richtig: Körper A, fehler: Körper B }
+- { theta: 50, tb: 310, richtig: Körper A, fehler: Körper B }
+- { theta: 30, tb: 290, richtig: Körper A, fehler: Körper B }
+- { theta: 60, tb: 320, richtig: Körper A, fehler: Körper B }
+- { theta: 80, tb: 350, richtig: Körper A, fehler: Körper B }
+- { theta: 25, tb: 290, richtig: Körper A, fehler: Körper B }
+- { theta: 27, tb: 300, richtig: beide gleich, fehler: Körper B }
+- { theta: 37, tb: 310, richtig: beide gleich, fehler: Körper B }
+- { theta: 47, tb: 320, richtig: beide gleich, fehler: Körper B }
+- { theta: 20, tb: 300, richtig: Körper B, fehler: beide gleich }
+- { theta: 30, tb: 310, richtig: Körper B, fehler: beide gleich }
+- { theta: 10, tb: 290, richtig: Körper B, fehler: beide gleich }
+- { theta: 40, tb: 320, richtig: Körper B, fehler: beide gleich }
+- { theta: 0, tb: 280, richtig: Körper B, fehler: beide gleich }

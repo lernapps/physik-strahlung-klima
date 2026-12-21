@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Licht breitet sich geradlinig aus."
+recap: physik/geradlinige-lichtausbreitung
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Geradlinige Lichtausbreitung:** Ich kann erklären, dass sich Licht geradlinig ausbreitet,
+      und Lichtstrahlen zeichnen. Auf den nächsten Seiten kommt dazu die **Wellenlänge**: Sie sagt, wie lang eine Welle
+      ist, und ordnet Licht in ein größeres Spektrum ein.
+  - type: self-test
+    question: Eine Lampe leuchtet durch ein kleines Loch in einer Pappe auf eine Wand. Wie breitet sich das Licht aus?
+    options:
+      - text: In geraden Linien vom Loch zur Wand.
+        correct: true
+        info: Lichtstrahlen verlaufen geradlinig, solange sie nichts ablenkt.
+      - text: Das Licht fließt um die Kanten des Lochs herum.
+        correct: false
+        info: Im Alltag biegt sich Licht an kleinen Löchern nicht sichtbar um. Es bleibt bei geraden Strahlen.
+    right: Richtig. Darauf baut die nächste Seite auf.
+    wrong: Lies noch einmal nach, wie sich Licht ausbreitet, bevor du weitermachst.

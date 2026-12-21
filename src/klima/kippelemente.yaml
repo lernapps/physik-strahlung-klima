@@ -113,16 +113,16 @@ blocks:
         id: spanne-groenland
         text: Für das Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
         options:
-          - text: Genau bei 1,5 K Erwärmung kippt der Eisschild sofort und vollständig.
+          - text: Der Eisschild kippt wohl ungefähr bei 1,5 K und ist danach nach wenigen Jahren verschwunden.
             correct: false
             info: Eine Schätzung ist kein genauer Wert, und das Kippen dauert beim Eisschild Jahrtausende.
-          - text: Unter 0,8 K Erwärmung ist jedes Risiko für den Eisschild sicher ausgeschlossen.
+          - text: Unter 0,8 K Erwärmung ist ein Kippen des Eisschilds ungefähr ausgeschlossen.
             correct: false
             info: Auch eine Untergrenze ist eine Schätzung. Die Forschung hält ein Kippen auch dort nicht für ausgeschlossen.
           - text: Die Schwelle ist nur ungefähr bekannt, sie liegt wohl in dieser Spanne.
             correct: true
             info: Die Spanne zeigt die Unsicherheit. Die 1,5 K sind die beste Schätzung, nicht ein genauer Wert.
-          - text: Der Eisschild kippt irgendwann innerhalb der nächsten 0,8 bis 3 Jahre.
+          - text: Der Eisschild kippt wahrscheinlich irgendwann innerhalb der nächsten 0,8 bis 3 Jahre.
             correct: false
             info: Die Zahlen sind Erwärmung in K, keine Jahre.
         explanation: Eine Spanne sagt, wie unsicher eine Schätzung ist. Unsicherheit heißt nicht, dass es harmlos ist.

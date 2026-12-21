@@ -16,5 +16,11 @@ const naiv: Record<string, Naiv> = {
     const p = w["p"] as { a1: number; a2: number };
     return p.a1 / p.a2;
   },
+  // „Zehn Hundertstel Albedo sind ein Kelvin“: eine Zahl aus dem Alltag statt der Messung am Regler der Seite
+  "albedo-temperatur": (w) => {
+    const p = w["p"] as { a1: number; a2: number };
+    return (p.a1 - p.a2) * -10;
+  },
 };
 export default naiv;
+naiv;

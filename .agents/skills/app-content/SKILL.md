@@ -27,7 +27,18 @@ Kapitel `klima` „Wärmestrahlung und Klima“:
 - `treibhauseffekt`: „… den natürlichen und den menschengemachten Treibhauseffekt erklären.“
 - `kippelemente`: „… erklären, was Kippelemente im Klimasystem sind, und ein Beispiel beschreiben.“
 
-Die Übungs-IDs stehen in den Seiten (`src/<kapitel>/<seite>.yaml`, Abschnitt `uebung`).
+Die Übungs-IDs stehen in den Seiten (`src/<kapitel>/<seite>.yaml`, Abschnitt `uebung`), von leicht nach schwer geordnet:
+
+- `sensoren`: unsichtbare-strahlung, sensor-waehlen (`SpektrumAufgabe` sensor), herdplatte-handykamera, waermebild-fenster, sensor-forscherin.
+- `wellenlaenge`: wellenlaenge-aussagen, wellenlaenge-messen (messen), einheit-umrechnen (generated, Daten im Block), skala-faktor (faktor), striche-zaehlen.
+- `spektrum`: spektrum-aussagen, bereiche-ordnen, quellen-ordnen (ordnen), energie-faktor (generated, `src/data/wellenpaare.yaml`), tempo-strahlung.
+- `mobilfunk-roentgen`: bfs-belege, ben-gleich-gefaehrlich, sar-prozent (generated), energie-ablesen (energie), handy-schlafzimmer.
+- `waermestrahlung`: eiswuerfel-strahlt, heiss-und-kalt, kelvin-vergleich (generated, `src/data/kelvinpaare.yaml`), koerper-wellenlaenge, leistung-vorhersage (`WaermeAufgabe`, „Zusatz für Schnelle“).
+- `strahlungshaushalt`: ausgleich-schritte, bilanz-lesen (`BilanzAufgabe` lesen), flaechen-vergleich (`src/data/flaechenpaare.yaml`), schmelzen-aufnahme (`src/data/schmelzpaare.yaml`), albedo-temperatur (`src/data/albedotemp.yaml`), albedo-vorhersage (albedo).
+- `treibhauseffekt`: natuerlich-menschengemacht, kette-co2, treibhaus-oder-ozon, spanne-sensitivitaet, co2-vorhersage (verdopplung).
+- `kippelemente`: kippen-aussagen, rueckkopplungen, kette-permafrost, spanne-groenland, kugel-rueckwaerts (`KippAufgabe`).
+
+Die richtige Option einer Auswahlfrage steht an wechselnden Stellen und ist nie die längste (Skript-Prüfung beim Bau: Länge und Platz je Frage ansehen).
 
 ## Content structure
 

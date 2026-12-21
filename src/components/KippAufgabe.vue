@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // Aufgabe an der Kipplandschaft. Die Logik steht in KippAufgabe.ts. Die Komponente ist nur die Eingabe: eine Skala des
 // Reglers mit drei nummerierten Stellungen und die Wahl zwischen Zustand A und B. „Prüfen“, die Rückmeldung und „Neue
-// Aufgabe“ kommen vom Explainer. Nach einer richtigen Antwort läuft der Verlauf in Echtzeit: alle 6 s die nächste
+// Aufgabe“ kommen vom Explainer. Nach einer richtigen Antwort läuft der Verlauf in Echtzeit: nach 2 s und 6 s die nächste
 // Stellung, die Kugel rollt, wenn ihre Mulde verschwindet. Am Ende bleibt das Bild stehen.
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Kipplandschaft from "./Kipplandschaft.vue";
@@ -61,8 +61,8 @@ watch(
       anzeige.value = v[v.length - 1] as number;
       return;
     }
-    // Echtzeit: alle 6 s die nächste Stellung
-    v.slice(1).forEach((s, i) => timer.push(setTimeout(() => (anzeige.value = s), (i + 1) * 6000)));
+    // Echtzeit: nach 2 s und 6 s die nächste Stellung
+    v.slice(1).forEach((s, i) => timer.push(setTimeout(() => (anzeige.value = s), (i + 1) * 4000 - 2000)));
   },
 );
 

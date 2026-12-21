@@ -15,7 +15,7 @@ blocks:
           Die Sonne strahlt im Mittel **340 W/m²** auf die Erde (gemittelt über die ganze Kugel, Tag und Nacht). Ein
           Teil wird zurückgeworfen. Das **Rückstrahlvermögen** (**Albedo**) sagt, welcher Anteil: 0,30 heißt 30 %. Den
           Rest nimmt die Erde auf, und sie strahlt Wärme ab. Im **Gleichgewicht** gibt sie genauso viel ab, wie sie
-          aufnimmt. Diese Zeichnung hat noch keine Lufthülle. Stelle die Albedo um und sieh zu: Das Thermometer
+          aufnimmt. Diese Zeichnung hat noch keine Lufthülle (die Luft um die Erde). Stelle die Albedo um und sieh zu: Das Thermometer
           nähert sich dem neuen Gleichgewicht, in sechs Runden zu je 2 s (zusammen 12 s). Sage vorher, in welche Richtung es geht.
       - type: vue-component
         id: bilanz-ohne-luft
@@ -113,6 +113,21 @@ blocks:
         hint: "Wie viel Prozent der Strahlung werden vorher aufgenommen, wie viel nachher?"
         steps:
           - "Vorher werden 1 − {{p.a1}} aufgenommen, nachher 1 − {{p.a2}}. Das Verhältnis ist der Faktor: {{answer}}."
+      - type: generated
+        id: albedo-temperatur
+        given:
+          p: { pick: 1, from: { data: albedotemp } }
+        task:
+          text: "Das Rückstrahlvermögen der Erde ändert sich von {{p.a1}} auf {{p.a2}}, die Erde hat keine Lufthülle. Um wie viel K ändert sich ihre Temperatur im Gleichgewicht? Probiere es am Regler der Seite, Vorzeichen: wärmer plus, kälter minus."
+        answer: { value: "p.dT", compare: { number: { format: decimal, decimals: 1, tolerance: 1.5, unit: K } } }
+        mistakes:
+          - {
+              value: "p.naiv",
+              message: "So klein ist die Änderung nicht. Prüfe am Regler der Seite, um wie viel K sich die Erde ändert, wenn du das Rückstrahlvermögen um 0,1 änderst.",
+            }
+        hint: "Stelle am Regler der Seite die beiden Werte ein und lies die Temperaturen am Thermometer ab. Die Änderung ist der Unterschied."
+        steps:
+          - "Am Regler der Seite liest du bei {{p.a1}} und bei {{p.a2}} die beiden Temperaturen ab. Der Unterschied ist die Änderung: {{answer}} K."
       - type: vue-component
         id: albedo-vorhersage
         component: BilanzAufgabe

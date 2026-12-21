@@ -101,3 +101,48 @@ Bleibt, mit Begründung:
 - **Frage Handy neben dem Kopfkissen** nennt das BfS nicht als Fall; das Urteil folgt aus den BfS-Aussagen zu Abstand und Vorsorge. Die Aufgabe prüft das Urteilen mit Belegen und steht als letzte der Seite.
 - **Ungeprüft laut Prüferin:** DIN-5031-Grenzen des Infrarots, Emissionsgrade, einzelne Albedo-Werte, der Ozon-Zeitverlauf. Alle Zahlen in `Strahlung.ts` sind gerundete Lehrbuchwerte.
 - **`energie-ablesen` auf der Mobilfunk-Seite** nutzt zufällige Zehnerstriche statt Handy gegen Röntgen. Sie prüft den Faktor „je Strich zehnmal“; der Vergleich Handy gegen Röntgen steht in Tabelle und Text.
+
+## Runde 4: Kapitel 1 nach der Überarbeitung (Rohbericht `/tmp/laientest-bericht-4.md`)
+
+Der Prüfer las nur sichtbare Karten. Er sah auf der Seite `sensoren` den Reiter „Ausprobieren“ vor der Übung (der Reiter ist beim Laden offen); die Funde dort sind teils „aus der Seite“. Ergebnis ohne die Seite (richtig von 5): Skala „wievielmal so lang“ 0, SAR in Prozent 0, Energie-Faktor auf der Mobilfunk-Seite 0; µm in nm 5 von 5 (geraten, „mal 1000“ als Zehnerpotenz); Lineal 5 von 5 mit dem Wissen „Berg zu Berg“, das die Aufgabe nicht erklärt (sie soll das Wissen der Seite prüfen); Quellen antippen 4 von 5, davon nur zwei nicht erraten; Sensor-Zeichnung 5 von 5 und 4 von 5, davon 3 nicht erraten (Quellenliste aus dem Reiter gesehen).
+
+| Fund | Maßnahme |
+|---|---|
+| „Mikrowellenherd“ in der Antipp-Aufgabe stand weder auf der Leiste noch in der Tabelle. „Lichtschranke am Tor“ stand nur in der Übung. | Beide stehen jetzt in den Leisten und im `nojs`-Text der Seiten; die Tabelle nennt „Mikrowellen (Handy, Herd)“. |
+| „Was das heißt, steht unter der Leiste“ stimmte nicht. | Der Satz verweist auf den nächsten Abschnitt. |
+| Die beschrifteten Marken liegen drei Striche auseinander, der Text sagte nur „zehnmal je Strich“. | Der Text sagt: „Beschriftet ist nur jeder dritte Strich: Von einer Beschriftung zur nächsten wird die Welle 1000-mal so lang.“ |
+| „dein Wert“ stand weit vom offenen Ring. | Beschriftung „○ dein Wert“ nennt das Zeichen. |
+| Auswahlfragen mit „Alles … nur …“ als Hinweis. | Die falsche Option heißt jetzt „Infrarot ist immer Wärmestrahlung, die man mit der Wärmebildkamera sieht.“ |
+| Rückmeldung zu Lena nennt „10 · 10“; Tabelle der Mobilfunk-Seite bei 360 px 348 px breit. | Die Rückmeldung nennt nur den Fehler; die Tabellen aller Seiten sind bei 360 px so breit wie ihr Rahmen (Messung `table.scrollWidth`). |
+| „Abstand“ (Marie) und „WHO“ standen nicht im Text. | Beide im Text. |
+| „Gamma“ nie erklärt, keine Quelle. | Bleibt: Gamma ist Teil der Leiste (Auftrag: Radio bis Gamma) und steht in der Tabelle der Spektrum-Seite mit Beispiel; ein Urteil zu Gamma und Röntgen gehört in eine andere App. |
+
+Bleibt, mit Begründung:
+
+- Die Rückmeldung bei Mehrfachwahl („Prüfe jede Antwort noch einmal“) ist die der Laufzeit.
+- Auswahlfragen mit klaren Signalen („Alles“, absurde Optionen) sind nicht ganz zu vermeiden; die Aufgaben, die die Regel der Seite prüfen (Skala, Energie-Faktor, SAR, Reihenfolge, Lineal), sind ohne die Seite nicht lösbar.
+
+## Runde 5: Kapitel 2 nach der Überarbeitung (Rohbericht `/tmp/laientest-bericht-5.md`)
+
+Der Prüfer las nur sichtbare Karten; bei einer Strukturabfrage sah er den versteckten Lösungsblock der Ordnen-Aufgabe auf der ersten Seite (sie zählt nur als schwacher Fund).
+
+Ergebnis ohne die Seite: Kelvin-Vergleich 2 von 5 (beide Zufall), Zusatz „16-fach“ 0 von 5, Kugel 3 von 5 (Zufall, die Schwelle war unbekannt). **Funde:** (1) Seite „Strahlungshaushalt“: Zeichnung, Flächenvergleich, Schmelzen und Vorher/nachher waren 20 von 20 ohne Seite lösbar, weil „Rückstrahlvermögen“ und „zurück“ im Wort steht, dass es der zurückgeworfene Anteil ist und Prozentrechnung genügt. (2) Seite „Treibhauseffekt“: Die Erwärmung je Verdopplung (5 von 5) stand in der Frage der Nachbaraufgabe („3 K“). (3) Auswahl- und Ordnen-Aufgaben von Seiten 3 und 4 waren mit Wortwahl („genau“, „immer“) lösbar. (4) Die Ketten (Ordnen) sind durch die Reihenfolge der Sätze lösbar.
+
+| Fund | Maßnahme |
+|---|---|
+| Seite „Strahlungshaushalt“ ohne Seite lösbar (Wort „Rückstrahlvermögen“). | Neue Aufgabe `albedo-temperatur`: „Das Rückstrahlvermögen ändert sich von … auf …, wie viel K ändert sich die Temperatur ohne Lufthülle?“ Die Zahl (etwa 10 K je 0,1) liefert nur der Regler der Seite; wer das Verhältnis nicht kennt, kann sie nicht erraten (Toleranz 1,5 K). Die Aufgaben der Seite gehen von „Pfeile lesen“ über „Flächen vergleichen“ zu „Temperatur ablesen“. |
+| „3 K“ in der Frage der Nachbaraufgabe. | Die Frage nennt keine Zahl mehr („einen besten Wert und eine Spanne“); die Optionen auch nicht. |
+| Wortwahl-Signale („genau“, „immer“). | Alle Optionen der beiden Spanne-Aufgaben haben „wohl“, „wahrscheinlich“ oder „ungefähr“; die falschen sind echte Fehlvorstellungen (kippt sofort, Untergrenze sicher, Einheit Jahre). |
+| Text „Jeder Strich zehnmal“ gegen Skala 10, 10³, 10⁵. | Der Text sagt, dass an der oberen Skala nur jeder zweite Strich beschriftet ist. |
+| Rückmeldung nach „beide gleich“ passte nicht. | Der Lösungsschritt nennt auch den Fall „gleich“. |
+| Kugel: die ersten 6 s zeigten nichts Neues. | Die zweite Stellung erscheint nach 2 s, die dritte nach 6 s. |
+| „Lufthülle“ vor der Erklärung. | „(die Luft um die Erde)“. |
+
+Bleibt, mit Begründung:
+
+- **Ketten ordnen** (Ausgleich nach Albedo, CO₂-Folgen, Dauerfrostboden) und **Treibhausgas gegen Ozonloch**, **Eiswürfel strahlt**, **Auswahl zu Kippelementen**: Diese Bausteine sind Erklär-Bausteine („erklären können“). Die Aufgaben prüfen, ob man die Begründung in der richtigen Reihenfolge bilden kann. Das ist mit Sprachlogik und Nachrichtenwissen teilweise lösbar; die falschen Optionen sind aber die echten Verwechslungen (Ozonloch, „Kälte strahlt“, „Kugel folgt dem Regler“). Eine Aufgabe ohne jede Alltagslogik wäre für „erklären“ keine Erklär-Aufgabe.
+- **Zuordnung Kippelement–Rückkopplung:** Zwei der vier Paare (Amazonas, Atlantik) sind an Stichwörtern erkennbar; Grönland und Westantarktis sind nur über die Seite zu trennen.
+- **Aufgaben mit „Lösung“ nach der ersten falschen Antwort, kurze Rückmeldungen bei Mehrfachwahl:** Laufzeit des Explainers.
+- **Dauer der Kugel in der Übung** (etwa 16 s mit zwei Stellungswechseln und dem Rollen): Sie wird einmal nach einer richtigen Antwort abgespielt und bleibt dann stehen.
+
+Echtzeit (laut Prüfer gemessen): Strahlungsbilanz in Einstieg und Übung 12,0 s (6 Runden zu 2 s), Thermometer läuft gleichmäßig und bleibt am Ende stehen; Strahler 4 s; Kugel im Einstieg etwa 4 s.

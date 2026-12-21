@@ -101,20 +101,20 @@ blocks:
         given:
           p: { pick: 1, from: { data: wellenpaare } }
         task:
-          text: "Strahlung A hat eine Wellenlänge von {{p.a}} µm, Strahlung B von {{p.b}} µm. Wievielmal so viel Energie je Teilchen hat B wie A?"
+          text: "Strahlung A hat eine Wellenlänge von {{p.a}} µm, Strahlung B von {{p.b}} nm. Wievielmal so viel Energie je Teilchen hat B wie A? Hat B weniger, ist die Antwort kleiner als 1."
         answer: { value: "p.f", compare: { number: { format: decimal, decimals: 2, tolerance: 0.01 } } }
         mistakes:
           - {
-              value: "p.b / p.a",
-              message: "Du hast durch die längere Welle geteilt. Die kürzere Welle trägt mehr Energie je Teilchen, nicht weniger.",
+              value: "p.umgekehrt",
+              message: "Du hast das Verhältnis umgedreht. Die kürzere Welle trägt mehr Energie je Teilchen, nicht weniger. Prüfe, welche der beiden Wellen kürzer ist.",
             }
           - {
-              value: "p.a - p.b",
-              message: "Du hast die Längen abgezogen. Die Energie ändert sich mit dem Verhältnis der Wellenlängen, nicht mit ihrem Unterschied.",
+              value: "p.roh",
+              message: "Du hast die Zahlen verglichen, ohne die Einheiten anzugleichen. Rechne zuerst beide Längen in dieselbe Einheit um.",
             }
-        hint: "Halb so lang heißt doppelte Energie. Welcher Bruch der beiden Längen passt dazu?"
+        hint: "Rechne beide Längen in dieselbe Einheit um. Halb so lang heißt doppelt so viel Energie je Teilchen."
         steps:
-          - 'B ist kürzer als A, trägt also mehr Energie je Teilchen. Der Faktor ist das Verhältnis der Wellenlängen: $\frac{{{p.a}}}{{{p.b}}} = {{answer}}$.'
+          - 'B ist {{p.b}} nm = {{p.bmu}} µm lang. Die Energie je Teilchen verhält sich umgekehrt zur Wellenlänge: $\frac{{{p.a}}}{{{p.bmu}}} = {{answer}}$.'
       - type: single-choice
         id: tempo-strahlung
         text: Eine Röntgenwelle und eine Radiowelle laufen durch den luftleeren Raum. Was stimmt?

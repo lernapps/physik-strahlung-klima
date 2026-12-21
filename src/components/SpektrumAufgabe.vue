@@ -2,13 +2,13 @@
 // Aufgaben an der Spektrum-Leiste. Die Logik steht in SpektrumAufgabe.ts. Die Komponente ist nur die Eingabe der
 // Aufgabe: Sie zeigt die Leiste, das Wellenbild oder die Liste und sendet die Antwort mit `answer`; „Prüfen“, die
 // Rückmeldung und „Neue Aufgabe“ kommen vom Explainer.
-import { computed, ref, watch } from "vue";
+import { computed, ref, useId, watch } from "vue";
 import Spektrum from "./Spektrum.vue";
 import { frageText, generate, liesZahl } from "./SpektrumAufgabe.ts";
 
 const props = defineProps<{
-  /** sensor: Sensor wählen; messen: Wellenlänge am Lineal; faktor: wievielmal länger; energie: wievielmal mehr Energie; ordnen: Quellen sortieren. */
-  art: "sensor" | "messen" | "faktor" | "energie" | "ordnen";
+  /** sensor: Sensor wählen; quelle: Strahlung zum Sensor finden; messen: Wellenlänge am Lineal; faktor: wievielmal länger; energie: wievielmal mehr Energie; ordnen: Quellen sortieren. */
+  art: "sensor" | "quelle" | "messen" | "faktor" | "energie" | "ordnen";
   /** Die Frage über der Zeichnung. Die Zahlen stehen in der Zeichnung, nicht hier. */
   frage: string;
   /** Die Nummer der Aufgabe, die der Explainer gibt. */
@@ -19,6 +19,8 @@ const props = defineProps<{
 const emit = defineEmits<{ answer: [string | number | string[] | undefined] }>();
 
 const task = computed(() => generate(props.seed, props));
+/** Eigener Name der Optionsgruppe: Zwei Aufgaben auf einer Seite teilen sich keine Gruppe. */
+const gruppe = useId();
 const text = ref("");
 const gewaehlt = ref<string[]>([]);
 const option = ref<string | undefined>(undefined);
@@ -56,11 +58,16 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
     <p>{{ frageText(task, props) }}</p>
 
     <Spektrum
-      v-if="art === 'sensor'"
-      name="Die Bereiche der Strahlung, kurze Wellen oben. Eine Quelle ist markiert."
+      v-if="art === 'sensor' || art === 'quelle'"
+      :name="
+        art === 'sensor'
+          ? 'Die Bereiche der Strahlung ohne Namen, kurze Wellen oben, das Fenster des Auges benannt. Eine Strahlung X ist markiert.'
+          : 'Die Bereiche der Strahlung ohne Namen, kurze Wellen oben, das Fenster des Auges benannt. Vier Strahlungen sind markiert.'
+      "
       art="baender"
       :marken="task.marken"
       ohne-wert
+      ohne-bereich
     />
     <Spektrum
       v-else-if="art === 'messen'"
@@ -77,12 +84,12 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
       wenig-beschriftung
     />
 
-    <fieldset v-if="art === 'sensor'" class="optionen">
-      <legend>Welcher Sensor?</legend>
+    <fieldset v-if="art === 'sensor' || art === 'quelle'" class="optionen">
+      <legend>{{ art === "sensor" ? "Welcher Sensor?" : "Welche Strahlung?" }}</legend>
       <label v-for="o in task.optionen" :key="o.id" class="option">
         <input
           type="radio"
-          name="sensor"
+          :name="gruppe"
           :value="o.id"
           :checked="option === o.id"
           :disabled="checked"

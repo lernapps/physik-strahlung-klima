@@ -86,33 +86,41 @@ blocks:
       - type: generated
         id: flaechen-vergleich
         given:
-          p: { pick: 1, from: { data: flaechenpaare } }
+          p: { pick: 1, from: { data: flaechentripel } }
         task:
-          text: "Fläche A hat das Rückstrahlvermögen {{p.aA}} und wird von {{p.eA}} W/m² getroffen. Fläche B hat {{p.aB}} und wird von {{p.eB}} W/m² getroffen. Welche Fläche nimmt mehr Strahlung auf?"
-        answer: { value: "p.richtig", compare: { choice: [Fläche A, Fläche B] } }
+          text: "Fläche A hat das Rückstrahlvermögen {{p.aA}} und wird von {{p.eA}} W/m² getroffen, Fläche B hat {{p.aB}} und {{p.eB}} W/m², Fläche C hat {{p.aC}} und {{p.eC}} W/m². Ordne die Flächen nach der Strahlung, die sie aufnehmen: die größte zuerst."
+        answer: { value: "p.richtig", compare: order }
         mistakes:
           - {
-              value: "p.naiv",
-              message: "Du hast nur auf das Rückstrahlvermögen geachtet. Wie viel aufgenommen wird, hängt auch davon ab, wie viel auf die Fläche trifft. Rechne für beide: Einstrahlung mal der Anteil, der bleibt.",
+              value: "p.nachE",
+              message: "Du hast nur darauf geachtet, wie viel auf die Flächen trifft. Ein Teil davon wird zurückgeworfen. Rechne für jede Fläche: Einstrahlung mal der Anteil, der bleibt.",
             }
-        hint: "Wie viel Prozent bleiben bei jeder Fläche, und wie viele W/m² sind das?"
+          - {
+              value: "p.nachA",
+              message: "Du hast nur auf das Rückstrahlvermögen geachtet. Wie viel aufgenommen wird, hängt auch davon ab, wie viel auf die Fläche trifft. Rechne für jede Fläche: Einstrahlung mal der Anteil, der bleibt.",
+            }
+        hint: "Wie viel bleibt bei jeder Fläche, und wie viele W/m² sind das?"
         steps:
-          - "Aufgenommen wird Strahlung mal (1 minus Albedo): A nimmt {{p.eA}} · (1 − {{p.aA}}) auf, B nimmt {{p.eB}} · (1 − {{p.aB}}) auf. Die größere Zahl gewinnt."
+          - "Aufgenommen wird Einstrahlung mal (1 − Albedo): A nimmt {{p.aufA}} W/m² auf, B {{p.aufB}} W/m², C {{p.aufC}} W/m²."
       - type: generated
         id: schmelzen-aufnahme
         given:
           p: { pick: 1, from: { data: schmelzpaare } }
         task:
-          text: "Eine Eisfläche hat das Rückstrahlvermögen {{p.a1}}. Sie schmilzt, danach ist das Rückstrahlvermögen {{p.a2}}. Wievielmal so viel Strahlung nimmt die Fläche danach auf?"
-        answer: { value: "p.f", compare: { number: { format: decimal, decimals: 2, tolerance: 0.05 } } }
+          text: "Eine Eisfläche hat das Rückstrahlvermögen {{p.a1}}. Sie schmilzt, danach ist das Rückstrahlvermögen {{p.a2}}. Wievielmal so viel Strahlung nimmt die Fläche danach auf? Auf zwei Stellen nach dem Komma."
+        answer: { value: "p.f", compare: { number: { format: decimal, decimals: 2, tolerance: 0.02 } } }
         mistakes:
           - {
               value: "p.naiv",
               message: "Du hast die Rückstrahlvermögen durcheinander geteilt. Aufgenommen wird nicht das Rückstrahlvermögen, sondern der Rest. Vergleiche, wie viel vorher und nachher aufgenommen wird.",
             }
-        hint: "Wie viel Prozent der Strahlung werden vorher aufgenommen, wie viel nachher?"
+          - {
+              value: "p.kehr",
+              message: "Du hast vorher durch nachher geteilt. Gefragt ist, wievielmal so viel die Fläche danach aufnimmt: nachher durch vorher.",
+            }
+        hint: "Welcher Anteil der Strahlung wird vorher aufgenommen, welcher nachher?"
         steps:
-          - "Vorher werden 1 − {{p.a1}} aufgenommen, nachher 1 − {{p.a2}}. Das Verhältnis ist der Faktor: {{answer}}."
+          - "Vorher werden 1 − {{p.a1}} aufgenommen, nachher 1 − {{p.a2}}. Nachher durch vorher ist der Faktor: {{answer}}."
       - type: generated
         id: albedo-temperatur
         given:
@@ -123,7 +131,7 @@ blocks:
         mistakes:
           - {
               value: "p.naiv",
-              message: "So klein ist die Änderung nicht. Prüfe am Regler der Seite, um wie viel K sich die Erde ändert, wenn du das Rückstrahlvermögen um 0,1 änderst.",
+              message: "Du hast je Hundertstel des Rückstrahlvermögens ein Kelvin gerechnet. So einfach ist es nicht: Stelle am Regler der Seite beide Werte ein und lies die Temperaturen ab.",
             }
         hint: "Stelle am Regler der Seite die beiden Werte ein und lies die Temperaturen am Thermometer ab. Die Änderung ist der Unterschied."
         steps:

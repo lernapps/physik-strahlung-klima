@@ -1,26 +1,32 @@
-import type { Naiv } from "./typ.ts";
+import type { NaivEintrag, Wert } from "./typ.ts";
 
-const naiv: Record<string, Naiv> = {
-  // „Die größere Zahl ist die höhere Temperatur“, ohne °C und K zu unterscheiden: 300 K ist mehr als 40 °C
-  "kelvin-vergleich": (w) => {
-    const p = w["p"] as { theta: number; tb: number };
-    return p.theta > p.tb ? "Körper A" : "Körper B";
+const p = (w: Record<string, Wert>): Record<string, Wert> => w["p"] as Record<string, Wert>;
+
+const naiv: Record<string, NaivEintrag> = {
+  "kelvin-vergleich": {
+    // „Die größere Zahl ist die höhere Temperatur“, ohne °C und K zu unterscheiden
+    "nach den Zahlen": (w) => p(w)["roh"] as Wert,
+    // Die Reihenfolge des Textes
+    "wie im Text": () => ["Körper A", "Körper B", "Körper C"],
   },
-  // „Die Fläche mit dem kleineren Rückstrahlvermögen nimmt mehr auf“, ohne zu beachten, wie viel auftrifft
-  "flaechen-vergleich": (w) => {
-    const p = w["p"] as { aA: number; aB: number };
-    return p.aA < p.aB ? "Fläche A" : "Fläche B";
+  "flaechen-vergleich": {
+    // „Wo mehr auftrifft, wird mehr aufgenommen“
+    "nach der Einstrahlung": (w) => p(w)["nachE"] as Wert,
+    // „Die Fläche mit dem kleineren Rückstrahlvermögen nimmt mehr auf“
+    "nach dem Rückstrahlvermögen": (w) => p(w)["nachA"] as Wert,
+    "wie im Text": () => ["Fläche A", "Fläche B", "Fläche C"],
   },
-  // „Das Verhältnis der Rückstrahlvermögen ist das Verhältnis der Aufnahmen“: Aufgenommen wird aber der Rest
-  "schmelzen-aufnahme": (w) => {
-    const p = w["p"] as { a1: number; a2: number };
-    return p.a1 / p.a2;
+  "schmelzen-aufnahme": {
+    // „Das Verhältnis der Rückstrahlvermögen ist das Verhältnis der Aufnahmen“: Aufgenommen wird aber der Rest
+    "Albedos geteilt": (w) => Number(p(w)["a1"]) / Number(p(w)["a2"]),
+    // „Vorher durch nachher“ beim richtigen Anteil
+    "vorher durch nachher": (w) => (1 - Number(p(w)["a1"])) / (1 - Number(p(w)["a2"])),
   },
-  // „Zehn Hundertstel Albedo sind ein Kelvin“: eine Zahl aus dem Alltag statt der Messung am Regler der Seite
-  "albedo-temperatur": (w) => {
-    const p = w["p"] as { a1: number; a2: number };
-    return (p.a1 - p.a2) * -10;
+  "albedo-temperatur": {
+    // „Ein Hundertstel Albedo ist ein Kelvin“ mit der Richtung des Alltags (heller heißt kälter)
+    "1 K je Hundertstel": (w) => (Number(p(w)["a1"]) - Number(p(w)["a2"])) * 100,
+    // „Zehn Hundertstel Albedo sind ein Kelvin“
+    "1 K je Zehntel": (w) => (Number(p(w)["a1"]) - Number(p(w)["a2"])) * 10,
   },
 };
 export default naiv;
-naiv;

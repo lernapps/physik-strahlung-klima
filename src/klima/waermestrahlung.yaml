@@ -91,18 +91,18 @@ blocks:
       - type: generated
         id: kelvin-vergleich
         given:
-          p: { pick: 1, from: { data: kelvinpaare } }
+          p: { pick: 1, from: { data: kelvinkoerper } }
         task:
-          text: "Körper A hat eine Temperatur von {{p.theta}} °C, Körper B von {{p.tb}} K. Welcher strahlt mehr Wärmestrahlung ab?"
-        answer: { value: "p.richtig", compare: { choice: [Körper A, Körper B, beide gleich] } }
+          text: "Körper A hat {{p.a}} {{p.ea}}, Körper B hat {{p.b}} {{p.eb}}, Körper C hat {{p.c}} {{p.ec}}. Ordne sie nach der Wärmestrahlung, die sie abgeben: die stärkste zuerst."
+        answer: { value: "p.richtig", compare: order }
         mistakes:
           - {
-              value: "p.fehler",
-              message: "Du hast die Zahlen verglichen, aber eine ist in °C und die andere in K. Rechne beide in K um, dann vergleichst du.",
+              value: "p.roh",
+              message: "Du hast die Zahlen verglichen, aber einige sind in °C und andere in K. Rechne alle in K um, dann vergleichst du.",
             }
-        hint: "Wie rechnest du °C in K um?"
+        hint: "Wie rechnest du °C in K um? Wer die höhere Temperatur in K hat, strahlt mehr ab."
         steps:
-          - "Körper A hat {{p.theta}} °C + 273 = {{p.theta}} + 273 K. Vergleiche das mit {{p.tb}} K. Der Körper mit der höheren Temperatur in K strahlt mehr ab, bei gleicher Temperatur strahlen beide gleich viel."
+          - "In K: Körper A {{p.ka}} K, Körper B {{p.kb}} K, Körper C {{p.kc}} K (°C + 273). Je höher die Temperatur in K, desto mehr Wärmestrahlung."
       - type: ordering
         id: koerper-wellenlaenge
         text: Ordne die Körper nach der Wellenlänge ihrer stärksten Strahlung, die kürzeste zuerst.

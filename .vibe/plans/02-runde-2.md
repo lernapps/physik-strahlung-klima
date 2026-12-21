@@ -37,6 +37,8 @@ bleiben gleich.
 - Naiver Löser je Generator als Export `naiv(task)` in jedem Logikmodul; für `generated`-Blöcke bleibt
   `test/naiv/<kapitel>.ts`. Zusätzlich prüft ein Test je Generator mehrere naive Strategien (konstante Antwort,
   größte Zahl, Alltagsregel): Keine darf über 30 % richtig liegen, außer bei zwei Antworten (dort Zufall 50 %). (guess)
+- Kein `scope` in `src/app.yaml`, wie in Runde 1: keine `open-task`, kein Fremdmaterial.
+- Die Laufzeit speichert keine Antworten von Übungen (nur Tutor-Wahl, Videos, Selbsteinschätzung); ein alter Stand kann eine Übung mit neuer Antwortform darum nicht brechen. Geprüft wird es trotzdem im Browser.
 
 ## Notes
 
@@ -181,13 +183,13 @@ Gepäckkontrolle: Lehrbuchwissen, Wellenlängen gerundet).
 - [x] (skipped: Branch runde-2 laut Auftrag des Orchestrators, schon angelegt und mit dem Plan gepusht) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
 - [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Gemeinsam: Test-Helfer für mehrere naive Strategien je Generator (je ≥70 % falsch, keine konstante Antwort über 30 %) für Komponenten und generated-Blöcke; alter Stand im localStorage bricht keine Seite. Kein Sub-Agent (gemeinsame Dateien).
-- [ ] Musterseite spektrum/sensoren: Geschichte für die Spektrum-Leiste (Bänder), Sensor-Pool mit fünf Antworten je ≤25 %, neue Quellen auf der Leiste, nichts Ungenutztes. Kein Sub-Agent.
+- [x] Gemeinsam: Test-Helfer für mehrere naive Strategien je Generator (je ≥70 % falsch, keine konstante Antwort über 30 %) für Komponenten und generated-Blöcke; alter Stand im localStorage bricht keine Seite. Kein Sub-Agent (gemeinsame Dateien).
+- [x] Musterseite spektrum/sensoren: Geschichte für die Spektrum-Leiste (Bänder), Sensor-Pool mit fünf Antworten je ≤25 %, neue Quellen auf der Leiste, nichts Ungenutztes. Kein Sub-Agent.
 - [ ] spektrum/wellenlaenge: Geschichte für Skala und Wellenbild, einheit-umrechnen in beide Richtungen, messen mit ≥67 Aufgaben. Kein Sub-Agent.
 - [ ] spektrum/spektrum und mobilfunk-roentgen: energie-faktor mit B kürzer oder länger, sar-prozent mit ≥67 Werten, nichts Ungenutztes. Kein Sub-Agent.
 - [ ] klima/waermestrahlung: Geschichte für den Wärmestrahler, kelvin-vergleich ausgeglichen mit ≥67 Paaren, WaermeAufgabe mit mehr Fällen. Kein Sub-Agent.

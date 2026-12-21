@@ -97,26 +97,26 @@ blocks:
       - type: generated
         id: einheit-umrechnen
         given:
-          x: { oneOf: [8, 9, 10, 11, 12, 13, 14] }
+          p: { pick: 1, from: { data: einheitpaare } }
         task:
-          text: "Eine Welle der Wärmestrahlung ist {{x}} µm lang. Wie viele Nanometer sind das?"
-        answer: { value: "x * 1000", compare: { number: { format: integer, unit: nm } } }
+          text: "Eine Welle ist {{p.x}} {{p.von}} lang. Wie viel {{p.nach}} sind das?"
+        answer: { value: "p.wert", compare: { number: { format: decimal, decimals: 4 } } }
         mistakes:
           - {
-              value: "x * 10",
-              message: "Du hast mit 10 gerechnet wie von Zentimeter zu Millimeter. Von µm zu nm geht es aber in Tausenderschritten.",
+              value: "p.umgekehrt",
+              message: "Du hast in die falsche Richtung gerechnet. In der kleineren Einheit ist die Zahl größer, in der größeren kleiner.",
             }
           - {
-              value: "x * 100",
-              message: "Zwischen µm und nm liegt mehr als der Faktor 100. Jede dieser Einheiten ist tausendmal so klein wie die vorige.",
+              value: "p.schritte",
+              message: "Die Zahl der Tausenderschritte stimmt nicht. Zähle die Stufen auf der Leiter pm, nm, µm, mm, m zwischen den beiden Einheiten.",
             }
           - {
-              value: "x / 1000",
-              message: "Du hast in die falsche Richtung umgerechnet. Ein nm ist kleiner als ein µm, es sind also mehr nm als µm.",
+              value: "p.zehn",
+              message: "Du hast mit 10 je Stufe gerechnet wie von Zentimeter zu Millimeter. Zwischen pm, nm, µm, mm und m ist jede Stufe ein Faktor 1000.",
             }
-        hint: "Von µm zu nm: Wie viele nm passen in 1 µm?"
+        hint: "Wie viele Stufen liegen auf der Leiter pm, nm, µm, mm, m zwischen den beiden Einheiten, und wird die Zahl größer oder kleiner?"
         steps:
-          - "{{x}} µm = {{x}} · 1000 nm = {{answer}} nm, denn 1 µm sind 1000 nm."
+          - "Jede Stufe der Leiter pm, nm, µm, mm, m ist ein Faktor 1000. Von {{p.von}} zu {{p.nach}}: {{p.x}} {{p.von}} = {{answer}} {{p.nach}}."
       - type: vue-component
         id: skala-faktor
         component: SpektrumAufgabe

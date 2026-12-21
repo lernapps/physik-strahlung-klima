@@ -1,12 +1,82 @@
-- { a: 6, b: 4, f: 1.5 }
-- { a: 10, b: 4, f: 2.5 }
-- { a: 9, b: 6, f: 1.5 }
-- { a: 12, b: 5, f: 2.4 }
-- { a: 15, b: 6, f: 2.5 }
-- { a: 8, b: 5, f: 1.6 }
-- { a: 7, b: 2, f: 3.5 }
-- { a: 9, b: 4, f: 2.25 }
-- { a: 14, b: 8, f: 1.75 }
-- { a: 20, b: 8, f: 2.5 }
-- { a: 18, b: 8, f: 2.25 }
-- { a: 10, b: 8, f: 1.25 }
+# Strahlung A in µm, B in nm. f = Energie je Teilchen von B durch die von A = λA/λB (B halb so lang: doppelt).
+# umgekehrt: λB/λA; roh: die Zahlen ohne Umrechnen, größere durch kleinere; bmu: B in µm (für den Lösungsweg).
+- { a: 1, b: 250, f: 4, umgekehrt: 0.25, roh: 250, bmu: 0.25 }
+- { a: 1.2, b: 600, f: 2, umgekehrt: 0.5, roh: 500, bmu: 0.6 }
+- { a: 2.4, b: 1000, f: 2.4, umgekehrt: 0.416667, roh: 416.6667, bmu: 1 }
+- { a: 6, b: 1500, f: 4, umgekehrt: 0.25, roh: 250, bmu: 1.5 }
+- { a: 1, b: 500, f: 2, umgekehrt: 0.5, roh: 500, bmu: 0.5 }
+- { a: 6, b: 2000, f: 3, umgekehrt: 0.333333, roh: 333.3333, bmu: 2 }
+- { a: 0.6, b: 200, f: 3, umgekehrt: 0.333333, roh: 333.3333, bmu: 0.2 }
+- { a: 2, b: 400, f: 5, umgekehrt: 0.2, roh: 200, bmu: 0.4 }
+- { a: 2.4, b: 300, f: 8, umgekehrt: 0.125, roh: 125, bmu: 0.3 }
+- { a: 3, b: 750, f: 4, umgekehrt: 0.25, roh: 250, bmu: 0.75 }
+- { a: 4, b: 800, f: 5, umgekehrt: 0.2, roh: 200, bmu: 0.8 }
+- { a: 1, b: 400, f: 2.5, umgekehrt: 0.4, roh: 400, bmu: 0.4 }
+- { a: 5, b: 2500, f: 2, umgekehrt: 0.5, roh: 500, bmu: 2.5 }
+- { a: 0.5, b: 250, f: 2, umgekehrt: 0.5, roh: 500, bmu: 0.25 }
+- { a: 2, b: 250, f: 8, umgekehrt: 0.125, roh: 125, bmu: 0.25 }
+- { a: 5, b: 4000, f: 1.25, umgekehrt: 0.8, roh: 800, bmu: 4 }
+- { a: 1.2, b: 300, f: 4, umgekehrt: 0.25, roh: 250, bmu: 0.3 }
+- { a: 2.4, b: 800, f: 3, umgekehrt: 0.333333, roh: 333.3333, bmu: 0.8 }
+- { a: 5, b: 2000, f: 2.5, umgekehrt: 0.4, roh: 400, bmu: 2 }
+- { a: 0.8, b: 250, f: 3.2, umgekehrt: 0.3125, roh: 312.5, bmu: 0.25 }
+- { a: 1.5, b: 300, f: 5, umgekehrt: 0.2, roh: 200, bmu: 0.3 }
+- { a: 1.2, b: 250, f: 4.8, umgekehrt: 0.208333, roh: 208.3333, bmu: 0.25 }
+- { a: 4, b: 2500, f: 1.6, umgekehrt: 0.625, roh: 625, bmu: 2.5 }
+- { a: 0.5, b: 200, f: 2.5, umgekehrt: 0.4, roh: 400, bmu: 0.2 }
+- { a: 1.2, b: 750, f: 1.6, umgekehrt: 0.625, roh: 625, bmu: 0.75 }
+- { a: 2, b: 800, f: 2.5, umgekehrt: 0.4, roh: 400, bmu: 0.8 }
+- { a: 2.4, b: 1500, f: 1.6, umgekehrt: 0.625, roh: 625, bmu: 1.5 }
+- { a: 3, b: 800, f: 3.75, umgekehrt: 0.266667, roh: 266.6667, bmu: 0.8 }
+- { a: 5, b: 1000, f: 5, umgekehrt: 0.2, roh: 200, bmu: 1 }
+- { a: 6, b: 3000, f: 2, umgekehrt: 0.5, roh: 500, bmu: 3 }
+- { a: 0.8, b: 500, f: 1.6, umgekehrt: 0.625, roh: 625, bmu: 0.5 }
+- { a: 2.4, b: 750, f: 3.2, umgekehrt: 0.3125, roh: 312.5, bmu: 0.75 }
+- { a: 2, b: 500, f: 4, umgekehrt: 0.25, roh: 250, bmu: 0.5 }
+- { a: 1.5, b: 400, f: 3.75, umgekehrt: 0.266667, roh: 266.6667, bmu: 0.4 }
+- { a: 3, b: 1500, f: 2, umgekehrt: 0.5, roh: 500, bmu: 1.5 }
+- { a: 1.5, b: 200, f: 7.5, umgekehrt: 0.133333, roh: 133.3333, bmu: 0.2 }
+- { a: 1.5, b: 500, f: 3, umgekehrt: 0.333333, roh: 333.3333, bmu: 0.5 }
+- { a: 3, b: 400, f: 7.5, umgekehrt: 0.133333, roh: 133.3333, bmu: 0.4 }
+- { a: 2.4, b: 600, f: 4, umgekehrt: 0.25, roh: 250, bmu: 0.6 }
+- { a: 0.6, b: 500, f: 1.2, umgekehrt: 0.833333, roh: 833.3333, bmu: 0.5 }
+- { a: 0.5, b: 2000, f: 0.25, umgekehrt: 4, roh: 4000, bmu: 2 }
+- { a: 1.2, b: 3000, f: 0.4, umgekehrt: 2.5, roh: 2500, bmu: 3 }
+- { a: 3, b: 5000, f: 0.6, umgekehrt: 1.666667, roh: 1666.6667, bmu: 5 }
+- { a: 0.6, b: 1000, f: 0.6, umgekehrt: 1.666667, roh: 1666.6667, bmu: 1 }
+- { a: 1.5, b: 5000, f: 0.3, umgekehrt: 3.333333, roh: 3333.3333, bmu: 5 }
+- { a: 2.4, b: 3000, f: 0.8, umgekehrt: 1.25, roh: 1250, bmu: 3 }
+- { a: 0.5, b: 1000, f: 0.5, umgekehrt: 2, roh: 2000, bmu: 1 }
+- { a: 0.6, b: 800, f: 0.75, umgekehrt: 1.333333, roh: 1333.3333, bmu: 0.8 }
+- { a: 0.8, b: 2500, f: 0.32, umgekehrt: 3.125, roh: 3125, bmu: 2.5 }
+- { a: 6, b: 8000, f: 0.75, umgekehrt: 1.333333, roh: 1333.3333, bmu: 8 }
+- { a: 1, b: 2500, f: 0.4, umgekehrt: 2.5, roh: 2500, bmu: 2.5 }
+- { a: 1, b: 2000, f: 0.5, umgekehrt: 2, roh: 2000, bmu: 2 }
+- { a: 1.5, b: 2000, f: 0.75, umgekehrt: 1.333333, roh: 1333.3333, bmu: 2 }
+- { a: 0.8, b: 1000, f: 0.8, umgekehrt: 1.25, roh: 1250, bmu: 1 }
+- { a: 1.2, b: 2000, f: 0.6, umgekehrt: 1.666667, roh: 1666.6667, bmu: 2 }
+- { a: 2.4, b: 4000, f: 0.6, umgekehrt: 1.666667, roh: 1666.6667, bmu: 4 }
+- { a: 0.6, b: 3000, f: 0.2, umgekehrt: 5, roh: 5000, bmu: 3 }
+- { a: 2, b: 4000, f: 0.5, umgekehrt: 2, roh: 2000, bmu: 4 }
+- { a: 1.2, b: 2500, f: 0.48, umgekehrt: 2.083333, roh: 2083.3333, bmu: 2.5 }
+- { a: 4, b: 5000, f: 0.8, umgekehrt: 1.25, roh: 1250, bmu: 5 }
+- { a: 4, b: 8000, f: 0.5, umgekehrt: 2, roh: 2000, bmu: 8 }
+- { a: 0.8, b: 2000, f: 0.4, umgekehrt: 2.5, roh: 2500, bmu: 2 }
+- { a: 3, b: 6000, f: 0.5, umgekehrt: 2, roh: 2000, bmu: 6 }
+- { a: 0.8, b: 4000, f: 0.2, umgekehrt: 5, roh: 5000, bmu: 4 }
+- { a: 0.6, b: 2500, f: 0.24, umgekehrt: 4.166667, roh: 4166.6667, bmu: 2.5 }
+- { a: 2.4, b: 8000, f: 0.3, umgekehrt: 3.333333, roh: 3333.3333, bmu: 8 }
+- { a: 1, b: 5000, f: 0.2, umgekehrt: 5, roh: 5000, bmu: 5 }
+- { a: 1.2, b: 6000, f: 0.2, umgekehrt: 5, roh: 5000, bmu: 6 }
+- { a: 1.2, b: 5000, f: 0.24, umgekehrt: 4.166667, roh: 4166.6667, bmu: 5 }
+- { a: 0.6, b: 2000, f: 0.3, umgekehrt: 3.333333, roh: 3333.3333, bmu: 2 }
+- { a: 0.6, b: 1200, f: 0.5, umgekehrt: 2, roh: 2000, bmu: 1.2 }
+- { a: 1.2, b: 1500, f: 0.8, umgekehrt: 1.25, roh: 1250, bmu: 1.5 }
+- { a: 1.2, b: 4000, f: 0.3, umgekehrt: 3.333333, roh: 3333.3333, bmu: 4 }
+- { a: 2.4, b: 6000, f: 0.4, umgekehrt: 2.5, roh: 2500, bmu: 6 }
+- { a: 1, b: 4000, f: 0.25, umgekehrt: 4, roh: 4000, bmu: 4 }
+- { a: 0.6, b: 750, f: 0.8, umgekehrt: 1.25, roh: 1250, bmu: 0.75 }
+- { a: 2, b: 8000, f: 0.25, umgekehrt: 4, roh: 4000, bmu: 8 }
+- { a: 1.5, b: 3000, f: 0.5, umgekehrt: 2, roh: 2000, bmu: 3 }
+- { a: 2.4, b: 5000, f: 0.48, umgekehrt: 2.083333, roh: 2083.3333, bmu: 5 }
+- { a: 3, b: 4000, f: 0.75, umgekehrt: 1.333333, roh: 1333.3333, bmu: 4 }

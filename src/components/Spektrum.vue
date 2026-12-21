@@ -14,6 +14,7 @@ import {
   entzerren,
   erfasst,
   lage,
+  lageText,
   laenge,
 } from "./Strahlung.ts";
 
@@ -37,6 +38,8 @@ const props = defineProps<{
   ohneWert?: boolean;
   /** Nur der Strich „1 m“ trägt eine Beschriftung (in Aufgaben, die die Skala lesen lassen). */
   wenigBeschriftung?: boolean;
+  /** Bereiche ohne Namen (in Aufgaben, die die Lage auf der Leiste lesen lassen); das Fenster des Auges bleibt benannt. */
+  ohneBereich?: boolean;
   /** Das Wellenbild mit Lineal der Ansicht „welle“: Wellenlänge und Lage des ersten Bergs in cm, Zahl der Wellen. */
   welle?: { laenge: number; start: number; zahl: number };
 }>();
@@ -162,7 +165,9 @@ const beschreibung = computed(() => {
   if (props.art === "welle") return `${props.name}`;
   const teile = alleMarken.value.map(
     (m) =>
-      `${m.name}${props.ohneWert ? "" : `, Wellenlänge ${laenge(m.lambda)}`}, im Bereich ${bandVon(m.lambda).name}`,
+      `${m.name}${props.ohneWert ? "" : `, Wellenlänge ${laenge(m.lambda)}`}, ${
+        props.ohneBereich ? lageText(bandVon(m.lambda).id) : `im Bereich ${bandVon(m.lambda).name}`
+      }`,
   );
   return `${props.name}${teile.length > 0 ? ` Marken: ${teile.join("; ")}.` : ""}`;
 });
@@ -189,7 +194,8 @@ const beschreibung = computed(() => {
       <ol class="baender">
         <li v-for="z in zeilen" :key="z.band.id" :class="['band', z.band.id === 'sichtbar' ? 'fenster' : 'nur']">
           <span class="bname"
-            >{{ z.band.name }}<span v-if="z.band.id === 'sichtbar'" class="tag"> (Fenster des Auges)</span></span
+            >{{ ohneBereich && z.band.id !== "sichtbar" ? "Bereich ?" : z.band.name
+            }}<span v-if="z.band.id === 'sichtbar'" class="tag"> (Fenster des Auges)</span></span
           >
           <span class="inhalt">
             <span v-for="m in z.marken" :key="m.name" class="marke">

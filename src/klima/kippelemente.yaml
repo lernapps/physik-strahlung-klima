@@ -94,14 +94,14 @@ blocks:
         text: Ordne jedem Kippelement die Rückkopplung zu, die es antreibt.
         pairs:
           - left: Grönland-Eisschild
-            right: Die Oberfläche sinkt in tiefere, wärmere Luft und taut stärker.
+            right: Tiefere Oberfläche, wärmere Luft
           - left: Westantarktis
-            right: Warmes Wasser taut das Eis von unten, und das Eis rutscht schneller ins Meer.
+            right: Warmes Meerwasser taut von unten
           - left: Amazonas-Regenwald
-            right: Bäume geben weniger Wasser an die Luft ab, es regnet weniger, mehr Bäume sterben.
+            right: Weniger Wasserdampf, weniger Regen
           - left: Atlantikströmung
-            right: Süßwasser macht das Wasser leichter, die Strömung bringt weniger Salz nach Norden, und das Wasser wird noch süßer.
-        explanation: Bei jedem Kippelement verstärkt die erste Folge sich selbst. Das macht das Kippen aus.
+            right: Weniger Salz, schwächere Strömung
+        explanation: "Grönland: Taut die Oberfläche, liegt sie in wärmerer Luft. Westantarktis: Warmes Meerwasser taut das Eis von unten. Amazonas: Weniger Bäume geben weniger Wasserdampf ab, es regnet weniger. Atlantik: Süßwasser macht das Wasser leichter, die Strömung bringt weniger Salz nach Norden. Jede Folge verstärkt sich selbst."
       - type: ordering
         id: kette-permafrost
         text: Auch der Dauerfrostboden ist ein Kippelement. Ordne die Kette der Selbstverstärkung.

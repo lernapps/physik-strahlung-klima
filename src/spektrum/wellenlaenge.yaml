@@ -12,8 +12,10 @@ blocks:
           Nach dieser Seite kannst du Strahlung mit ihrer Wellenlänge beschreiben. Du weißt schon, dass jeder Sensor
           nur einen Bereich erfasst. Jetzt fragst du, was die Bereiche unterscheidet.
 
-          Strahlung breitet sich als Welle aus. Die **Wellenlänge** ist der Abstand von einem Wellenberg bis zum
-          nächsten Wellenberg. Hier misst du sie an einem Lineal: Die Punkte markieren Berge und Täler.
+          Stell dir vor, du schwingst das Ende eines langen Seils auf und ab. Über das Seil laufen Berge und Täler.
+          Schwingst du schneller, liegen die Berge enger. Ein Foto friert die Welle ein, und mit einem Lineal daneben
+          misst du den Abstand von einem Berg zum nächsten: die **Wellenlänge**. Auch Strahlung breitet sich als
+          Welle aus. Das Bild zeigt so ein Foto über einem Lineal in cm, die Punkte markieren Berge und Täler.
       - type: vue-component
         id: welle-lineal
         component: Spektrum
@@ -26,11 +28,14 @@ blocks:
           Abstand von Berg zu Berg ist 3 cm, das ist die Wellenlänge.
       - type: text
         text: |
-          Die Wellen der Strahlung sind sehr verschieden lang: von Bruchteilen eines Atoms bis zu Kilometern. Für die
-          kurzen gibt es kleine Einheiten: 1 µm (Mikrometer) ist ein Tausendstel mm, 1 nm (Nanometer) ein Tausendstel
-          µm und 1 pm (Pikometer) ein Tausendstel nm. Die Leiste hat jetzt eine **Skala**. Die Striche sind keine
-          gleichen Längen: **Von Strich zu Strich wird die Wellenlänge zehnmal so lang.** Beschriftet ist nur jeder dritte Strich: Von einer Beschriftung zur nächsten wird die Welle 1000-mal so lang. Stelle den Regler: Die Marke „dein Wert“ wandert, der Bereich wechselt, das
-          Wellenbild wird enger oder weiter.
+          Die Wellen der Strahlung sind sehr verschieden lang: von Bruchteilen eines Atoms bis zu Kilometern. Stell dir
+          vor, du willst eine Ameise, ein Haus und einen Berg auf ein Blatt zeichnen, alle im selben Maßstab: Die
+          Ameise wäre unsichtbar klein. Darum hat die Leiste jetzt eine **Skala**, auf der gleiche Abstände nicht gleiche
+          Längen sind: **Von Strich zu Strich wird die Wellenlänge zehnmal so lang.** Für die kurzen Wellen gibt es
+          kleine Einheiten: 1 µm (Mikrometer), 1 nm (Nanometer) und 1 pm (Pikometer). Beschriftet ist jeder dritte
+          Strich: Von einer Beschriftung zur nächsten wird die Welle 1000-mal so lang. Die Rauten zeigen die
+          Fernbedienung, den WLAN-Router und die Wärmestrahlung des Menschen. Stelle den Regler: Die Marke „dein Wert“
+          wandert, der Bereich wechselt, das Wellenbild wird enger oder weiter.
       - type: vue-component
         id: leiste-skala
         component: Spektrum
@@ -49,9 +54,11 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jede der kleinen Einheiten ist tausendmal so klein wie die vorige: 1 mm sind 1000 µm, 1 µm sind 1000 nm, 1 nm
-          sind 1000 pm. Licht hat Wellenlängen von einigen hundert nm. Das Wellenbild der Leiste ist gestaucht: Es zeigt
-          nur, dass kürzere Wellen enger liegen.
+          Die Einheiten bilden eine **Leiter**: m, mm, µm, nm, pm. Jede Stufe ist ein Faktor 1000: 1 m sind
+          1000 mm, 1 mm sind 1000 µm, 1 µm sind 1000 nm, 1 nm sind 1000 pm. Gehst du zur kleineren Einheit,
+          wird die Zahl größer (3 µm = 3000 nm), zur größeren kleiner. Über zwei Stufen ist der Faktor
+          1000 · 1000 = 1 000 000. Das Wellenbild der Leiste ist gestaucht: Kürzere
+          Wellen liegen enger.
       - type: note
         title: Merke
         blocks:
@@ -108,15 +115,15 @@ blocks:
             }
           - {
               value: "p.schritte",
-              message: "Die Zahl der Tausenderschritte stimmt nicht. Zähle die Stufen auf der Leiter pm, nm, µm, mm, m zwischen den beiden Einheiten.",
+              message: "Die Zahl der Tausenderschritte stimmt nicht. Zähle die Stufen auf der Leiter m, mm, µm, nm, pm zwischen den beiden Einheiten.",
             }
           - {
               value: "p.zehn",
-              message: "Du hast mit 10 je Stufe gerechnet wie von Zentimeter zu Millimeter. Zwischen pm, nm, µm, mm und m ist jede Stufe ein Faktor 1000.",
+              message: "Du hast mit 10 je Stufe gerechnet wie von Zentimeter zu Millimeter. Zwischen m, mm, µm, nm und pm ist jede Stufe ein Faktor 1000.",
             }
-        hint: "Wie viele Stufen liegen auf der Leiter pm, nm, µm, mm, m zwischen den beiden Einheiten, und wird die Zahl größer oder kleiner?"
+        hint: "Wie viele Stufen liegen auf der Leiter m, mm, µm, nm, pm zwischen den beiden Einheiten, und wird die Zahl größer oder kleiner?"
         steps:
-          - "Jede Stufe der Leiter pm, nm, µm, mm, m ist ein Faktor 1000. Von {{p.von}} zu {{p.nach}}: {{p.x}} {{p.von}} = {{answer}} {{p.nach}}."
+          - "Jede Stufe der Leiter m, mm, µm, nm, pm ist ein Faktor 1000. Von {{p.von}} zu {{p.nach}}: {{p.x}} {{p.von}} = {{answer}} {{p.nach}}."
       - type: vue-component
         id: skala-faktor
         component: SpektrumAufgabe

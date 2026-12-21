@@ -12,6 +12,11 @@ blocks:
           Nach dieser Seite kannst du beschreiben, wie viel Energie die Erde von der Sonne aufnimmt und wie viel sie
           abgibt, und was das Rückstrahlvermögen damit zu tun hat. Du kennst Wärmestrahlung und das Spektrum.
 
+          Stell dir die Erde wie ein Konto vor. Die Sonne zahlt jede Sekunde Energie ein, die Erde gibt Energie als
+          Wärmestrahlung aus. Kommt mehr herein als hinaus, wächst der Kontostand: Die Erde wird wärmer. Geht mehr
+          hinaus, wird sie kälter. Die **Strahlungsbilanz** unten zeigt dieses Konto mit Pfeilen: Je dicker der
+          Pfeil, desto mehr Energie. Das Thermometer zeigt den Kontostand, die Temperatur.
+
           Die Sonne strahlt im Mittel **340 W/m²** auf die Erde (gemittelt über die ganze Kugel, Tag und Nacht). Ein
           Teil wird zurückgeworfen. Das **Rückstrahlvermögen** (**Albedo**) sagt, welcher Anteil: 0,30 heißt 30 %. Den
           Rest nimmt die Erde auf, und sie strahlt Wärme ab. Im **Gleichgewicht** gibt sie genauso viel ab, wie sie
@@ -38,6 +43,10 @@ blocks:
           **Aufgenommen = Sonne · (1 − Albedo).** Nimmt die Erde mehr auf, als sie abgibt, wird sie wärmer und strahlt
           dadurch mehr ab, bis beides gleich ist. Nimmt sie weniger auf, kühlt sie ab. Helle Flächen werfen viel
           zurück, dunkle nehmen viel auf.
+
+          Ein Beispiel mit einer Fläche: Auf ein Feld treffen 500 W/m², seine Albedo ist 0,2. Es nimmt
+          500 · (1 − 0,2) = 400 W/m² auf. Gibt es gerade 380 W/m² ab, nimmt es 20 W/m² mehr auf, als es abgibt, und
+          wird wärmer. Im Gleichgewicht gibt es genau die 400 W/m² ab, die es aufnimmt.
       - type: table
         caption: Rückstrahlvermögen einiger Flächen
         header: [Fläche, Albedo]
@@ -75,14 +84,14 @@ blocks:
         component: BilanzAufgabe
         props:
           art: lesen
-          frage: Die Zeichnung zeigt, wie viel die Sonne einstrahlt, was zurückgeworfen wird und was die Erde abgibt. Was geschieht danach mit der Temperatur der Erde?
+          frage: Die Zeichnung zeigt, wie viel die Sonne einstrahlt, welcher Anteil zurückgeworfen wird und was die Erde abgibt. Um wie viel W/m² nimmt die Erde mehr auf, als sie abgibt?
         examples:
           accepted:
-            - { answer: sinkt, seed: 1 }
-            - { answer: steigt, seed: 2 }
+            - { answer: 5, seed: 1 }
+            - { answer: -15, seed: 2 }
           rejected:
-            - { answer: steigt, seed: 1 }
-            - { answer: gleich, seed: 2 }
+            - { answer: 124, seed: 1 }
+            - { answer: 15, seed: 2 }
       - type: generated
         id: flaechen-vergleich
         given:
@@ -141,10 +150,10 @@ blocks:
         component: BilanzAufgabe
         props:
           art: albedo
-          frage: Das Rückstrahlvermögen ändert sich von „vorher“ auf „nachher“. Die Sonne strahlt gleich stark. Was passiert mit der Erde?
+          frage: Das Rückstrahlvermögen der Erde ändert sich von „vorher“ auf „nachher“, die Sonne strahlt weiter 340 W/m² ein. Wie viel W/m² gibt die Erde ab, wenn sie wieder im Gleichgewicht ist?
         examples:
           accepted:
-            - { answer: richtig, seed: 1 }
+            - { answer: 238, seed: 1 }
           rejected:
-            - { answer: umgekehrt, seed: 1 }
-            - { answer: gleich, seed: 1 }
+            - { answer: 187, seed: 1 }
+            - { answer: 340, seed: 1 }

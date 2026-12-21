@@ -18,17 +18,15 @@ const props = defineProps<{
   /** Ob der Explainer die Antwort geprüft hat. */
   checked: boolean;
 }>();
-const emit = defineEmits<{ answer: [string | number | undefined] }>();
+const emit = defineEmits<{ answer: [number | undefined] }>();
 
 const task = computed(() => generate(props.seed, props));
 const text = ref("");
-const option = ref<string | undefined>(undefined);
-const antwort = ref<string | number | undefined>(undefined);
+const antwort = ref<number | undefined>(undefined);
 watch(
   () => props.seed,
   () => {
     text.value = "";
-    option.value = undefined;
     antwort.value = undefined;
   },
 );
@@ -37,11 +35,6 @@ function eingabe(e: Event): void {
   const z = liesZahl(text.value);
   antwort.value = z;
   emit("answer", z);
-}
-function waehle(id: string): void {
-  option.value = id;
-  antwort.value = id;
-  emit("answer", id);
 }
 
 // Nach einer richtigen Antwort ändert sich die Erde; vorher steht sie im Zustand „vorher“.
@@ -154,22 +147,14 @@ const plaetze = computed(() => {
       </text>
     </svg>
 
-    <fieldset v-if="art !== 'verdopplung'" class="optionen">
-      <legend>{{ art === "lesen" ? "Die Temperatur der Erde" : "Was passiert?" }}</legend>
-      <label v-for="o in task.optionen" :key="o.id" class="option">
-        <input
-          type="radio"
-          name="bilanz"
-          :value="o.id"
-          :checked="option === o.id"
-          :disabled="checked"
-          @change="waehle(o.id)"
-        />
-        <span>{{ o.text }}</span>
-      </label>
-    </fieldset>
-    <label v-else class="zahl">
-      <span>Deine Antwort in K (mit Vorzeichen)</span>
+    <label class="zahl">
+      <span>{{
+        art === "verdopplung"
+          ? "Deine Antwort in K (mit Vorzeichen)"
+          : art === "lesen"
+            ? "Deine Antwort in W/m² (mit Vorzeichen)"
+            : "Deine Antwort in W/m²"
+      }}</span>
       <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="checked" @input="eingabe" />
     </label>
 

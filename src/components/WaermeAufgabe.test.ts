@@ -9,6 +9,7 @@ import {
   generate,
   mistakes,
   naiv,
+  naive,
   params,
   reason,
   show,
@@ -17,6 +18,7 @@ import {
   wrong,
 } from "./WaermeAufgabe.ts";
 import { leistung } from "./Strahlung.ts";
+import { pruefeNaiv, verschiedene } from "../../test/naivPruefung.ts";
 
 const seeds = Array.from({ length: 67 }, (_, i) => i + 1);
 const props = { art: "vorhersage" as const, frage: "Frage?" };
@@ -43,9 +45,18 @@ test("die Lösung folgt aus dem Verhältnis der Leistungen bei den Temperaturen 
   }
 });
 
-test("der naive Löser („doppelt so heiß, doppelt so viel“) liegt immer falsch", () => {
-  const falsch = seeds.filter((s) => !check(generate(s, props), naiv(generate(s, props)))).length;
-  expect(falsch / seeds.length).toBeGreaterThanOrEqual(0.7);
+// Jede Regel ohne die Seite, auch die festen Zahlen der Seite (16 und 81), liegt auf mindestens 70 % falsch
+pruefeNaiv("vorhersage", (s) => generate(s, props), check, naive, [16, 81, 2, 4]);
+
+// Die Skala in K hat Striche alle 100 K: Ablesbar sind Vielfache von 50 K. Das gibt 45 Paare, mehr nicht; die
+// Nummern 1 bis 67 zeigen sie alle.
+test("die Nummern 1 bis 67 zeigen alle 45 ablesbaren Paare", () => {
+  expect(
+    verschiedene(
+      (s) => generate(s, props),
+      (t) => `${t.T1}-${t.T2}`,
+    ),
+  ).toBe(45);
 });
 
 test("die Rückmeldung nennt die Lösung nicht und es gibt zu jedem typischen Fehler eine Antwort", () => {

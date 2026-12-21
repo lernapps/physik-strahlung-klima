@@ -37,6 +37,9 @@ bleiben gleich.
 - Naiver Löser je Generator als Export `naiv(task)` in jedem Logikmodul; für `generated`-Blöcke bleibt
   `test/naiv/<kapitel>.ts`. Zusätzlich prüft ein Test je Generator mehrere naive Strategien (konstante Antwort,
   größte Zahl, Alltagsregel): Keine darf über 30 % richtig liegen, außer bei zwei Antworten (dort Zufall 50 %). (guess)
+- Sensor-Aufgaben: Leiste ohne Namen der Bereiche (`ohneBereich`), Strahlung ohne Namen der Quelle; sonst löst man aus dem Alltag oder am Wort. (guess)
+- Bilanz lesen, Albedo-Vorhersage: Zahl statt Auswahl; Kelvin und Flächen: Ordnen von drei; Kugel: Zustand je Stellung. Grund: Bei drei Antworten trifft eine feste Antwort mindestens ein Drittel. (guess)
+- Wärmestrahler-Aufgabe: 45 ablesbare Paare (Vielfache von 50 K), nicht 67: Die Skala gibt nicht mehr her.
 - Kein `scope` in `src/app.yaml`, wie in Runde 1: keine `open-task`, kein Fremdmaterial.
 - Die Laufzeit speichert keine Antworten von Übungen (nur Tutor-Wahl, Videos, Selbsteinschätzung); ein alter Stand kann eine Übung mit neuer Antwortform darum nicht brechen. Geprüft wird es trotzdem im Browser.
 

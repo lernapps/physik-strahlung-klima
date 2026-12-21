@@ -12,8 +12,13 @@ blocks:
           Nach dieser Seite kannst du beschreiben, wie ein Körper Wärmestrahlung abgibt und wie das mit seiner
           Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der ersten Seite und die Temperatur in °C.
 
+          Stell dir vor, du schaltest eine Herdplatte ein und hältst die Hand darüber. Erst spürst du Wärme, sehen
+          kannst du nichts. Nach einer Weile glüht die Platte dunkelrot. Sie hat schon vorher gestrahlt, nur
+          unsichtbar. Der **Wärmestrahler** unten ist so eine
+          Platte, deren Temperatur du einstellst.
+
           Für den Vergleich brauchst du die Temperatur in **Kelvin** (K): **K = °C + 273**. Ein Eiswürfel (0 °C) hat
-          273 K, ein Mensch (37 °C) 310 K. Der Regler stellt die Temperatur eines Strahlers ein. Die obere Skala
+          273 K, ein Mensch (37 °C) 310 K. Der Regler und die Knöpfe stellen die Temperatur des Strahlers ein. Die obere Skala
           zeigt, wie viel Leistung je m² er abstrahlt (so viele Watt Strahlung gehen von einem Quadratmeter seiner Oberfläche aus), die untere, bei welcher Wellenlänge die Strahlung am
           stärksten ist. Beide Skalen wachsen in Zehnerschritten: Jeder Strich ist zehnmal so viel wie der davor, an der oberen Skala ist nur jeder zweite beschriftet. Sage vorher, was die
           Leistung tut, wenn du die Temperatur in K verdoppelst, und prüfe es: zum Beispiel von 300 K auf 600 K.

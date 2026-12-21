@@ -9,6 +9,7 @@ import {
   generate,
   mistakes,
   naiv,
+  naive,
   params,
   reason,
   show,
@@ -17,6 +18,8 @@ import {
   wrong,
 } from "./BilanzAufgabe.ts";
 import type { Art } from "./BilanzAufgabe.ts";
+import { SONNE } from "./Strahlung.ts";
+import { pruefeNaiv } from "../../test/naivPruefung.ts";
 
 const ARTEN: Art[] = ["lesen", "albedo", "verdopplung"];
 const seeds = Array.from({ length: 67 }, (_, i) => i + 1);
@@ -37,11 +40,6 @@ for (const art of ARTEN) {
     }
   });
 
-  test(`${art}: der naive Löser liegt auf den meisten Aufgaben falsch`, () => {
-    const falsch = seeds.filter((seed) => !check(gen(art, seed), naiv(gen(art, seed)))).length;
-    expect(falsch / seeds.length).toBeGreaterThanOrEqual(0.7);
-  });
-
   test(`${art}: die Rückmeldung nennt die Lösung nicht, die Tutor-Tabelle passt zur Prüfung`, () => {
     for (const seed of seeds) {
       const task = gen(art, seed);
@@ -50,7 +48,6 @@ for (const art of ARTEN) {
         const grund = reason(task, antwort, props(art));
         expect(grund).toBeTruthy();
         if (typeof task.richtig === "number") expect(grund).not.toMatch(/\d/);
-        if (art === "lesen" && task.richtig !== "gleich") expect(grund).not.toContain(String(task.richtig));
       }
       for (const platz of template(props(art), "de").match(/\{(\w+)\}/g) ?? [])
         expect(params(task, props(art), "de")).toHaveProperty(platz.slice(1, -1));
@@ -65,27 +62,29 @@ for (const art of ARTEN) {
   });
 }
 
-test("lesen: aufgenommen und abgegeben bestimmen die Richtung, die Aufgabentexte nennen keine Zahl", () => {
+// Naive Strategien ohne die Seite, je mindestens 70 % falsch; feste Zahlen der Seite eingeschlossen
+for (const art of ARTEN)
+  pruefeNaiv(art, (s) => gen(art, s), check, naive[art], art === "verdopplung" ? [3, -3, 6] : [0, 238, 340]);
+
+test("lesen: Überschuss = Sonne · (1 − Albedo) − Abgabe, ein Viertel ohne Überschuss, mindestens 67 Aufgaben", () => {
   for (const seed of seeds) {
     const t = gen("lesen", seed);
-    const diff = Number(t.daten["aufgenommen"]) - Number(t.daten["abgabe"]);
-    expect(t.richtig).toBe(diff > 0 ? "steigt" : diff < 0 ? "sinkt" : "gleich");
+    expect(t.richtig).toBe(Math.round(SONNE * (1 - Number(t.daten["albedo"]))) - Number(t.daten["abgabe"]));
     expect(Number(t.daten["ein"]) - Number(t.daten["zurueck"])).toBe(Number(t.daten["aufgenommen"]));
   }
-  expect(new Set(seeds.map((s) => gen("lesen", s).richtig)).size).toBe(3);
+  const viele = Array.from({ length: 400 }, (_, i) => i + 1);
+  expect(new Set(viele.map((s) => JSON.stringify(gen("lesen", s).daten))).size).toBeGreaterThanOrEqual(67);
 });
 
-test("albedo: kleineres Rückstrahlvermögen heißt wärmer, die Optionen sind ähnlich lang, die richtige wechselt den Platz", () => {
-  const plaetze = new Set<number>();
+test("albedo: Abgabe im neuen Gleichgewicht = Sonne · (1 − Albedo nachher), beide Richtungen, mindestens 67 Paare", () => {
   for (const seed of seeds) {
     const t = gen("albedo", seed);
-    expect(t.form).toBe(Number(t.daten["nachher"]) < Number(t.daten["vorher"]) ? "waermer" : "kaelter");
+    expect(t.richtig).toBe(Math.round(SONNE * (1 - Number(t.daten["nachher"]))));
     expect((Number(t.daten["nach"]) - Number(t.daten["von"])) * (t.form === "waermer" ? 1 : -1)).toBeGreaterThan(0);
-    const laengen = t.optionen.map((o) => o.text.length);
-    expect(Math.max(...laengen) - Math.min(...laengen)).toBeLessThan(25);
-    plaetze.add(t.optionen.findIndex((o) => o.id === "richtig"));
   }
-  expect(plaetze.size).toBeGreaterThan(2);
+  expect(new Set(seeds.map((s) => gen("albedo", s).form)).size).toBe(2);
+  const viele = Array.from({ length: 400 }, (_, i) => i + 1);
+  expect(new Set(viele.map((s) => JSON.stringify(gen("albedo", s).daten))).size).toBeGreaterThanOrEqual(67);
 });
 
 test("verdopplung: das Modell gibt je Verdopplung etwa 3 K, die Antwort stimmt auf einen halben Kelvin mit 3 mal der Zahl der Verdopplungen", () => {
@@ -97,7 +96,7 @@ test("verdopplung: das Modell gibt je Verdopplung etwa 3 K, die Antwort stimmt a
   }
 });
 
-test("die Zeichnung der Art lesen rendert Pfeile mit Zahlen und Optionen", async () => {
+test("die Zeichnung der Art lesen rendert Pfeile mit Zahlen und ein Zahlenfeld", async () => {
   const { default: BilanzAufgabe } = await import(/* @vite-ignore */ datei);
   const html: string = await renderToString(
     createSSRApp(BilanzAufgabe, { ...props("lesen"), seed: 1, checked: false }),
@@ -105,7 +104,8 @@ test("die Zeichnung der Art lesen rendert Pfeile mit Zahlen und Optionen", async
   const t = gen("lesen", 1);
   expect(html).toContain(`>${String(t.daten["abgabe"])}<`);
   expect(html).toContain("zurück");
-  expect((html.match(/type="radio"/g) ?? []).length).toBe(3);
+  expect(html).toContain('inputmode="decimal"');
+  expect(html).not.toContain('type="radio"');
 });
 
 test("die Zeichnung der Art verdopplung zeigt die Skala in ppm und vorher/nachher", async () => {

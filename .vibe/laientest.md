@@ -146,3 +146,51 @@ Bleibt, mit Begründung:
 - **Dauer der Kugel in der Übung** (etwa 16 s mit zwei Stellungswechseln und dem Rollen): Sie wird einmal nach einer richtigen Antwort abgespielt und bleibt dann stehen.
 
 Echtzeit (laut Prüfer gemessen): Strahlungsbilanz in Einstieg und Übung 12,0 s (6 Runden zu 2 s), Thermometer läuft gleichmäßig und bleibt am Ende stehen; Strahler 4 s; Kugel im Einstieg etwa 4 s.
+
+# Runde 2
+
+Auftrag: schwerere Übungen, Komponenten mit Geschichte einführen, gleich nutzen, nichts Ungenutztes. Prüfer: frische
+Sub-Agenten ohne Kontext. Der Laie bekam nur Adresse, Klassenstufe und die Brief-Vorlage (`lernapps-learner-check`,
+`page.md`), dazu die Regel: erst die Übungen lösen (5 Nummern je Übung), dann die Seite lesen, kein Quelltext. Die
+Fachprüfung bekam die Vorlage `subject.md`.
+
+## Naiver Löser (vor dem Laientest)
+
+Jeder Generator hat mehrere naive Strategien (Alltagsregel, feste Antwort jeder Option, größte und erste Zahl des
+Textes); jede liegt auf mindestens 70 % der Nummern 1 bis 67 falsch (`test/naivPruefung.ts`, `test/naiv.test.ts`).
+Folge: Auswahl mit zwei oder drei Antworten geht nicht (eine feste Antwort trifft mindestens ein Drittel). Darum:
+Bilanz lesen und Albedo-Vorhersage sind Zahlen, Kelvin und Flächen sind Ordnen von drei, die Kugel hat eine Antwort je
+Stellung (acht Folgen), der Sensor fünf gleich verteilte Antworten.
+
+## Kapitel 1, Musterseite `spektrum/sensoren`
+
+Ohne die Seite gelöst (von 5): `sensor-waehlen` 1 (geraten), `sensor-forscherin` 3 (UV „neben dem Licht“ und Röntgen
+„ganz oben“ aus dem Alltag), `herdplatte-handykamera` ja (Alltag), Mehrfachwahl nein, Fenster nein.
+
+| Fund | Maßnahme |
+|---|---|
+| Laie: `sensor-forscherin` mit UV und Röntgen aus dem Alltag lösbar. Fach: Röntgenfilm wird auch von Licht und UV geschwärzt. | Röntgenfilm raus aus der Umkehraufgabe; Handykamera und Wärmebildkamera doppelt so oft wie die UV-Testkarte. Tabelle: „Röntgenfilm (in lichtdichter Hülle)“. |
+| Fach: Wärmestrahlung „nur im äußeren Teil“ widerspricht der eigenen Definition. | Info neu: Die Wärmebildkamera erfasst das Wärme-Infrarot, in dem Körper bei Alltagstemperatur strahlen. |
+| Fach: Eine eben ausgeschaltete Platte glüht vielleicht noch. Laie: ohne Seite lösbar. | Platte „seit einer Viertelstunde aus, noch warm“; neue Optionen mit echten Verwechslungen („Infrarot wie die Fernbedienung, nur zu schwach“, „Kamera zeigt Infrarot nur im Dunkeln“). |
+| Laie und Fach: Fenster-Aufgabe steht wörtlich im Text. | Neue Aufgabe „Fehler finden“: Im Winter leuchten die Fenster im Wärmebild heller; Lisa meint, die Kamera sehe die Stube. |
+| Laie: Hinweis „Zeilen zählen“ nur im Text; bei 1280 px fehlt die Leiste in der Übung, die Rückmeldung sagt „oben“. | Hinweis steht in beiden Fragen; Rückmeldung verweist auf „die Leiste im Abschnitt Ausprobieren“. |
+| Laie: Gamma, Radio und das Fenster des Auges ohne Quelle; Nachtsicht-Lampe unbekannt; warum strahlt ein kalter Eiswürfel? | Sonnenlicht und UKW-Radiosender auf der Leiste und im Text; Gamma im Text („keiner der vier Sensoren“); Nachtsicht-Lampe erklärt; „Kalt heißt nur kälter als wir, auch Eis hat eine Temperatur.“ |
+| Laie: Vorhersage ohne Ort. | „Überlege zuerst …, dann schalte sie ein.“ Die Vorhersage bleibt im Kopf: Die Seite hat kein Feld dafür. |
+| Laie: Text und Merke wiederholen sich (Bereich, Bienen). | Merke gekürzt; die Bienen-Option der Mehrfachwahl ersetzt durch die Nachtsicht-Lampe. |
+| Fach: Marke im Wärme-Infrarot bei 37 µm liegt außerhalb der Kamera (8–14 µm). | Die Marke liegt bei 10 µm. |
+
+Bleibt, mit Begründung:
+
+- **`sensor-waehlen` hat je Antwort nur eine Zeile** (fünf Aufgaben, die sich in der Reihenfolge der Optionen
+  unterscheiden). Das ist der Kern der Seite (Bereich → Sensor); mehr Zeilen gibt die Leiste nicht her. Ohne die Seite
+  1 von 5.
+- **`unsichtbare-strahlung` (Mehrfachwahl)** ist eine Einstiegsfrage zum Wiedergeben, an Alltagssätzen teilweise
+  lösbar; die falsche Option „Infrarot ist immer Wärmestrahlung“ fängt die Fehlvorstellung der Seite.
+- **Rückmeldung nach „Richtig!“ bei nummerierten Aufgaben** und „Prüfe jede Antwort noch einmal“ bei Mehrfachwahl:
+  Laufzeit des Explainers.
+- **„Worum geht es?“** nennt die ganze App (Strahlungsbilanz, CO₂): Text der Startseite, gehört nicht zur Seite.
+- Anteil über Wiederholen (Fachprüfung): vorher 1 von 5; nach der Überarbeitung Herdplatte, Fenster (Fehler finden)
+  und beide Leisten-Aufgaben anwenden, die Mehrfachwahl wiederholt.
+
+Messung 360 px: je Übung Nummern 1 bis 5, Seite mit eingeschalteter Handykamera bei 360 und 1280 px: kein
+waagerechtes Scrollen (scrollWidth = Breite), nichts überlappt.

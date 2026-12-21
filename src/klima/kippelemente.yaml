@@ -9,12 +9,15 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du erklären, was Kippelemente im Klimasystem sind, und ein Beispiel beschreiben. Du
-          kennst die Bilanz der Erde, das Rückstrahlvermögen und den Treibhauseffekt.
+          Nach dieser Seite kannst du erklären, was Kippelemente im Klimasystem sind, und ein Beispiel beschreiben.
 
-          Die Kugel liegt in Zustand A. Der Regler steht für den Antrieb, zum Beispiel die Erwärmung. Schiebe ihn
-          langsam nach rechts. Sage vorher, wann die Kugel in Zustand B rollt. Schiebe ihn dann langsam zurück und
-          sieh, wo sie wieder in Zustand A rollt. Das Rollen dauert einige Sekunden und läuft in Echtzeit.
+          Stell dir eine Eierschachtel mit zwei Mulden vor, in der linken liegt eine Murmel. Hebst du die Schachtel
+          links etwas an, bleibt die Murmel in ihrer Mulde. Hebst du weiter, wird die Mulde so flach, dass sie
+          hinüberrollt. Senkst du sie wieder, bleibt die Murmel drüben.
+
+          Die **Kipplandschaft** ist so eine Schachtel: linke Mulde Zustand A, rechte Mulde Zustand B. Der Regler
+          steht für den Antrieb, zum Beispiel die Erwärmung. Sage vorher, wann die Kugel nach B rollt, und schiebe ihn
+          langsam nach rechts. Schiebe ihn dann zurück: Wo rollt sie wieder nach A?
       - type: vue-component
         id: kipp-landschaft
         component: Kipplandschaft
@@ -33,14 +36,14 @@ blocks:
       - type: text
         text: |
           Ein **Kippelement** ist ein Teil des Klimasystems, der ab einer **Schwelle** in einen anderen Zustand kippt,
-          weil sich die Änderung dann selbst verstärkt. Das Bild zeigt das Prinzip. Bei kleinen Änderungen bleibt die
-          Kugel in A. Bei etwa 8 verschwindet ihre Mulde, und sie rollt nach B. **Zurück** rollt sie erst bei etwa 2: Den Regler
-          wieder auf 5 zu stellen, reicht nicht. Beim Klima heißt das, dass eine Folge sich nicht einfach umkehrt, wenn
-          die Erwärmung wieder sinkt.
+          weil sich die Änderung dann selbst verstärkt. Bei etwa 8 verschwindet die Mulde A, und die Kugel rollt nach
+          B. **Zurück** rollt sie erst bei etwa 2. Beim Klima kehrt
+          sich eine Folge nicht einfach um, wenn die Erwärmung wieder sinkt. Bei mehreren Stellungen gehst du Stellung
+          für Stellung vor: Wo liegt die Kugel gerade, und verschwindet jetzt ihre Mulde?
 
           **Beispiel Grönland-Eisschild:** Taut die Oberfläche, liegt sie tiefer, und tiefer ist die Luft wärmer. Dadurch
-          taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das Meereis hat eine solche Rückkopplung, ist aber kein Kippelement, weil es ohne Schwelle wächst und schrumpft: Weniger Eis
-          wirft weniger Sonne zurück, das Wasser wird wärmer, es gibt noch weniger Eis.
+          taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das Meereis hat eine Rückkopplung (weniger Eis wirft weniger Sonne zurück, das Wasser wird
+          wärmer), ist aber kein Kippelement: Es hat keine Schwelle.
       - type: table
         caption: Kippelemente, Schwelle der Erwärmung und Spanne (Schätzungen)
         header: [Kippelement, Schätzung, Spanne]
@@ -55,8 +58,7 @@ blocks:
           Die Zahlen sind die Erwärmung gegenüber der Zeit vor der Industrie, ab der ein Kippen möglich wird (Armstrong
           McKay u. a., Science 2022). Sie sind **Schätzungen mit großer Spanne**: Niemand kennt die Schwelle genau.
           Die Erwärmung betrug 2011 bis 2020 etwa 1,1 K, 2024 etwa 1,5 K. Bei Grönland, Korallenriffen und Westantarktis
-          liegt das schon in der Spanne. Der IPCC hält abrupte Änderungen für möglich, auch wenn sie weniger
-          wahrscheinlich sind als allmähliche. Das Kippen dauert verschieden lang: bei der Atlantikströmung Jahrzehnte,
+          liegt das schon in der Spanne. Das Kippen dauert verschieden lang: bei der Atlantikströmung Jahrzehnte,
           beim Eisschild Jahrtausende. Einen Zusammenbruch der Atlantikströmung vor 2100 hält der IPCC mit mittlerem
           Vertrauen für nicht zu erwarten.
       - type: note
@@ -64,8 +66,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Kleine Änderungen können große Folgen haben, wenn eine Schwelle überschritten wird. Der Weg zurück liegt
-              woanders als der Weg hin. Die Schwellen sind unsicher, darum spricht die Unsicherheit für eine möglichst niedrige Erwärmung.
+              Hinter einer Schwelle haben kleine Änderungen große Folgen, und der Weg zurück liegt woanders als der
+              Weg hin. Die Schwellen sind unsicher: Das spricht für eine möglichst niedrige Erwärmung.
   - type: section
     id: uebung
     title: Übung
@@ -131,11 +133,11 @@ blocks:
         component: KippAufgabe
         props:
           art: rueckwaerts
-          frage: Die Kugel beginnt in Zustand A. Der Regler läuft nacheinander über die drei nummerierten Stellungen.
+          frage: Die Kugel beginnt in Zustand A. Der Regler läuft nacheinander über die drei nummerierten Stellungen. Wo liegt die Kugel nach jeder Stellung?
         examples:
           accepted:
-            - { answer: rechts, seed: 1 }
-            - { answer: links, seed: 2 }
+            - { answer: [links, links, links], seed: 1 }
+            - { answer: [links, rechts, rechts], seed: 2 }
           rejected:
-            - { answer: links, seed: 1 }
-            - { answer: rechts, seed: 2 }
+            - { answer: [rechts, links, links], seed: 1 }
+            - { answer: [rechts, rechts, rechts], seed: 2 }

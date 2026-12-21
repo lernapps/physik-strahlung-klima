@@ -17,7 +17,7 @@ blocks:
         id: leiste-spektrum
         component: Spektrum
         props:
-          name: Die Skala der Wellenlänge von 1 pm bis 1 km mit allen Bereichen und acht Geräten, kurze Wellen oben.
+          name: Die Skala der Wellenlänge von 1 pm bis 1 km mit allen Bereichen und neun Geräten, kurze Wellen oben.
           art: skala
           geraete: [radiosender, handy, mikrowelle, radar, mensch, fernbedienung, sonne, sonnenbrand, zahnarzt]
           energie: true
@@ -50,8 +50,10 @@ blocks:
 
           Strahlung kommt in kleinen Portionen, den **Teilchen der Strahlung** (Photonen). Wie viel **Energie je
           Teilchen** eine Strahlung trägt, hängt von der Wellenlänge ab: Je kürzer die Welle, desto mehr Energie. Halb
-          so lang heißt doppelt so viel Energie, ein Zehntel so lang heißt zehnmal so viel. Auf der Leiste steht oben
-          die Strahlung mit viel Energie je Teilchen.
+          so lang heißt doppelt so viel Energie, ein Zehntel so lang heißt zehnmal so viel. Stehen die Längen in
+          verschiedenen Einheiten, rechne sie zuerst in eine Einheit um: 2 µm und 500 nm sind 2000 nm und 500 nm, die
+          kürzere hat viermal so viel Energie je Teilchen. Auf der Leiste steht oben die Strahlung mit viel Energie je
+          Teilchen.
       - type: note
         title: Merke
         blocks:

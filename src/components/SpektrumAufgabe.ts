@@ -102,6 +102,7 @@ const TAKT: readonly SensorAntwort[] = [
 
 /** Eine Wellenlänge in der Mitte eines Bereichs (auf der Leiste zählt nur die Zeile). */
 const mitteVon = (id: BandId): number => {
+  if (id === "waerme") return 1e-5; // 10 µm: dort, wo die Wärmebildkamera misst
   const b = BAENDER.find((x) => x.id === id) as (typeof BAENDER)[number];
   return Math.sqrt(b.von * b.bis);
 };
@@ -126,12 +127,17 @@ function sensorNaiv(task: Task): Answer {
   return zeile(task.daten["band"] as BandId) > zeile("sichtbar") ? "waermebild" : "uvkarte";
 }
 
-/** Für „quelle“: der Sensor und die Bereiche, die er nicht erfasst (die Handykamera erfasst auch das Licht). */
+/**
+ * Für „quelle“: der Sensor und die Bereiche, die er nicht erfasst. Handykamera und Wärmebildkamera kommen doppelt so oft
+ * wie die UV-Testkarte: Ultraviolett neben dem Licht kennt man aus dem Alltag. Der Röntgenfilm fehlt, denn echter Film
+ * wird auch von Licht und Ultraviolett geschwärzt (er liegt darum in einer lichtdichten Hülle).
+ */
 const QUELLE_SENSOREN: readonly { sensor: Exclude<SensorAntwort, typeof KEINER>; nicht: BandId[] }[] = [
   { sensor: "handykamera", nicht: ["roentgen", "uv", "waerme", "mikro", "radio"] },
   { sensor: "waermebild", nicht: ["roentgen", "uv", "nahir", "mikro", "radio"] },
+  { sensor: "handykamera", nicht: ["roentgen", "uv", "waerme", "mikro", "radio"] },
   { sensor: "uvkarte", nicht: ["roentgen", "nahir", "waerme", "mikro", "radio"] },
-  { sensor: "roentgenfilm", nicht: ["uv", "nahir", "waerme", "mikro", "radio"] },
+  { sensor: "waermebild", nicht: ["roentgen", "uv", "nahir", "mikro", "radio"] },
 ];
 
 function quelleAufgabe(seed: number): Task {
@@ -432,16 +438,16 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
     case "sensor": {
       const lage = String(task.daten["lage"]);
       if (answer === KEINER)
-        return `Du meinst, keiner der vier Sensoren erfasse die Strahlung X. Sie liegt ${lage}. Suche diese Zeile auf der Leiste oben auf der Seite und lies den Namen des Bereichs ab. Vergleiche ihn mit der Tabelle der Sensoren.`;
+        return `Du meinst, keiner der vier Sensoren erfasse die Strahlung X. Sie liegt ${lage}. Suche diese Zeile auf der Leiste im Abschnitt „Ausprobieren“ und lies den Namen des Bereichs ab. Vergleiche ihn mit der Tabelle der Sensoren.`;
       const s = SENSOREN.find((x) => x.id === answer);
       if (s === undefined) return "Wähle einen Sensor oder „keiner der vier“.";
-      return `Der Sensor „${s.name}“ erfasst diesen Bereich nicht. Die Strahlung X liegt ${lage}. Suche diese Zeile auf der Leiste oben auf der Seite, lies den Namen des Bereichs ab und vergleiche ihn mit der Tabelle der Sensoren.`;
+      return `Der Sensor „${s.name}“ erfasst diesen Bereich nicht. Die Strahlung X liegt ${lage}. Suche diese Zeile auf der Leiste im Abschnitt „Ausprobieren“, lies den Namen des Bereichs ab und vergleiche ihn mit der Tabelle der Sensoren.`;
     }
     case "quelle": {
       const baender = String(task.daten["baender"]).split(",") as BandId[];
       const b = baender[Number(answer) - 1];
       if (b === undefined) return "Wähle eine der vier Strahlungen.";
-      return `Der Sensor „${task.daten["sensor"]}“ erfasst die Strahlung ${String(answer)} nicht: Sie liegt ${lageText(b)}. Suche in der Tabelle, welchen Bereich dieser Sensor erfasst, und finde die Zeile dieses Bereichs auf der Leiste oben auf der Seite.`;
+      return `Der Sensor „${task.daten["sensor"]}“ erfasst die Strahlung ${String(answer)} nicht: Sie liegt ${lageText(b)}. Suche in der Tabelle, welchen Bereich dieser Sensor erfasst, und finde die Zeile dieses Bereichs auf der Leiste im Abschnitt „Ausprobieren“.`;
     }
     case "messen": {
       if (typeof answer === "number" && nahAn(answer, rund(num(task, "l") / 2, 3)))

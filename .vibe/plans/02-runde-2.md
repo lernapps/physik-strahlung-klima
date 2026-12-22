@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -208,9 +208,9 @@ Gepäckkontrolle: Lehrbuchwissen, Wellenlängen gerundet).
       Creator: Musterseite: Ja, die anderen Seiten folgen diesem Muster. Röntgenfilm überall gleich benennen; Handykamera mit nahem Infrarot für die App festlegen; Fenster-Aufgabe in Ordnung (Orchestrator)
 - [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [x] Fremder Laientest der ganzen App (Brief whole-app.md), Funde einarbeiten
-- [ ] Laientest und Fachprüfung Kapitel 2 (erste Seite waermestrahlung, Fachprüfung aller Klima-Seiten) einarbeiten, Bericht in .vibe/laientest.md
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Laientest und Fachprüfung Kapitel 2 (erste Seite waermestrahlung, Fachprüfung aller Klima-Seiten) einarbeiten, Bericht in .vibe/laientest.md
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -221,7 +221,7 @@ Gepäckkontrolle: Lehrbuchwissen, Wellenlängen gerundet).
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] (skipped: Die App hat keine Selbsteinschätzung (Entscheidung Runde 1)) If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
 - [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
@@ -246,12 +246,19 @@ Gepäckkontrolle: Lehrbuchwissen, Wellenlängen gerundet).
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code abgeschlossen, Commit bis zur Pull Request (#3, Checks grün). Checkpoints: Recherche, Plan, Musterseite bestätigt
+(Orchestrator); Veröffentlichen gestellt, nicht gemergt (Auftrag).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Orchestrator-Nachrichten nach dem Ja zum Plan: Nachträge zu gemeinsamen Regeln (Rückmeldung ohne Gegenantwort,
+Abschnittstitel, Zahlenfelder, Zuordnung bei 360 px, Screenreader), Ja zur Musterseite mit drei Punkten
+(Röntgenfilm, Handykamera, Fenster), zwei Hinweise nach Abbrüchen am Nutzungslimit.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Mehrere naive Löser je Generator mit fester Antwort jeder Option; Folge: keine Auswahl mit zwei oder drei Antworten.
+- Sensor-Aufgaben auf einer Leiste ohne Bereichsnamen; Röntgenfilm nicht in der Umkehraufgabe.
+- Wärmestrahler-Aufgabe mit 45 statt 67 Aufgaben (Ablesbarkeit der Skala).
+- Ketten, Spannen und Zuordnung als Erklär-Aufgaben behalten, mit Begründung im Bericht.
+- Recap-Seiten und Personen ohne durchgehende Geschichte unverändert gelassen.

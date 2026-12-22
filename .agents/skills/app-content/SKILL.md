@@ -29,12 +29,12 @@ Kapitel `klima` „Wärmestrahlung und Klima“:
 
 Die Übungs-IDs stehen in den Seiten (`src/<kapitel>/<seite>.yaml`, Abschnitt `uebung`), von leicht nach schwer geordnet:
 
-- `sensoren`: unsichtbare-strahlung, sensor-waehlen (`SpektrumAufgabe` sensor), herdplatte-handykamera, waermebild-fenster, sensor-forscherin.
-- `wellenlaenge`: wellenlaenge-aussagen, wellenlaenge-messen (messen), einheit-umrechnen (generated, Daten im Block), skala-faktor (faktor), striche-zaehlen.
+- `sensoren`: unsichtbare-strahlung, sensor-waehlen (`SpektrumAufgabe` sensor), herdplatte-handykamera, waermebild-fenster (Fehler finden), sensor-forscherin (`SpektrumAufgabe` quelle).
+- `wellenlaenge`: wellenlaenge-aussagen, wellenlaenge-messen (messen), einheit-umrechnen (generated, `src/data/einheitpaare.yaml`), skala-faktor (faktor), striche-zaehlen.
 - `spektrum`: spektrum-aussagen, bereiche-ordnen, quellen-ordnen (ordnen), energie-faktor (generated, `src/data/wellenpaare.yaml`), tempo-strahlung.
 - `mobilfunk-roentgen`: bfs-belege, ben-gleich-gefaehrlich, sar-prozent (generated), energie-ablesen (energie), handy-schlafzimmer.
-- `waermestrahlung`: eiswuerfel-strahlt, heiss-und-kalt, kelvin-vergleich (generated, `src/data/kelvinpaare.yaml`), koerper-wellenlaenge, leistung-vorhersage (`WaermeAufgabe`, „Zusatz für Schnelle“).
-- `strahlungshaushalt`: ausgleich-schritte, bilanz-lesen (`BilanzAufgabe` lesen), flaechen-vergleich (`src/data/flaechenpaare.yaml`), schmelzen-aufnahme (`src/data/schmelzpaare.yaml`), albedo-temperatur (`src/data/albedotemp.yaml`), albedo-vorhersage (albedo).
+- `waermestrahlung`: eiswuerfel-strahlt, heiss-und-kalt, kelvin-vergleich (generated, Ordnen von drei Körpern, `src/data/kelvinkoerper.yaml`), koerper-wellenlaenge, leistung-vorhersage (`WaermeAufgabe`, „Zusatz für Schnelle“).
+- `strahlungshaushalt`: ausgleich-schritte, bilanz-lesen (`BilanzAufgabe` lesen, Überschuss in W/m²), flaechen-vergleich (Ordnen von drei Flächen, `src/data/flaechentripel.yaml`), schmelzen-aufnahme (`src/data/schmelzpaare.yaml`), albedo-temperatur (`src/data/albedotemp.yaml`), albedo-vorhersage (albedo, Abgabe im neuen Gleichgewicht in W/m²).
 - `treibhauseffekt`: natuerlich-menschengemacht, kette-co2, treibhaus-oder-ozon, spanne-sensitivitaet, co2-vorhersage (verdopplung).
 - `kippelemente`: kippen-aussagen, rueckkopplungen, kette-permafrost, spanne-groenland, kugel-rueckwaerts (`KippAufgabe`).
 
@@ -50,17 +50,48 @@ Spektrum-Leiste (die Skala von Radio bis Gamma, kurze Wellen oben), Bereich (Ban
 
 ## Exercise patterns
 
-Jede Übungskomponente hat einen Seed, sendet `answer`, hat `describe`, `reason` ohne Lösung und einen Test mit naivem Löser (er muss auf mindestens 70 % der Seeds falsch liegen, Datei `src/components/<Name>.test.ts`). Jeder `generated`-Block hat einen naiven Löser in `test/naiv/<kapitel>.ts`. Tabelle der Muster: `.vibe/plans/01-physik-strahlung-klima.md`, „Content method“.
+Jede Übungskomponente hat einen Seed, sendet `answer`, hat `describe`, `reason` ohne Lösung und exportiert `naiv(task)`
+(die Alltagsregel) und, wo es mehrere gibt, `naive` (Name → Regel). Der Test ruft `pruefeNaiv` aus
+`test/naivPruefung.ts`: Jede Regel und jede feste Antwort (jede Option) liegt auf mindestens 70 % der Nummern 1 bis 67
+falsch. Jeder `generated`-Block hat seine Regeln in `test/naiv/<kapitel>.ts`; `test/naiv.test.ts` ergänzt feste
+Antworten (Auswahl) oder größte und erste Zahl des Aufgabentexts und prüft einen Bestand von mindestens 67 Aufgaben.
+Folge: Auswahl nur mit mindestens vier gleich verteilten Antworten; sonst Zahl, Ordnen oder eine Antwort je Schritt.
+Die Rückmeldung nennt den Gedanken der Seite, nie die Gegenantwort („Prüfe das Vorzeichen“ verrät die Lösung).
+Abschnitte heißen in Rückmeldungen mit ihrem Titel („im Abschnitt „Ausprobieren““). Tabelle der Muster der ersten
+Version: `.vibe/plans/01-physik-strahlung-klima.md`, „Content method“.
 
-- Sensor wählen: `SpektrumAufgabe`, art `sensor`; die Quelle steht als Marke an der Leiste.
+- Sensor wählen: `SpektrumAufgabe`, art `sensor`; „Strahlung X“ ohne Quellennamen auf der Leiste ohne Bereichsnamen
+  (`ohneBereich`), fünf Antworten im Takt von 20. Umkehrung: art `quelle`, vier Strahlungen, ein Sensor (ohne
+  Röntgenfilm: echter Film reagiert auch auf Licht und UV).
 - Wellenlänge messen: art `messen`; Wellenbild mit Lineal.
 - Faktor an der Skala: art `faktor` und `energie`; zwei Marken, Zehnerstriche.
 - Reihenfolge: art `ordnen`.
 - Vorhersage Temperatur: `WaermeAufgabe`, art `vorhersage`.
-- Bilanz lesen, Vorhersage Albedo, Vorhersage CO₂: `BilanzAufgabe`, art `lesen`, `albedo`, `verdopplung`.
-- Kugel rückwärts: `KippAufgabe`, art `rueckwaerts`.
+- Bilanz lesen (Überschuss in W/m²), Vorhersage Albedo (Abgabe im neuen Gleichgewicht in W/m²), Vorhersage CO₂ (K):
+  `BilanzAufgabe`, art `lesen`, `albedo`, `verdopplung`; alle mit Zahlenfeld.
+- Kugel rückwärts: `KippAufgabe`, art `rueckwaerts`; Zustand A oder B nach jeder der drei Stellungen (acht Folgen).
+- Zahlenfelder lesen Komma, Punkt, „+“, „−“ (U+2212) und eine Einheit dahinter (`liesZahl`).
 
 Regeln für jede neue Übung: keine Zahl der Zeichnung im Aufgabentext; Rückmeldung nennt den Fehler und den Weg, nie das Ergebnis; falsche Optionen sind echte Fehlvorstellungen und gleich lang; Animationen laufen in Echtzeit und bleiben stehen; unter `prefers-reduced-motion` ein Standbild; Messgeräte zeigen Zeiger und Skala; Schrift mindestens 11 px bei 360 px.
+
+## Components
+
+Jede interaktive Komponente wird beim ersten Einsatz mit einer kleinen Geschichte eingeführt (vor dem Bedienen), dann
+folgt, was man sieht und was man bedient. Überall gleiche Bedienung, Begriffe und Beschriftung:
+
+| Komponente | Bedienung | Begriffe | Beschriftung | Einführung (Geschichte) |
+|---|---|---|---|---|
+| `Spektrum` art `baender` (Spektrum-Leiste) | Sensoren als Kästchen zuschalten | Bereich, Fenster des Auges, Quelle, Sensor | Zeilen Gamma bis Radiowellen, „kürzere Wellen ↑“, ◆ Quelle, ● erfasst, ○ nicht erfasst, „Sensor: …“; in Aufgaben „Bereich ?“ | `sensoren`: Fernbedienung, die Handykamera zeigt das Lämpchen |
+| `Spektrum` art `welle` (Wellenbild mit Lineal) | nichts, ablesen | Wellenberg, Wellental, Wellenlänge | Lineal in cm, Punkte an Bergen und Tälern | `wellenlaenge`: Seil schwingen, Foto mit Lineal |
+| `Spektrum` art `skala` (Skala der Leiste) | Regler „dein Wert“ | Skala, Strich (Faktor 10), Einheit | 1 pm bis 1 km an jedem dritten Strich, ○ dein Wert, ◆ Geräte; mit `energie` Pfeil „mehr Energie je Teilchen“ | `wellenlaenge`: Ameise, Haus und Berg auf einem Blatt |
+| `Waermestrahler` | Regler in K, Knöpfe Eiswürfel bis Sonne | Wärmestrahler, Temperatur in K, Leistung je m², stärkste Wellenlänge | zwei Zeiger-Skalen in Zehnerschritten | `waermestrahlung`: Herdplatte, erst warm, dann rot |
+| `Strahlungsbilanz` | Regler Albedo (`strahlungshaushalt`) oder CO₂ (`treibhauseffekt`) | Strahlungsbilanz, Rückstrahlvermögen (Albedo), Gleichgewicht, Runde, Gegenstrahlung | Pfeile Sonne, zurück, Erde (ohne Luft) oder Boden, ins All, Luft ↓; Skala „Temperatur der Erdoberfläche in °C“; „Runde n von 6“ | `strahlungshaushalt`: Konto, die Sonne zahlt ein, die Erde gibt aus; `treibhauseffekt` nutzt das Konto weiter |
+| `Kipplandschaft` | Regler 0 bis 10 | Kipplandschaft, Zustand A und B, Schwelle, Mulde | „Zustand A“, „Zustand B“, Regler „… von 10“ | `kippelemente`: Eierschachtel mit zwei Mulden und Murmel |
+| `SpektrumAufgabe`, `WaermeAufgabe`, `BilanzAufgabe`, `KippAufgabe` | Auswahl, Zahlenfeld oder Antippen; „Prüfen“ von der Laufzeit | wie ihre Anzeige | wie ihre Anzeige; Marken „vorher“, „nachher“ | auf der Seite ihrer Anzeige, nach deren Geschichte |
+
+Was eine Komponente zeigt, kommt auf ihrer Seite vor: keine Zeile der Leiste ohne Erwähnung, keine Legende für nicht
+Gezeigtes. Sensor-Namen: Handykamera (in dieser App eine, die nahes Infrarot zeigt), Wärmebildkamera, UV-Testkarte,
+Röntgenfilm in Hülle.
 
 ## Figures
 
@@ -91,3 +122,8 @@ BfS, Mobilfunk: „Wirkungen“, „Vorsorge“, „SAR-Werte von Handys“ (bfs
 - Eine Zeichnung mit Beschriftungen prüft man bei 360 px für 10 Aufgaben je Komponente, nicht nur für die erste (Überlappung von „vorher“ und „nachher“, abgeschnittene Namen).
 - Ein Wert im YAML einer Tabelle mit Komma (`0,01`) steht in Anführungszeichen, sonst teilt YAML die Zelle.
 - `git commit` in dieser Umgebung braucht `-c commit.gpgsign=false` (GPG nicht verfügbar).
+- Runde 2: Eine Leiste mit Bereichsnamen und Quellen mit sprechenden Namen machte die Sensor-Aufgabe zur Wortsuche; die
+  Aufgabe zeigt darum Zeilen ohne Namen. Eine richtige Option, die wörtlich im Text steht, ist Abschreiben: einen neuen
+  Fall wählen (Fenster im Wärmebild eines Hauses).
+- Zuordnungen: rechte Seiten höchstens etwa 35 Zeichen, sonst schneidet das Auswahlfeld bei 360 px ab.
+- Eine Geschichte kostet Wörter: Höchstens 350 Wörter je Seite gelten weiter (Hinweis `explainer-text-load`).

@@ -9,12 +9,16 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du erklären, was Kippelemente im Klimasystem sind, und ein Beispiel beschreiben. Du
-          kennst die Bilanz der Erde, das Rückstrahlvermögen und den Treibhauseffekt.
+          Nach dieser Seite kannst du erklären, was Kippelemente sind. Du kennst vom Strahlungshaushalt, wie
+          schmelzendes Eis die Albedo senkt.
 
-          Die Kugel liegt in Zustand A. Der Regler steht für den Antrieb, zum Beispiel die Erwärmung. Schiebe ihn
-          langsam nach rechts. Sage vorher, wann die Kugel in Zustand B rollt. Schiebe ihn dann langsam zurück und
-          sieh, wo sie wieder in Zustand A rollt. Das Rollen dauert einige Sekunden und läuft in Echtzeit.
+          Stell dir eine Eierschachtel mit zwei Mulden vor, in der linken liegt eine Kugel. Hebst du die Schachtel
+          links etwas an, bleibt die Kugel in ihrer Mulde. Hebst du weiter, wird die Mulde so flach, dass sie
+          hinüberrollt. Senkst du sie wieder, bleibt die Kugel drüben.
+
+          Die **Kipplandschaft** ist so eine Schachtel: linke Mulde Zustand A, rechte Mulde Zustand B. Der Regler
+          steht für den Antrieb, zum Beispiel die Erwärmung. Sage vorher, wann die Kugel nach B rollt, und schiebe ihn
+          langsam nach rechts. Schiebe ihn dann zurück: Wo rollt sie wieder nach A?
       - type: vue-component
         id: kipp-landschaft
         component: Kipplandschaft
@@ -33,14 +37,13 @@ blocks:
       - type: text
         text: |
           Ein **Kippelement** ist ein Teil des Klimasystems, der ab einer **Schwelle** in einen anderen Zustand kippt,
-          weil sich die Änderung dann selbst verstärkt. Das Bild zeigt das Prinzip. Bei kleinen Änderungen bleibt die
-          Kugel in A. Bei etwa 8 verschwindet ihre Mulde, und sie rollt nach B. **Zurück** rollt sie erst bei etwa 2: Den Regler
-          wieder auf 5 zu stellen, reicht nicht. Beim Klima heißt das, dass eine Folge sich nicht einfach umkehrt, wenn
-          die Erwärmung wieder sinkt.
+          weil sich die Änderung dann selbst verstärkt. Bei etwa 8 verschwindet die Mulde A, und die Kugel rollt nach
+          B. **Zurück** rollt sie erst bei etwa 2. Bei mehreren Stellungen gehst du Stellung
+          für Stellung vor: Wo liegt die Kugel gerade, und verschwindet jetzt ihre Mulde?
 
           **Beispiel Grönland-Eisschild:** Taut die Oberfläche, liegt sie tiefer, und tiefer ist die Luft wärmer. Dadurch
-          taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das Meereis hat eine solche Rückkopplung, ist aber kein Kippelement, weil es ohne Schwelle wächst und schrumpft: Weniger Eis
-          wirft weniger Sonne zurück, das Wasser wird wärmer, es gibt noch weniger Eis.
+          taut mehr. Diese Selbstverstärkung heißt **Rückkopplung**. Auch das arktische Sommer-Meereis hat eine Rückkopplung (weniger Eis wirft weniger Sonne zurück, das Wasser wird
+          wärmer), ist aber kein Kippelement: Es hat keine Schwelle.
       - type: table
         caption: Kippelemente, Schwelle der Erwärmung und Spanne (Schätzungen)
         header: [Kippelement, Schätzung, Spanne]
@@ -50,13 +53,19 @@ blocks:
           - ["Westantarktis", "1,5 K", "1 bis 3 K"]
           - ["Amazonas-Regenwald", "3,5 K", "2 bis 6 K"]
           - ["Atlantik­strömung", "4 K", "1,4 bis 8 K"]
+      - type: table
+        caption: Was jedes Kippelement selbst verstärkt
+        header: [Kippelement, Rückkopplung]
+        rows:
+          - ["Westantarktis", "Warmes Meerwasser taut das Eis von unten, das Eis rutscht schneller ins Meer."]
+          - ["Amazonas", "Weniger Bäume geben weniger Wasserdampf ab, es regnet weniger, noch mehr Bäume sterben."]
+          - ["Atlantik­strömung", "Süßwasser macht das Wasser leichter, die Strömung bringt weniger Salz nach Norden."]
       - type: text
         text: |
           Die Zahlen sind die Erwärmung gegenüber der Zeit vor der Industrie, ab der ein Kippen möglich wird (Armstrong
           McKay u. a., Science 2022). Sie sind **Schätzungen mit großer Spanne**: Niemand kennt die Schwelle genau.
           Die Erwärmung betrug 2011 bis 2020 etwa 1,1 K, 2024 etwa 1,5 K. Bei Grönland, Korallenriffen und Westantarktis
-          liegt das schon in der Spanne. Der IPCC hält abrupte Änderungen für möglich, auch wenn sie weniger
-          wahrscheinlich sind als allmähliche. Das Kippen dauert verschieden lang: bei der Atlantikströmung Jahrzehnte,
+          liegt das schon in der Spanne. Das Kippen dauert verschieden lang: bei der Atlantikströmung Jahrzehnte,
           beim Eisschild Jahrtausende. Einen Zusammenbruch der Atlantikströmung vor 2100 hält der IPCC mit mittlerem
           Vertrauen für nicht zu erwarten.
       - type: note
@@ -64,8 +73,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Kleine Änderungen können große Folgen haben, wenn eine Schwelle überschritten wird. Der Weg zurück liegt
-              woanders als der Weg hin. Die Schwellen sind unsicher, darum spricht die Unsicherheit für eine möglichst niedrige Erwärmung.
+              Hinter einer Schwelle haben kleine Änderungen große Folgen, und der Weg zurück liegt woanders als der
+              Weg hin. Die Schwellen sind unsicher: Das spricht für eine möglichst niedrige Erwärmung.
   - type: section
     id: uebung
     title: Übung
@@ -92,14 +101,14 @@ blocks:
         text: Ordne jedem Kippelement die Rückkopplung zu, die es antreibt.
         pairs:
           - left: Grönland-Eisschild
-            right: Die Oberfläche sinkt in tiefere, wärmere Luft und taut stärker.
+            right: Tiefere Oberfläche, wärmere Luft
           - left: Westantarktis
-            right: Warmes Wasser taut das Eis von unten, und das Eis rutscht schneller ins Meer.
+            right: Warmes Meerwasser taut von unten
           - left: Amazonas-Regenwald
-            right: Bäume geben weniger Wasser an die Luft ab, es regnet weniger, mehr Bäume sterben.
+            right: Weniger Wasserdampf, weniger Regen
           - left: Atlantikströmung
-            right: Süßwasser macht das Wasser leichter, die Strömung bringt weniger Salz nach Norden, und das Wasser wird noch süßer.
-        explanation: Bei jedem Kippelement verstärkt die erste Folge sich selbst. Das macht das Kippen aus.
+            right: Weniger Salz, schwächere Strömung
+        explanation: "Grönland: Taut die Oberfläche, liegt sie in wärmerer Luft. Westantarktis: Warmes Meerwasser taut das Eis von unten. Amazonas: Weniger Bäume geben weniger Wasserdampf ab, es regnet weniger. Atlantik: Süßwasser macht das Wasser leichter, die Strömung bringt weniger Salz nach Norden. Jede Folge verstärkt sich selbst."
       - type: ordering
         id: kette-permafrost
         text: Auch der Dauerfrostboden ist ein Kippelement. Ordne die Kette der Selbstverstärkung.
@@ -111,31 +120,31 @@ blocks:
         explanation: "Der letzte Schritt führt wieder zum ersten: Das ist die Rückkopplung."
       - type: single-choice
         id: spanne-groenland
-        text: Für das Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
+        text: Für den Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
         options:
           - text: Der Eisschild kippt wohl ungefähr bei 1,5 K und ist danach nach wenigen Jahren verschwunden.
             correct: false
             info: Eine Schätzung ist kein genauer Wert, und das Kippen dauert beim Eisschild Jahrtausende.
-          - text: Unter 0,8 K Erwärmung ist ein Kippen des Eisschilds ungefähr ausgeschlossen.
+          - text: Unter 0,8 K ist ein Kippen sicher ausgeschlossen, über 3 K ist es wohl sicher.
             correct: false
-            info: Auch eine Untergrenze ist eine Schätzung. Die Forschung hält ein Kippen auch dort nicht für ausgeschlossen.
+            info: Die Grenzen der Spanne sind selbst Schätzungen, keine scharfen Linien. Sicher ist auf keiner Seite etwas.
           - text: Die Schwelle ist nur ungefähr bekannt, sie liegt wohl in dieser Spanne.
             correct: true
             info: Die Spanne zeigt die Unsicherheit. Die 1,5 K sind die beste Schätzung, nicht ein genauer Wert.
-          - text: Der Eisschild kippt wahrscheinlich irgendwann innerhalb der nächsten 0,8 bis 3 Jahre.
+          - text: Die Spanne ist so groß, dass man die Schätzung wohl nicht beachten muss.
             correct: false
-            info: Die Zahlen sind Erwärmung in K, keine Jahre.
+            info: Unsicher heißt nicht harmlos. Die Erwärmung liegt schon heute in der Spanne.
         explanation: Eine Spanne sagt, wie unsicher eine Schätzung ist. Unsicherheit heißt nicht, dass es harmlos ist.
       - type: vue-component
         id: kugel-rueckwaerts
         component: KippAufgabe
         props:
           art: rueckwaerts
-          frage: Die Kugel beginnt in Zustand A. Der Regler läuft nacheinander über die drei nummerierten Stellungen.
+          frage: Die Kugel beginnt in Zustand A. Der Regler läuft nacheinander über die drei nummerierten Stellungen. Wo liegt die Kugel nach jeder Stellung?
         examples:
           accepted:
-            - { answer: rechts, seed: 1 }
-            - { answer: links, seed: 2 }
+            - { answer: [links, links, links], seed: 1 }
+            - { answer: [links, rechts, rechts], seed: 2 }
           rejected:
-            - { answer: links, seed: 1 }
-            - { answer: rechts, seed: 2 }
+            - { answer: [rechts, links, links], seed: 1 }
+            - { answer: [rechts, rechts, rechts], seed: 2 }

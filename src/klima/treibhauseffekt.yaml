@@ -12,10 +12,12 @@ blocks:
           Nach dieser Seite kannst du erklären, wie die Lufthülle die Erde wärmer macht und was der Mensch daran
           ändert. Du kennst die Bilanz aus Sonne, Albedo und Wärmestrahlung der Erde.
 
-          Jetzt hat die Erde eine Lufthülle. Sonnenstrahlung ist kurzwellig und kommt fast ungehindert durch. Der Boden
-          gibt langwellige Wärmestrahlung ab. **Treibhausgase** wie Wasserdampf und CO₂ halten einen Teil davon zurück
-          und strahlen die Hälfte davon zum Boden zurück: die **Gegenstrahlung**. Stelle den CO₂-Gehalt ein (ppm heißt: Teile pro Million, 280 ppm sind 280 von einer Million Teilchen der Luft). Das Bild
-          ist ein vereinfachtes Modell mit einer einzigen Schicht Luft. Sage vorher, wie warm es bei 560 ppm wird, und
+          Jetzt hat die Erde eine Lufthülle. Kurzwellige Sonnenstrahlung kommt fast ungehindert durch. Der Boden gibt
+          langwellige Wärmestrahlung ab. **Treibhausgase** wie Wasserdampf und CO₂ halten einen Teil davon zurück
+          und strahlen die Hälfte davon zum Boden zurück: die **Gegenstrahlung**. Im Bild des Kontos: Ein Teil der
+          Ausgaben des Bodens kommt zurück aufs Konto. Damit trotzdem so viel ins All geht, wie die Sonne einzahlt,
+          muss der Kontostand höher sein: Der Boden wird wärmer. Stelle den CO₂-Gehalt ein (ppm: Teile pro Million).
+          Das Bild ist ein vereinfachtes Modell mit einer Schicht Luft. Sage vorher, wie warm es bei 560 ppm wird, und
           sieh nach.
       - type: vue-component
         id: bilanz-mit-luft
@@ -35,13 +37,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          **Natürlicher Treibhauseffekt:** Ohne Lufthülle hätte die Erde etwa −18 °C, mit ihr sind es rund 15 °C. Die
-          Lufthülle macht sie um etwa 33 K wärmer. Er macht Leben möglich. (Das einfachere Modell der Zeichnung
-          zeigt etwa 14 °C und −19 °C.)
+          **Natürlicher Treibhauseffekt:** Ohne Lufthülle hätte die Erde etwa −18 °C (im Modell −19 °C), mit ihr sind es rund 15 °C. Die
+          Lufthülle macht sie um etwa 33 K wärmer. Er macht Leben möglich.
 
           **Menschengemachter Treibhauseffekt:** Der Mensch bringt durch Kohle, Öl und Gas zusätzliches CO₂ in die Luft.
-          Es stieg von etwa 280 ppm vor der Industrie auf über 420 ppm. Im Modell bringt jede Verdopplung etwa 3 K. Dieser Wert ist im Modell so eingestellt, dass er zur Forschung
-          passt. Das echte Klima hat weitere Rückkopplungen, und die gemessene Gegenstrahlung ist größer als im Bild.
+          Es stieg von etwa 280 ppm vor der Industrie auf über 420 ppm. Im Modell bringt jede Verdopplung etwa 3 K,
+          so eingestellt, dass es zur Forschung passt. Das echte Klima hat weitere Rückkopplungen, und die gemessene Gegenstrahlung ist größer als im Bild.
           Der Weltklimarat (IPCC) nennt für die echte Erde 3 K als besten Wert, wahrscheinlich zwischen 2,5 und 4 K:
           So genau ist es nicht bekannt. Im Mittel 2011 bis 2020 war es etwa 1,1 K wärmer als 1850 bis 1900, 2024 etwa 1,5 K.
           Das Gleichgewicht ist noch nicht erreicht, denn die Ozeane erwärmen sich langsam: In Wirklichkeit dauert die
@@ -60,7 +61,7 @@ blocks:
             text: |
               Treibhausgase erzeugen keine Wärme, sie halten Wärmestrahlung zurück. Der Name kommt vom Gewächshaus. Dort
               hält das Glas aber vor allem warme Luft fest, die Vorgänge sind nicht dieselben. Das Ozonloch ist ein
-              anderes Problem: Es lässt mehr UV durch und erwärmt die Erde nicht. Nur die FCKW gehören zu beidem, denn
+              anderes Problem: Es lässt mehr UV durch und erwärmt die Erde nicht. Vor allem die FCKW gehören zu beidem, denn
               sie zerstören Ozon und sind auch Treibhausgase.
   - type: section
     id: uebung
@@ -85,14 +86,13 @@ blocks:
         explanation: Natürlicher und menschengemachter Treibhauseffekt wirken auf dieselbe Weise, nur ist der zweite zusätzlich.
       - type: ordering
         id: kette-co2
-        text: Ordne die Kette der Folgen, wenn der CO₂-Gehalt steigt.
+        text: Der CO₂-Gehalt springt von 280 auf 560 ppm. Ordne, was danach mit dem Pfeil „ins All“ und der Temperatur geschieht.
         items:
-          - "Der CO₂-Gehalt der Luft steigt."
-          - "Die Luft hält mehr Wärmestrahlung der Erde zurück."
-          - "Die Gegenstrahlung zum Boden wird größer."
-          - "Die Erdoberfläche wird wärmer."
-          - "Die Erde strahlt mehr ab, bis ein neues Gleichgewicht erreicht ist."
-        explanation: Mehr Treibhausgas heißt mehr Gegenstrahlung. Der Boden wird wärmer, bis er genug abstrahlt.
+          - "Der Pfeil „ins All“ wird kleiner, die Luft hält mehr zurück."
+          - "Die Erde gibt weniger ins All ab, als sie von der Sonne aufnimmt."
+          - "Der Boden wird wärmer und strahlt mehr ab."
+          - "Der Pfeil „ins All“ wächst, bis er wieder so groß ist wie vorher."
+        explanation: Im neuen Gleichgewicht geht wieder so viel ins All, wie die Erde aufnimmt, wie vor dem Sprung. Nur der Boden ist jetzt wärmer.
       - type: single-choice
         id: treibhaus-oder-ozon
         text: Welche Aussage passt zum Treibhauseffekt?
@@ -135,8 +135,8 @@ blocks:
           frage: Der CO₂-Gehalt der Luft ändert sich von „vorher“ auf „nachher“. Um wie viel Kelvin ändert sich die Temperatur der Erde im Gleichgewicht, nach dem Modell der Seite?
         examples:
           accepted:
-            - { answer: 3, seed: 1 }
-            - { answer: 6, seed: 2 }
+            - { answer: 6.3, seed: 1 }
+            - { answer: -6, seed: 2 }
           rejected:
-            - { answer: 6, seed: 1 }
-            - { answer: 3, seed: 2 }
+            - { answer: 9, seed: 1 }
+            - { answer: 6, seed: 2 }

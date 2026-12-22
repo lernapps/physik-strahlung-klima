@@ -1,9 +1,0 @@
-- { aA: 0.1, eA: 200, aB: 0.5, eB: 500, richtig: Fläche B, naiv: Fläche A }
-- { aA: 0.2, eA: 300, aB: 0.6, eB: 800, richtig: Fläche B, naiv: Fläche A }
-- { aA: 0.3, eA: 1000, aB: 0.1, eB: 500, richtig: Fläche A, naiv: Fläche B }
-- { aA: 0.7, eA: 900, aB: 0.2, eB: 300, richtig: Fläche A, naiv: Fläche B }
-- { aA: 0.4, eA: 500, aB: 0.1, eB: 200, richtig: Fläche A, naiv: Fläche B }
-- { aA: 0.2, eA: 200, aB: 0.8, eB: 1000, richtig: Fläche B, naiv: Fläche A }
-- { aA: 0.5, eA: 1000, aB: 0.2, eB: 400, richtig: Fläche A, naiv: Fläche B }
-- { aA: 0.1, eA: 300, aB: 0.6, eB: 900, richtig: Fläche B, naiv: Fläche A }
-- { aA: 0.6, eA: 1000, aB: 0.3, eB: 400, richtig: Fläche A, naiv: Fläche B }

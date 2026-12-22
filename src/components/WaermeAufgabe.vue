@@ -5,7 +5,7 @@
 // gleich der Endzustand da.
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import Waermestrahler from "./Waermestrahler.vue";
-import { check, generate } from "./WaermeAufgabe.ts";
+import { angaben, check, generate } from "./WaermeAufgabe.ts";
 import { liesZahl } from "./SpektrumAufgabe.ts";
 import { LAUF_MS, laufT, paarPlaetze } from "./Strahlung.ts";
 
@@ -22,6 +22,8 @@ const emit = defineEmits<{ answer: [number | undefined] }>();
 
 const task = computed(() => generate(props.seed, props));
 const gewaehlt = ref<number | undefined>(undefined);
+/** Gesperrt nur nach einer richtigen Antwort: Nach einer falschen ändert man die Zahl und prüft noch einmal. */
+const geloest = computed(() => props.checked && gewaehlt.value !== undefined && check(task.value, gewaehlt.value));
 const text = ref("");
 const tAnim = ref<number | undefined>(undefined);
 let uhr: ReturnType<typeof setInterval> | undefined;
@@ -73,10 +75,10 @@ watch(
   },
 );
 
-// Skala in K von 0 bis 1500: 300 px, 20 px je 100 K
+// Skala in K von 0 bis 1500: 320 px; Striche alle 50 K, längere alle 100 K, beschriftet alle 500 K
 const X0 = 20;
 const px = (T: number): number => X0 + (T / 1500) * 320;
-const striche = Array.from({ length: 16 }, (_, i) => i * 100);
+const striche = Array.from({ length: 31 }, (_, i) => i * 50);
 const plaetze = computed(() => paarPlaetze(px(task.value.T1), px(task.value.T2), 62));
 </script>
 
@@ -87,11 +89,11 @@ const plaetze = computed(() => paarPlaetze(px(task.value.T1), px(task.value.T2),
       class="skala"
       viewBox="0 0 360 120"
       role="img"
-      aria-label="Eine Skala der Temperatur in K von 0 bis 1500 mit zwei Marken: vorher und nachher."
+      :aria-label="`Eine Skala der Temperatur in K von 0 bis 1500 mit zwei Marken. ${angaben(task)}`"
     >
       <line :x1="X0" y1="60" :x2="X0 + 320" y2="60" class="achse" />
       <g v-for="t in striche" :key="t">
-        <line :x1="px(t)" y1="60" :x2="px(t)" :y2="t % 500 === 0 ? 74 : 68" class="strich" />
+        <line :x1="px(t)" y1="60" :x2="px(t)" :y2="t % 500 === 0 ? 74 : t % 100 === 0 ? 69 : 65" class="strich" />
         <text v-if="t % 500 === 0" :x="px(t)" y="92" text-anchor="middle" class="text">{{ t }}</text>
       </g>
       <text x="340" y="112" text-anchor="end" class="text">Temperatur in K</text>
@@ -107,7 +109,7 @@ const plaetze = computed(() => paarPlaetze(px(task.value.T1), px(task.value.T2),
 
     <label class="zahl">
       <span>Deine Antwort (mal so viel)</span>
-      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="checked" @input="eingabe" />
+      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="geloest" @input="eingabe" />
     </label>
 
     <Waermestrahler
@@ -117,7 +119,7 @@ const plaetze = computed(() => paarPlaetze(px(task.value.T1), px(task.value.T2),
       ohne-werte
     />
     <p v-if="tAnim !== undefined" class="rand">
-      Die Skala der Leistung ist logarithmisch: Jeder Strich ist zehnmal so viel.
+      Die Skala der Leistung wächst in Zehnerschritten: Jeder Strich ist zehnmal so viel.
     </p>
   </div>
 </template>

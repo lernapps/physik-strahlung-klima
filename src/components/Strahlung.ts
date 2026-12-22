@@ -97,6 +97,17 @@ export function bandVon(lambda: number): Band {
   );
 }
 
+/** Die Zeile eines Bereichs auf der Leiste ohne Maßstab, von oben gezählt ab 0 (Gamma). */
+export const zeile = (id: BandId): number => BAENDER.findIndex((b) => b.id === id);
+
+/** Die Lage einer Zeile zum Fenster des Auges, als Text: „direkt unter dem Fenster des Auges“. */
+export function lageText(id: BandId): string {
+  const d = zeile(id) - zeile("sichtbar");
+  if (d === 0) return "im Fenster des Auges";
+  const n = ["", "direkt", "zwei Zeilen", "drei Zeilen", "vier Zeilen"][Math.abs(d)] ?? `${Math.abs(d)} Zeilen`;
+  return `${n} ${d < 0 ? "über" : "unter"} dem Fenster des Auges`;
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 // Sensoren und Geräte
 
@@ -141,7 +152,7 @@ export const SENSOREN: readonly Sensor[] = [
   },
   {
     id: "roentgenfilm",
-    name: "Röntgenfilm",
+    name: "Röntgenfilm in Hülle",
     von: 1e-11,
     bis: 1e-8,
     baender: ["roentgen"],

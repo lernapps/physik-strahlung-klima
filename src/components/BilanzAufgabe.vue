@@ -4,7 +4,7 @@
 // Nach einer richtigen Vorhersage läuft die Erde in Echtzeit (eine Runde 2 s) in ihr neues Gleichgewicht und bleibt dort.
 import { computed, ref, watch } from "vue";
 import Strahlungsbilanz from "./Strahlungsbilanz.vue";
-import { check, frageText, generate } from "./BilanzAufgabe.ts";
+import { angaben, check, frageText, generate } from "./BilanzAufgabe.ts";
 import { liesZahl } from "./SpektrumAufgabe.ts";
 import { paarPlaetze, zahl } from "./Strahlung.ts";
 
@@ -18,17 +18,15 @@ const props = defineProps<{
   /** Ob der Explainer die Antwort geprüft hat. */
   checked: boolean;
 }>();
-const emit = defineEmits<{ answer: [string | number | undefined] }>();
+const emit = defineEmits<{ answer: [number | undefined] }>();
 
 const task = computed(() => generate(props.seed, props));
 const text = ref("");
-const option = ref<string | undefined>(undefined);
-const antwort = ref<string | number | undefined>(undefined);
+const antwort = ref<number | undefined>(undefined);
 watch(
   () => props.seed,
   () => {
     text.value = "";
-    option.value = undefined;
     antwort.value = undefined;
   },
 );
@@ -37,11 +35,6 @@ function eingabe(e: Event): void {
   const z = liesZahl(text.value);
   antwort.value = z;
   emit("answer", z);
-}
-function waehle(id: string): void {
-  option.value = id;
-  antwort.value = id;
-  emit("answer", id);
 }
 
 // Nach einer richtigen Antwort ändert sich die Erde; vorher steht sie im Zustand „vorher“.
@@ -89,7 +82,7 @@ const plaetze = computed(() => {
       class="zeichnung"
       viewBox="0 0 360 262"
       role="img"
-      aria-label="Die Erde mit drei Pfeilen: Sonne, zurück und Erde (abgegeben), mit Zahlen in W/m² und dem Rückstrahlvermögen."
+      :aria-label="`Die Erde mit drei Pfeilen. ${angaben(task)}`"
     >
       <text x="352" y="14" text-anchor="end" class="text">Zahlen in W/m²</text>
       <rect x="8" y="196" width="344" height="18" class="boden" />
@@ -109,7 +102,7 @@ const plaetze = computed(() => {
       class="zeichnung klein"
       viewBox="0 0 360 112"
       role="img"
-      aria-label="Eine Skala des Rückstrahlvermögens in Prozent mit zwei Marken: vorher und nachher."
+      :aria-label="`Eine Skala des Rückstrahlvermögens in Prozent mit zwei Marken. ${angaben(task)}`"
     >
       <line x1="20" y1="60" x2="340" y2="60" class="achse" />
       <g v-for="i in 11" :key="i">
@@ -134,7 +127,7 @@ const plaetze = computed(() => {
       class="zeichnung klein"
       viewBox="0 0 360 112"
       role="img"
-      aria-label="Eine Skala des CO₂-Gehalts in ppm mit zwei Marken: vorher und nachher."
+      :aria-label="`Eine Skala des CO₂-Gehalts in ppm mit zwei Marken. ${angaben(task)}`"
     >
       <line x1="20" y1="60" x2="340" y2="60" class="achse" />
       <g v-for="p in [140, 280, 560, 1120]" :key="p">
@@ -154,23 +147,15 @@ const plaetze = computed(() => {
       </text>
     </svg>
 
-    <fieldset v-if="art !== 'verdopplung'" class="optionen">
-      <legend>{{ art === "lesen" ? "Die Temperatur der Erde" : "Was passiert?" }}</legend>
-      <label v-for="o in task.optionen" :key="o.id" class="option">
-        <input
-          type="radio"
-          name="bilanz"
-          :value="o.id"
-          :checked="option === o.id"
-          :disabled="checked"
-          @change="waehle(o.id)"
-        />
-        <span>{{ o.text }}</span>
-      </label>
-    </fieldset>
-    <label v-else class="zahl">
-      <span>Deine Antwort in K (mit Vorzeichen)</span>
-      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="checked" @input="eingabe" />
+    <label class="zahl">
+      <span>{{
+        art === "verdopplung"
+          ? "Deine Antwort in K (mit Vorzeichen)"
+          : art === "lesen"
+            ? "Deine Antwort in W/m² (mit Vorzeichen)"
+            : "Deine Antwort in W/m²"
+      }}</span>
+      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="richtig" @input="eingabe" />
     </label>
 
     <Strahlungsbilanz

@@ -2,13 +2,14 @@
 // Aufgaben an der Spektrum-Leiste. Die Logik steht in SpektrumAufgabe.ts. Die Komponente ist nur die Eingabe der
 // Aufgabe: Sie zeigt die Leiste, das Wellenbild oder die Liste und sendet die Antwort mit `answer`; „Prüfen“, die
 // Rückmeldung und „Neue Aufgabe“ kommen vom Explainer.
-import { computed, ref, watch } from "vue";
+import { computed, ref, useId, watch } from "vue";
 import Spektrum from "./Spektrum.vue";
-import { frageText, generate, liesZahl } from "./SpektrumAufgabe.ts";
+import { angaben, check, frageText, generate, liesZahl } from "./SpektrumAufgabe.ts";
+import type { Answer } from "./SpektrumAufgabe.ts";
 
 const props = defineProps<{
-  /** sensor: Sensor wählen; messen: Wellenlänge am Lineal; faktor: wievielmal länger; energie: wievielmal mehr Energie; ordnen: Quellen sortieren. */
-  art: "sensor" | "messen" | "faktor" | "energie" | "ordnen";
+  /** sensor: Sensor wählen; quelle: Strahlung zum Sensor finden; messen: Wellenlänge am Lineal; faktor: wievielmal länger; energie: wievielmal mehr Energie; ordnen: Quellen sortieren. */
+  art: "sensor" | "quelle" | "messen" | "faktor" | "energie" | "ordnen";
   /** Die Frage über der Zeichnung. Die Zahlen stehen in der Zeichnung, nicht hier. */
   frage: string;
   /** Die Nummer der Aufgabe, die der Explainer gibt. */
@@ -19,34 +20,44 @@ const props = defineProps<{
 const emit = defineEmits<{ answer: [string | number | string[] | undefined] }>();
 
 const task = computed(() => generate(props.seed, props));
+/** Eigener Name der Optionsgruppe: Zwei Aufgaben auf einer Seite teilen sich keine Gruppe. */
+const gruppe = useId();
 const text = ref("");
 const gewaehlt = ref<string[]>([]);
 const option = ref<string | undefined>(undefined);
+/** Die zuletzt gesendete Antwort. Gesperrt wird nur nach einer richtigen: Nach einer falschen ändert man sie. */
+const aktuell = ref<Answer | undefined>(undefined);
+const geloest = computed(() => props.checked && aktuell.value !== undefined && check(task.value, aktuell.value));
+function sende(a: Answer | undefined): void {
+  aktuell.value = a;
+  emit("answer", a);
+}
 watch(
   () => props.seed,
   () => {
     text.value = "";
     gewaehlt.value = [];
     option.value = undefined;
+    aktuell.value = undefined;
   },
 );
 
 function eingabe(e: Event): void {
   text.value = (e.target as HTMLInputElement).value;
-  emit("answer", liesZahl(text.value));
+  sende(liesZahl(text.value));
 }
 function waehle(id: string): void {
   option.value = id;
-  emit("answer", id);
+  sende(id);
 }
 function antippen(id: string): void {
-  if (gewaehlt.value.includes(id) || props.checked) return;
+  if (gewaehlt.value.includes(id) || geloest.value) return;
   gewaehlt.value = [...gewaehlt.value, id];
-  emit("answer", gewaehlt.value.length === task.value.optionen.length ? gewaehlt.value : undefined);
+  sende(gewaehlt.value.length === task.value.optionen.length ? gewaehlt.value : undefined);
 }
 function zuruecksetzen(): void {
   gewaehlt.value = [];
-  emit("answer", undefined);
+  sende(undefined);
 }
 const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
 </script>
@@ -54,13 +65,19 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
 <template>
   <div class="spektrum-aufgabe">
     <p>{{ frageText(task, props) }}</p>
+    <p class="nur-text">{{ angaben(task) }}</p>
 
     <Spektrum
-      v-if="art === 'sensor'"
-      name="Die Bereiche der Strahlung, kurze Wellen oben. Eine Quelle ist markiert."
+      v-if="art === 'sensor' || art === 'quelle'"
+      :name="
+        art === 'sensor'
+          ? 'Die Bereiche der Strahlung ohne Namen, kurze Wellen oben, das Fenster des Auges benannt. Eine Strahlung X ist markiert.'
+          : 'Die Bereiche der Strahlung ohne Namen, kurze Wellen oben, das Fenster des Auges benannt. Vier Strahlungen sind markiert.'
+      "
       art="baender"
       :marken="task.marken"
       ohne-wert
+      ohne-bereich
     />
     <Spektrum
       v-else-if="art === 'messen'"
@@ -77,15 +94,15 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
       wenig-beschriftung
     />
 
-    <fieldset v-if="art === 'sensor'" class="optionen">
-      <legend>Welcher Sensor?</legend>
+    <fieldset v-if="art === 'sensor' || art === 'quelle'" class="optionen">
+      <legend>{{ art === "sensor" ? "Welcher Sensor?" : "Welche Strahlung?" }}</legend>
       <label v-for="o in task.optionen" :key="o.id" class="option">
         <input
           type="radio"
-          name="sensor"
+          :name="gruppe"
           :value="o.id"
           :checked="option === o.id"
-          :disabled="checked"
+          :disabled="geloest"
           @change="waehle(o.id)"
         />
         <span>{{ o.name }}</span>
@@ -94,7 +111,7 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
 
     <label v-else-if="art !== 'ordnen'" class="zahl">
       <span>Deine Antwort ({{ einheit }})</span>
-      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="checked" @input="eingabe" />
+      <input type="text" inputmode="decimal" autocomplete="off" :value="text" :disabled="geloest" @input="eingabe" />
     </label>
 
     <div v-else class="ordnen">
@@ -108,13 +125,13 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
           :key="o.id"
           type="button"
           class="knopf"
-          :disabled="gewaehlt.includes(o.id) || checked"
+          :disabled="gewaehlt.includes(o.id) || geloest"
           @click="antippen(o.id)"
         >
           {{ o.name }}
         </button>
       </div>
-      <button type="button" class="knopf zurueck" :disabled="gewaehlt.length === 0 || checked" @click="zuruecksetzen">
+      <button type="button" class="knopf zurueck" :disabled="gewaehlt.length === 0 || geloest" @click="zuruecksetzen">
         Neu ordnen
       </button>
     </div>
@@ -122,6 +139,14 @@ const einheit = computed(() => (props.art === "messen" ? "cm" : "mal"));
 </template>
 
 <style scoped>
+.nur-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 .spektrum-aufgabe {
   display: grid;
   gap: 0.75rem;

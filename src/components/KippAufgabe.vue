@@ -1,9 +1,9 @@
 <script setup lang="ts">
 // Aufgabe an der Kipplandschaft. Die Logik steht in KippAufgabe.ts. Die Komponente ist nur die Eingabe: eine Skala des
-// Reglers mit drei nummerierten Stellungen und die Wahl zwischen Zustand A und B. „Prüfen“, die Rückmeldung und „Neue
+// Reglers mit drei nummerierten Stellungen und je Stellung die Wahl zwischen Zustand A und B. „Prüfen“, die Rückmeldung und „Neue
 // Aufgabe“ kommen vom Explainer. Nach einer richtigen Antwort läuft der Verlauf in Echtzeit: nach 2 s und 6 s die nächste
 // Stellung, die Kugel rollt, wenn ihre Mulde verschwindet. Am Ende bleibt das Bild stehen.
-import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, useId, watch } from "vue";
 import Kipplandschaft from "./Kipplandschaft.vue";
 import { check, generate } from "./KippAufgabe.ts";
 
@@ -16,10 +16,20 @@ const props = defineProps<{
   /** Ob der Explainer die Antwort geprüft hat. */
   checked: boolean;
 }>();
-const emit = defineEmits<{ answer: ["links" | "rechts" | undefined] }>();
+type Mulde = "links" | "rechts";
+const emit = defineEmits<{ answer: [Mulde[] | undefined] }>();
 
 const task = computed(() => generate(props.seed, props));
-const gewaehlt = ref<"links" | "rechts" | undefined>(undefined);
+/** Eigener Name der Optionsgruppen: Zwei Aufgaben auf einer Seite teilen sich keine Gruppe. */
+const gruppe = useId();
+const gewaehlt = ref<(Mulde | undefined)[]>([undefined, undefined, undefined]);
+const vollstaendig = (g: (Mulde | undefined)[]): Mulde[] | undefined =>
+  g.every((m) => m !== undefined) ? (g as Mulde[]) : undefined;
+/** Gesperrt nur nach einer richtigen Antwort: Nach einer falschen ändert man die Wahl und prüft noch einmal. */
+const geloest = computed(() => {
+  const a = vollstaendig(gewaehlt.value);
+  return props.checked && a !== undefined && check(task.value, a);
+});
 const anzeige = ref<number>(task.value.verlauf[0] as number);
 const zeigeLandschaft = ref(false);
 let timer: ReturnType<typeof setTimeout>[] = [];
@@ -33,15 +43,17 @@ onMounted(() => {
 });
 onBeforeUnmount(stoppen);
 
-function waehle(m: "links" | "rechts"): void {
-  gewaehlt.value = m;
-  emit("answer", m);
+function waehle(i: number, m: Mulde): void {
+  const g = [...gewaehlt.value];
+  g[i] = m;
+  gewaehlt.value = g;
+  emit("answer", vollstaendig(g));
 }
 watch(
   () => props.seed,
   () => {
     stoppen();
-    gewaehlt.value = undefined;
+    gewaehlt.value = [undefined, undefined, undefined];
     zeigeLandschaft.value = false;
     anzeige.value = task.value.verlauf[0] as number;
   },
@@ -50,7 +62,8 @@ watch(
   () => props.checked,
   (ja) => {
     stoppen();
-    if (!ja || gewaehlt.value === undefined || !check(task.value, gewaehlt.value)) {
+    const antwort = vollstaendig(gewaehlt.value);
+    if (!ja || antwort === undefined || !check(task.value, antwort)) {
       zeigeLandschaft.value = false;
       return;
     }
@@ -91,29 +104,18 @@ const marken = computed(() => task.value.verlauf.map((v, i) => ({ v, n: i + 1, y
         <text :x="X(m.v)" :y="m.y + 5" text-anchor="middle" class="text fett">{{ m.n }}</text>
       </g>
     </svg>
-    <fieldset class="optionen">
-      <legend>Wo liegt die Kugel nach Stellung 3?</legend>
-      <label class="option">
+    <fieldset v-for="n in 3" :key="n" class="optionen">
+      <legend>Nach Stellung {{ n }}</legend>
+      <label v-for="m in ['links', 'rechts'] as const" :key="m" class="option">
         <input
           type="radio"
-          name="kugel"
-          value="links"
-          :checked="gewaehlt === 'links'"
-          :disabled="checked"
-          @change="waehle('links')"
+          :name="`${gruppe}-${n}`"
+          :value="m"
+          :checked="gewaehlt[n - 1] === m"
+          :disabled="geloest"
+          @change="waehle(n - 1, m)"
         />
-        <span>In Zustand A (links)</span>
-      </label>
-      <label class="option">
-        <input
-          type="radio"
-          name="kugel"
-          value="rechts"
-          :checked="gewaehlt === 'rechts'"
-          :disabled="checked"
-          @change="waehle('rechts')"
-        />
-        <span>In Zustand B (rechts)</span>
+        <span>{{ m === "links" ? "Zustand A (links)" : "Zustand B (rechts)" }}</span>
       </label>
     </fieldset>
     <Kipplandschaft
@@ -161,8 +163,9 @@ const marken = computed(() => task.value.verlauf.map((v, i) => ({ v, n: i + 1, y
   stroke-width: 2;
 }
 .optionen {
-  display: grid;
-  gap: 0.375rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem 1rem;
   border: 1px solid var(--page-border);
   border-radius: 0.5rem;
   padding: 0.5rem 0.75rem;

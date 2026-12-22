@@ -2,10 +2,23 @@
 // „sensor“ (welcher Sensor zeigt die Strahlung einer Quelle), „messen“ (Wellenlänge am Lineal), „faktor“ (wievielmal
 // länger an der Skala), „energie“ (wievielmal mehr Energie je Teilchen), „ordnen“ (Quellen sortieren). Die Zahlen
 // stehen in der Zeichnung, nicht im Aufgabentext.
-import { GERAETE, SENSOREN, bandVon, geraet, laenge, mische, rund, zahl, zufall } from "./Strahlung.ts";
-import type { GeraetId, SensorId } from "./Strahlung.ts";
+import {
+  BAENDER,
+  GERAETE,
+  SENSOREN,
+  geraet,
+  laenge,
+  lageText,
+  mische,
+  rund,
+  wahl,
+  zahl,
+  zeile,
+  zufall,
+} from "./Strahlung.ts";
+import type { BandId, GeraetId, SensorId } from "./Strahlung.ts";
 
-export type Art = "sensor" | "messen" | "faktor" | "energie" | "ordnen";
+export type Art = "sensor" | "quelle" | "messen" | "faktor" | "energie" | "ordnen";
 
 export interface Props {
   art: Art;
@@ -37,9 +50,11 @@ export interface Task {
 }
 
 // ---------------------------------------------------------------------------------------------------------------
-// Sensor wählen
+// Sensor wählen („sensor“) und Strahlung zum Sensor finden („quelle“). Die Leiste zeigt die Bereiche ohne Namen, nur
+// das Fenster des Auges ist benannt: Wer den Bereich finden will, liest die Lage auf der Leiste der Seite ab.
 
 const KEINER = "keiner";
+type SensorAntwort = "handykamera" | "waermebild" | "uvkarte" | "roentgenfilm" | typeof KEINER;
 const SENSOR_OPTIONEN: Option[] = [
   ...(["handykamera", "waermebild", "uvkarte", "roentgenfilm"] as SensorId[]).map((id) => ({
     id,
@@ -48,47 +63,139 @@ const SENSOR_OPTIONEN: Option[] = [
   { id: KEINER, name: "keiner der vier" },
 ];
 
-/** Quellen und der Sensor, der ihre Strahlung zeigt. Zwei von acht löst auch die Alltagsregel „Infrarot ist Wärme“. */
-const POOL: readonly { quelle: GeraetId; sensor: SensorId | typeof KEINER }[] = [
-  { quelle: "fernbedienung", sensor: "handykamera" },
-  { quelle: "eiswuerfel", sensor: "waermebild" },
-  { quelle: "radar", sensor: KEINER },
-  { quelle: "ueberwachung", sensor: "handykamera" },
-  { quelle: "herdplatte", sensor: "waermebild" },
-  { quelle: "lichtschranke", sensor: "handykamera" },
-  { quelle: "router", sensor: KEINER },
-  { quelle: "handy", sensor: KEINER },
+/** Der Bereich, in dem jede Antwort richtig ist (Handykamera: das nahe Infrarot, nicht das Licht, das jeder sieht). */
+const BEREICH_ZU: Record<Exclude<SensorAntwort, typeof KEINER>, BandId> = {
+  handykamera: "nahir",
+  waermebild: "waerme",
+  uvkarte: "uv",
+  roentgenfilm: "roentgen",
+};
+const KEIN_SENSOR: BandId[] = ["mikro", "radio"];
+
+/**
+ * Die richtige Antwort je Nummer, in einem Takt von 20: Handykamera, Röntgenfilm und „keiner“ je 5, Wärmebildkamera 3,
+ * UV-Testkarte 2. So liegt jede feste Antwort bei höchstens 25 %, und die Alltagsregel „unter dem Fenster ist Wärme,
+ * darüber UV“ trifft nur ein Viertel.
+ */
+const TAKT: readonly SensorAntwort[] = [
+  "handykamera",
+  "roentgenfilm",
+  KEINER,
+  "waermebild",
+  "handykamera",
+  KEINER,
+  "uvkarte",
+  "roentgenfilm",
+  "handykamera",
+  KEINER,
+  "waermebild",
+  "roentgenfilm",
+  "handykamera",
+  KEINER,
+  "uvkarte",
+  "roentgenfilm",
+  "waermebild",
+  "handykamera",
+  KEINER,
+  "roentgenfilm",
 ];
+
+/** Eine Wellenlänge in der Mitte eines Bereichs (auf der Leiste zählt nur die Zeile). */
+const mitteVon = (id: BandId): number => {
+  if (id === "waerme") return 1e-5; // 10 µm: dort, wo die Wärmebildkamera misst
+  const b = BAENDER.find((x) => x.id === id) as (typeof BAENDER)[number];
+  return Math.sqrt(b.von * b.bis);
+};
 
 function sensorAufgabe(seed: number): Task {
   const next = zufall(seed);
-  const eintrag = POOL[(seed - 1) % POOL.length] as (typeof POOL)[number];
-  const g = geraet(eintrag.quelle);
+  const richtig = TAKT[(seed - 1) % TAKT.length] as SensorAntwort;
+  const band = richtig === KEINER ? wahl(next, KEIN_SENSOR) : BEREICH_ZU[richtig];
   return {
     art: "sensor",
-    form: eintrag.sensor,
-    marken: [{ name: g.name, lambda: g.lambda }],
+    form: richtig,
+    marken: [{ name: "Strahlung X", lambda: mitteVon(band) }],
     optionen: mische(next, SENSOR_OPTIONEN),
-    richtig: eintrag.sensor,
+    richtig,
     toleranz: 0,
-    daten: { quelle: g.id, band: bandVon(g.lambda).name },
+    daten: { band, lage: lageText(band) },
   };
 }
 
-/** Die Alltagsregel: „Infrarot ist Wärme, also die Wärmebildkamera; alles andere Unsichtbare zeigt die Handykamera.“ */
+/** Die Alltagsregel „Infrarot ist Wärme, Ultraviolett ist Sonne“: unter dem Fenster Wärmebild, darüber UV-Karte. */
 function sensorNaiv(task: Task): Answer {
-  const band = bandVon(task.marken[0]?.lambda ?? 1).id;
-  if (band === "nahir" || band === "waerme") return "waermebild";
-  return "handykamera";
+  return zeile(task.daten["band"] as BandId) > zeile("sichtbar") ? "waermebild" : "uvkarte";
+}
+
+/**
+ * Für „quelle“: der Sensor und die Bereiche, die er nicht erfasst. Handykamera und Wärmebildkamera kommen doppelt so oft
+ * wie die UV-Testkarte: Ultraviolett neben dem Licht kennt man aus dem Alltag. Der Röntgenfilm fehlt, denn echter Film
+ * wird auch von Licht und Ultraviolett geschwärzt (er liegt darum in einer lichtdichten Hülle).
+ */
+const QUELLE_SENSOREN: readonly { sensor: Exclude<SensorAntwort, typeof KEINER>; nicht: BandId[] }[] = [
+  { sensor: "handykamera", nicht: ["roentgen", "uv", "waerme", "mikro", "radio"] },
+  { sensor: "waermebild", nicht: ["roentgen", "uv", "nahir", "mikro", "radio"] },
+  { sensor: "handykamera", nicht: ["roentgen", "uv", "waerme", "mikro", "radio"] },
+  { sensor: "uvkarte", nicht: ["roentgen", "nahir", "waerme", "mikro", "radio"] },
+  { sensor: "waermebild", nicht: ["roentgen", "uv", "nahir", "mikro", "radio"] },
+];
+
+function quelleAufgabe(seed: number): Task {
+  const next = zufall(seed);
+  const q = QUELLE_SENSOREN[(seed - 1) % QUELLE_SENSOREN.length] as (typeof QUELLE_SENSOREN)[number];
+  // die richtige Nummer wechselt in einem eigenen Takt, unabhängig vom Sensor
+  const richtigeNummer = ((Math.floor((seed - 1) / QUELLE_SENSOREN.length) + seed) % 4) + 1;
+  // eine falsche Strahlung liegt direkt am Fenster des Auges (nahes Infrarot oder Ultraviolett): Die Nähe zum Licht
+  // allein entscheidet nicht
+  const nah = (["nahir", "uv"] as BandId[]).filter((b) => q.nicht.includes(b));
+  const naheFalsche = wahl(next, nah);
+  const falsche = [
+    naheFalsche,
+    ...mische(
+      next,
+      q.nicht.filter((b) => b !== naheFalsche),
+    ).slice(0, 2),
+  ];
+  const baender = mische(next, falsche);
+  baender.splice(richtigeNummer - 1, 0, BEREICH_ZU[q.sensor]);
+  return {
+    art: "quelle",
+    form: q.sensor,
+    marken: baender.map((b, i) => ({ name: `Strahlung ${i + 1}`, lambda: mitteVon(b) })),
+    optionen: [1, 2, 3, 4].map((n) => ({ id: String(n), name: `Strahlung ${n}` })),
+    richtig: String(richtigeNummer),
+    toleranz: 0,
+    daten: {
+      sensor: SENSOREN.find((s) => s.id === q.sensor)?.name ?? q.sensor,
+      baender: baender.join(","),
+      lagen: baender.map((b, i) => `Strahlung ${i + 1} ${lageText(b)}`).join("; "),
+    },
+  };
+}
+
+/** Die Strahlung, die auf der anderen Seite des Fensters liegt als die richtige (oben und unten verwechselt). */
+function spiegel(task: Task): Answer {
+  const baender = String(task.daten["baender"]).split(",") as BandId[];
+  const richtig = baender[Number(task.richtig) - 1] as BandId;
+  const ziel = 2 * zeile("sichtbar") - zeile(richtig);
+  const i = baender.findIndex((b) => zeile(b) === ziel);
+  return i < 0 ? String((Number(task.richtig) % 4) + 1) : String(i + 1);
+}
+
+/** Die Alltagsregel für „quelle“: die Strahlung, die dem Fenster des Auges am nächsten liegt, „sieht man fast“. */
+function quelleNaiv(task: Task): Answer {
+  const baender = String(task.daten["baender"]).split(",") as BandId[];
+  const abstand = baender.map((b) => Math.abs(zeile(b) - zeile("sichtbar")));
+  return String(abstand.indexOf(Math.min(...abstand)) + 1);
 }
 
 // ---------------------------------------------------------------------------------------------------------------
 // Wellenlänge messen
 
 function messenAufgabe(seed: number): Task {
-  const next = zufall(seed);
   const l = [1.5, 2, 2.5, 3, 3.5, 4, 4.5][(seed - 1) % 7] as number;
-  const start = [0.5, 1, 1.5, 2][Math.floor(next() * 4)] as number;
+  // der erste Berg liegt auf einem Viertelzentimeter zwischen 0,5 und 3 cm: 7 · 11 = 77 verschiedene Bilder
+  const start = 0.5 + (Math.floor((seed - 1) / 7) % 11) * 0.25;
   const n = Math.min(4, Math.floor((14 - start) / l));
   return {
     art: "messen",
@@ -209,6 +316,8 @@ export function generate(seed: number, props?: Props): Task {
       return faktorAufgabe(seed, true);
     case "ordnen":
       return ordnenAufgabe(seed);
+    case "quelle":
+      return quelleAufgabe(seed);
     default:
       return sensorAufgabe(seed);
   }
@@ -237,11 +346,21 @@ const num = (t: Task, key: string): number => Number(t.daten[key]);
 const FEHLER: Fehler[] = [
   {
     art: "sensor",
-    text: "Infrarot mit Wärme gleichgesetzt: Die Wärmebildkamera zeigt jedes Infrarot.",
-    antwort: () => "waermebild",
+    text: "Infrarot mit Wärme gleichgesetzt: unter dem Fenster des Auges die Wärmebildkamera, darüber die UV-Testkarte.",
+    antwort: (t) => sensorNaiv(t),
   },
   { art: "sensor", text: "Gemeint, die Handykamera zeige jede unsichtbare Strahlung.", antwort: () => "handykamera" },
-  { art: "sensor", text: "Gemeint, was man nicht sehe, strahle nicht: keiner der Sensoren.", antwort: () => KEINER },
+  { art: "sensor", text: "Gemeint, was man nicht sehe, erfasse kein Sensor: keiner der vier.", antwort: () => KEINER },
+  {
+    art: "quelle",
+    text: "Die Strahlung gewählt, die dem Fenster des Auges am nächsten liegt.",
+    antwort: (t) => quelleNaiv(t),
+  },
+  {
+    art: "quelle",
+    text: "Die Strahlung auf der anderen Seite des Fensters gewählt: Bereiche über und unter dem Fenster verwechselt.",
+    antwort: (t) => spiegel(t),
+  },
   { art: "messen", text: "Von Berg zu Tal gemessen: halbe Wellenlänge.", antwort: (t) => rund(num(t, "l") / 2, 3) },
   {
     art: "messen",
@@ -283,6 +402,8 @@ export function naiv(task: Task): Answer {
   switch (task.art) {
     case "sensor":
       return sensorNaiv(task);
+    case "quelle":
+      return quelleNaiv(task);
     case "messen":
       return rund(num(task, "l") * num(task, "n"), 3);
     case "faktor":
@@ -299,6 +420,7 @@ export function wrong(task: Task): Answer {
   const n = naiv(task);
   if (!check(task, n)) return n;
   if (task.art === "sensor") return task.richtig === KEINER ? "handykamera" : KEINER;
+  if (task.art === "quelle") return String((Number(task.richtig) % 4) + 1);
   if (task.art === "ordnen") return [...(task.richtig as string[])].reverse();
   return (task.richtig as number) * 7;
 }
@@ -314,20 +436,18 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
   if (check(task, answer)) return undefined;
   switch (task.art) {
     case "sensor": {
-      const quelle = task.marken[0]?.name ?? "";
-      const band = bandVon(task.marken[0]?.lambda ?? 1).id;
-      const infrarot = band === "nahir" || band === "waerme";
+      const lage = String(task.daten["lage"]);
       if (answer === KEINER)
-        return task.daten["quelle"] === "eiswuerfel"
-          ? "Überlege, was jeder Körper abgibt, auch ein kalter, und in welchem Bereich das liegt. Vergleiche diesen Bereich mit den Bereichen der vier Sensoren."
-          : `Du glaubst, dass die Quelle „${quelle}“ in keinem der Bereiche der Sensoren liegt. Prüfe das: Vergleiche den Bereich der Quelle mit den Bereichen der vier Sensoren in der Tabelle der Seite.`;
+        return `Du meinst, keiner der vier Sensoren erfasse die Strahlung X. Sie liegt ${lage}. Suche diese Zeile auf der Leiste im Abschnitt „Ausprobieren“ und lies den Namen des Bereichs ab. Vergleiche ihn mit der Tabelle der Sensoren.`;
       const s = SENSOREN.find((x) => x.id === answer);
       if (s === undefined) return "Wähle einen Sensor oder „keiner der vier“.";
-      if (infrarot && answer === "waermebild")
-        return "Die Wärmebildkamera erfasst nur den äußeren Teil des Infrarots, das Wärme-Infrarot. Infrarot ist ein breiter Bereich: Nicht jede Infrarot-Quelle liegt im äußeren Teil. Vergleiche, wo die Quelle auf der Leiste steht.";
-      if (infrarot && answer === "handykamera")
-        return "Die Handykamera erfasst Licht und das nahe Infrarot direkt neben dem Licht, aber nicht das Wärme-Infrarot weiter außen. Vergleiche, wo die Quelle auf der Leiste steht.";
-      return `Der Sensor „${s.name}“ erfasst den Bereich der Quelle nicht. Vergleiche den Bereich der Quelle auf der Leiste mit den Bereichen der Sensoren in der Tabelle der Seite.`;
+      return `Der Sensor „${s.name}“ erfasst diesen Bereich nicht. Die Strahlung X liegt ${lage}. Suche diese Zeile auf der Leiste im Abschnitt „Ausprobieren“, lies den Namen des Bereichs ab und vergleiche ihn mit der Tabelle der Sensoren.`;
+    }
+    case "quelle": {
+      const baender = String(task.daten["baender"]).split(",") as BandId[];
+      const b = baender[Number(answer) - 1];
+      if (b === undefined) return "Wähle eine der vier Strahlungen.";
+      return `Der Sensor „${task.daten["sensor"]}“ erfasst die Strahlung ${String(answer)} nicht: Sie liegt ${lageText(b)}. Suche in der Tabelle, welchen Bereich dieser Sensor erfasst, und finde die Zeile dieses Bereichs auf der Leiste im Abschnitt „Ausprobieren“.`;
     }
     case "messen": {
       if (typeof answer === "number" && nahAn(answer, rund(num(task, "l") / 2, 3)))
@@ -370,7 +490,9 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
 export function angaben(task: Task): string {
   switch (task.art) {
     case "sensor":
-      return `Auf der Leiste ist die Quelle „${task.marken[0]?.name}“ im Bereich „${task.daten["band"]}“ markiert. Zur Wahl stehen: ${task.optionen.map((o) => o.name).join(", ")}.`;
+      return `Auf der Leiste mit Bereichen ohne Namen ist die Strahlung X markiert: Sie liegt ${task.daten["lage"]}. Zur Wahl stehen: ${task.optionen.map((o) => o.name).join(", ")}.`;
+    case "quelle":
+      return `Gegeben ist der Sensor ${task.daten["sensor"]}. Auf der Leiste mit Bereichen ohne Namen liegen vier Strahlungen: ${task.daten["lagen"]}.`;
     case "messen":
       return `Ein Wellenbild mit ${task.daten["n"]} Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei ${zahl(num(task, "start"), 1)} cm, das erste Tal bei ${zahl(num(task, "start") + num(task, "l") / 2, 2)} cm.`;
     case "faktor":
@@ -399,6 +521,7 @@ export function frageText(task: Task, props: Props): string {
           : task.art === "messen"
             ? " Gib die Länge in cm an."
             : "";
+  if (task.art === "quelle") return `${props.frage} Sensor: ${task.daten["sensor"]}.`;
   return `${props.frage}${zusatz}`;
 }
 
@@ -423,7 +546,9 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
 
 const ABOUT: Record<Art, string> = {
   sensor:
-    "Auf der Leiste steht eine Quelle im Bereich ihrer Strahlung. Das Kind wählt den Sensor (Handykamera, Wärmebildkamera, UV-Karte, Röntgenfilm oder keiner), der diese Strahlung sichtbar macht.",
+    "Auf der Leiste mit Bereichen ohne Namen (nur das Fenster des Auges ist benannt) ist eine Strahlung X markiert. Das Kind findet den Bereich über die Lage zum Fenster des Auges und wählt den Sensor (Handykamera, Wärmebildkamera, UV-Testkarte, Röntgenfilm in Hülle oder keiner), der sie erfasst.",
+  quelle:
+    "Ein Sensor ist gegeben, auf der Leiste mit Bereichen ohne Namen liegen vier Strahlungen. Das Kind wählt die eine, die der Sensor erfasst.",
   messen:
     "Ein Wellenbild über einem Lineal in cm, Berge und Täler sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an.",
   faktor:
@@ -439,13 +564,20 @@ export const about = {
   answer:
     "Je nach Aufgabe: eine Option wählen, eine Zahl eingeben (Komma oder Punkt) oder die Quellen in der Reihenfolge antippen; danach „Prüfen“.",
   correct:
-    "Richtig ist der Sensor, dessen Bereich die Strahlung erfasst, die Wellenlänge von Berg zu Berg (auf 1,5 mm genau), der Faktor 10 hoch Zahl der Striche zwischen den Marken, oder die Reihenfolge nach Wellenlänge, bei Energie umgekehrt.",
+    "Richtig ist der Sensor, dessen Bereich die Strahlung erfasst (oder die Strahlung im Bereich des Sensors), die Wellenlänge von Berg zu Berg (auf 1,5 mm genau), der Faktor 10 hoch Zahl der Striche zwischen den Marken, oder die Reihenfolge nach Wellenlänge, bei Energie umgekehrt.",
   mistakes: FEHLER.map((f) => f.text),
 };
 
-/** Liest eine Zahl, wie Lernende sie tippen: „1000“, „1.000“, „1 000“, „0,001“, „2,5“. */
+/**
+ * Liest eine Zahl, wie Lernende sie tippen: „1000“, „1.000“, „1 000“, „0,001“, „2,5“, „+6“, „−2“ (auch mit dem
+ * Minuszeichen U+2212) und mit Einheit dahinter („238 W/m²“, „6 K“, „4 cm“).
+ */
 export function liesZahl(text: string): number | undefined {
-  let t = text.trim().replace(/\s/g, "").replace("−", "-");
+  let t = text
+    .trim()
+    .replace(/[\u2212\u2013]/g, "-")
+    .replace(/\s/g, "")
+    .replace(/(W\/m²|W\/m2|mal|cm|nm|µm|K|°C|%)$/i, "");
   if (t === "") return undefined;
   if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, "");
   const n = Number(t.replace(",", "."));

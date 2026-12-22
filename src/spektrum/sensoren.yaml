@@ -9,15 +9,17 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du erklären, welche Strahlung wir sehen und welche nur Sensoren erfassen. Du kennst
-          Lichtstrahlen schon. Jetzt kommt dazu, dass es Strahlung gibt, die kein Auge sieht.
+          Nach dieser Seite kannst du erklären, welche Strahlung wir sehen und welche nur Sensoren erfassen.
 
-          Strahlung breitet sich als Welle aus. Es gibt kurze und lange Wellen, mehr dazu auf der nächsten Seite. Die
-          **Spektrum-Leiste** ordnet die Bereiche der Strahlung: kurze Wellen oben, lange unten. Der dick umrandete
-          Bereich ist das **Fenster des Auges**. Die gestrichelten Bereiche sieht niemand ohne Hilfe. Die Rauten ◆ sind
-          **Quellen**, Dinge, die Strahlung abgeben. Schalte einen **Sensor** ein, ein Gerät, das Strahlung erfasst:
-          Ein gefüllter Punkt ● heißt, er erfasst diese Quelle, ein leerer Punkt ○ heißt, er erfasst sie nicht. Sage
-          vorher, was die Handykamera zeigt, und schalte sie dann ein.
+          Stell dir vor: Der Fernseher reagiert nicht auf die Fernbedienung. Ben richtet die Handykamera auf das
+          Lämpchen vorn und drückt eine Taste. Auf dem Display blinkt ein heller Punkt, mit bloßem Auge sieht Ben
+          nichts. Die Fernbedienung sendet also etwas, das die Kamera erfasst, das Auge aber nicht.
+
+          Strahlung breitet sich als Welle aus, mit kurzen oder langen Wellen. Die **Spektrum-Leiste** ordnet die
+          Bereiche der Strahlung in Zeilen: kurze Wellen oben. Die dick umrandete Zeile ist das **Fenster des Auges**.
+          Die Rauten ◆ sind **Quellen**, Dinge, die Strahlung abgeben. Oben schaltest du einen **Sensor** ein, ein
+          Gerät, das Strahlung erfasst: ● heißt, er erfasst die Quelle, ○ heißt, er erfasst sie nicht. Überlege zuerst,
+          welche Quellen die Handykamera zeigt, dann schalte sie ein.
       - type: vue-component
         id: leiste-baender
         component: Spektrum
@@ -25,47 +27,52 @@ blocks:
           name: Die Bereiche der Strahlung von Gamma bis Radiowellen, kurze Wellen oben, mit Quellen und Sensoren zum Zuschalten.
           art: baender
           geraete:
-            [fernbedienung, ueberwachung, lichtschranke, mensch, eiswuerfel, sonnenbrand, router, radar, zahnarzt]
+            [sonne, fernbedienung, ueberwachung, mensch, eiswuerfel, sonnenbrand, router, radar, radiosender, zahnarzt]
           sensoren: [handykamera, waermebild, uvkarte, roentgenfilm]
         nojs: |
           Die Leiste von kurzen zu langen Wellen: Gamma, Röntgen, Ultraviolett, sichtbar (das Fenster des Auges), nahes
           Infrarot, Wärme-Infrarot, Mikrowellen, Radiowellen. Quellen: Röntgen (Zahnarzt) (Röntgen), Sonnenbrand-UV
-          (Ultraviolett), TV-Fernbedienung, Nachtsicht-Lampe und Lichtschranke am Tor (nahes Infrarot), Mensch und Eiswürfel (Wärme-Infrarot),
-          WLAN-Router und Radar im Auto (Mikrowellen). Handykamera erfasst sichtbar und nahes Infrarot, Wärmebildkamera nur Wärme-Infrarot,
-          UV-Testkarte nur Ultraviolett, Röntgenfilm nur Röntgen.
+          (Ultraviolett), Sonnenlicht (sichtbar), TV-Fernbedienung und Nachtsicht-Lampe (nahes Infrarot), Mensch und Eiswürfel (Wärme-Infrarot),
+          WLAN-Router und Radar im Auto (Mikrowellen), UKW-Radiosender (Radiowellen). Gamma hat keine Quelle. Handykamera erfasst sichtbar und nahes Infrarot, Wärmebildkamera nur Wärme-Infrarot,
+          UV-Testkarte nur Ultraviolett, Röntgenfilm in Hülle nur Röntgen.
   - type: section
     id: erklaerung
     title: Was ein Sensor erfasst
     blocks:
       - type: text
         text: |
-          Dass du etwas nicht siehst, heißt nicht, dass es nicht strahlt. Die Fernbedienung sendet unsichtbares
-          **Infrarot**. Die Handykamera zeigt es bei vielen Handys als hellen Punkt (oft nur die Selfie-Kamera), denn ihr Sensor erfasst auch das **nahe Infrarot**
-          neben dem Licht. Ein Sensor zeigt nur Strahlung aus dem **Bereich**, den er erfasst. Alles andere geht an
-          ihm vorbei.
+          Dass du etwas nicht siehst, heißt nicht, dass es nicht strahlt. Ein Sensor zeigt nur Strahlung aus dem
+          **Bereich**, den er erfasst. Die Fernbedienung und die Nachtsicht-Lampe (sie leuchtet nachts für
+          Überwachungskameras) senden **nahes Infrarot**, direkt unter dem Fenster des Auges. Die Handykamera erfasst es bei vielen Handys (oft nur die Selfie-Kamera); in dieser App ist mit
+          „Handykamera“ eine wie die von Ben gemeint.
 
-          Infrarot ist ein breiter Bereich. Weit außen liegt das **Wärme-Infrarot**: Dort strahlen Körper bei
-          Alltagstemperatur am stärksten, auch ein kalter Eiswürfel. Das ist die **Wärmestrahlung**, die jeder Körper wegen
-          seiner Temperatur abgibt. Nur eine Wärmebildkamera zeigt sie. Die Mikrowellen von WLAN und Radar erfasst keiner der vier Sensoren der
-          Tabelle. Glas hält Wärmestrahlung zurück: Durch eine Fensterscheibe sieht
-          die Wärmebildkamera nur die Scheibe, obwohl du hindurchsiehst.
+          Weiter unten liegt das **Wärme-Infrarot**: Dort strahlen Körper bei
+          Alltagstemperatur am stärksten, ein Mensch und auch ein Eiswürfel: Kalt heißt nur kälter als wir, auch Eis
+          hat eine Temperatur. Das ist die **Wärmestrahlung**, die
+          jeder Körper wegen seiner Temperatur abgibt. Nur eine Wärmebildkamera zeigt sie. Über dem Fenster liegen
+          Ultraviolett (die UV-Testkarte zeigt es, es macht Sonnenbrand) und Röntgen (der Röntgenfilm in Hülle beim Zahnarzt, die Hülle hält Licht ab). Die
+          Mikrowellen von WLAN und Radar, die Radiowellen des UKW-Senders und Gamma (ganz oben, von radioaktiven
+          Stoffen) erfasst keiner der vier Sensoren der Tabelle. Glas hält Wärmestrahlung zurück:
+          Durch eine Fensterscheibe sieht die Wärmebildkamera nur die Scheibe, obwohl du hindurchsiehst.
+
+          In den Übungen stehen die Bereiche **ohne Namen**. Zähle die Zeilen vom Fenster des Auges aus und vergleiche
+          mit der Leiste oben.
       - type: table
         caption: Welcher Sensor erfasst welche Bereiche
         header: [Sensor, Erfasst]
         rows:
           - [Auge, sichtbar]
-          - [Handykamera, sichtbar und nahes Infrarot]
+          - [Handykamera, "sichtbar, nahes Infrarot"]
           - [Wärmebildkamera, Wärme-Infrarot]
           - [UV-Testkarte, Ultraviolett]
-          - [Röntgenfilm, Röntgen]
+          - [Röntgenfilm in Hülle, Röntgen]
       - type: note
         title: Merke
         blocks:
           - type: text
             text: |
-              Ein Sensor zeigt eine Quelle nur, wenn ihre Strahlung in seinem Bereich liegt. Infrarot ist ein
-              breiter Bereich: Körper bei Alltagstemperatur strahlen im äußeren Teil, dem Wärme-Infrarot. Auch Tiere haben Sensoren:
-              Bienen sehen Ultraviolett, Grubenottern spüren Wärmestrahlung.
+              Ein Sensor zeigt nur Strahlung aus seinem Bereich. Auch Tiere haben Sensoren: Bienen sehen Ultraviolett,
+              Grubenottern spüren Wärmestrahlung.
   - type: section
     id: uebung
     title: Übung
@@ -80,73 +87,72 @@ blocks:
           - text: Ein Sensor zeigt nur Strahlung aus dem Bereich, den er erfasst.
             correct: true
             info: Außerhalb seines Bereichs bleibt die Strahlung für ihn unsichtbar.
-          - text: Bienen sehen Ultraviolett, das unser Auge nicht erfasst.
+          - text: Eine Nachtsicht-Lampe leuchtet für die Kamera, obwohl wir sie nicht sehen.
             correct: true
-            info: Bienen sehen Muster auf Blüten, die im sichtbaren Licht fehlen.
+            info: Sie sendet nahes Infrarot, das Kameras erfassen, das Auge aber nicht.
           - text: Eine Fernbedienung sendet Strahlung, obwohl wir nichts sehen.
             correct: true
             info: Sie sendet nahes Infrarot. Eine Handykamera zeigt es.
           - text: Infrarot ist immer Wärmestrahlung, die man mit der Wärmebildkamera sieht.
             correct: false
-            info: Nur der äußere Teil des Infrarots ist Wärmestrahlung. Das nahe Infrarot zeigt die Handykamera.
+            info: Die Wärmebildkamera erfasst nur das Wärme-Infrarot, in dem Körper bei Alltagstemperatur strahlen. Das nahe Infrarot der Fernbedienung zeigt die Handykamera.
         explanation: Das Auge ist ein Sensor mit eigenem Bereich. Andere Sensoren und Tiere erfassen andere Bereiche.
       - type: vue-component
         id: sensor-waehlen
         component: SpektrumAufgabe
         props:
           art: sensor
-          frage: Welcher Sensor macht die Strahlung der markierten Quelle sichtbar?
+          frage: Welcher Sensor macht die markierte Strahlung X sichtbar? Die Bereiche stehen ohne Namen, zähle die Zeilen vom Fenster des Auges aus.
         examples:
           accepted:
             - { answer: handykamera, seed: 1 }
-            - { answer: waermebild, seed: 2 }
+            - { answer: roentgenfilm, seed: 2 }
           rejected:
             - { answer: waermebild, seed: 1 }
-            - { answer: handykamera, seed: 2 }
+            - { answer: keiner, seed: 2 }
       - type: single-choice
         id: herdplatte-handykamera
-        text: Nele hält ihre Handykamera vor eine Herdplatte, die gerade ausgeschaltet wurde. Auf dem Display ist nichts Besonderes zu sehen. Nele sagt, die Platte strahle nichts ab. Was stimmt?
+        text: Eine Herdplatte ist seit einer Viertelstunde aus, aber noch warm. Nele hält die Handykamera davor, die bei der Fernbedienung einen hellen Punkt gezeigt hat. Auf dem Display ist nichts Besonderes zu sehen. Warum?
         options:
+          - text: Die Platte strahlt Infrarot wie die Fernbedienung, nur zu schwach für die Kamera.
+            correct: false
+            info: Die Fernbedienung sendet nahes Infrarot. Eine warme Platte strahlt vor allem im Wärme-Infrarot, weiter außen.
+          - text: Die Platte strahlt im Wärme-Infrarot, und diesen Bereich erfasst die Kamera nicht.
+            correct: true
+            info: Die Handykamera erfasst Licht und nahes Infrarot. Das Wärme-Infrarot liegt auf der Leiste weiter unten.
           - text: Die Platte strahlt nichts mehr ab, weil sie schon ausgeschaltet worden ist.
             correct: false
-            info: Jeder Körper gibt Wärmestrahlung ab, solange er warm ist. Auch ein ausgeschalteter Herd ist noch warm.
-          - text: Die Platte strahlt Wärmestrahlung ab, die Handykamera sieht sie aber nicht.
-            correct: true
-            info: Wärmestrahlung liegt weit außen im Infrarot. Die Handykamera erfasst nur Licht und nahes Infrarot.
-          - text: Die Handykamera ist defekt, denn eine Kamera müsste jede Strahlung zeigen.
+            info: Jeder Körper gibt Wärmestrahlung ab, solange er eine Temperatur hat, auch eine ausgeschaltete Platte.
+          - text: Die Kamera zeigt Infrarot nur im Dunkeln, darum sieht man jetzt nichts.
             correct: false
-            info: Keine Kamera zeigt jede Strahlung. Jeder Sensor erfasst nur seinen Bereich.
-          - text: Die Platte ist zu kalt, denn Wärmestrahlung gibt es erst ab etwa 100 Grad.
-            correct: false
-            info: Es gibt keine Mindesttemperatur. Auch ein Eiswürfel strahlt Wärme ab, nur schwächer.
+            info: Die Kamera zeigt das nahe Infrarot auch im Hellen, wie bei der Fernbedienung. Hier liegt die Strahlung in einem anderen Bereich.
         explanation: Ob ein Sensor etwas zeigt, hängt vom Bereich der Strahlung ab. Dass er nichts zeigt, beweist nicht, dass nichts strahlt.
       - type: single-choice
         id: waermebild-fenster
-        text: Eine Wärmebildkamera filmt durch ein geschlossenes Fenster in ein warmes Zimmer. Was zeigt das Bild?
+        text: "Im Winter filmt jemand ein Haus mit der Wärmebildkamera. Die Fenster erscheinen heller (wärmer) als die Wand. Lisa sagt: „Durch die Fenster sieht die Kamera die warme Stube.“ Was stimmt?"
         options:
-          - text: Vor allem die Scheibe selbst, denn Glas hält Wärmestrahlung zurück.
+          - text: Lisa irrt, die Kamera zeigt die Scheiben, die selbst wärmer sind als die Wand.
             correct: true
-            info: Glas lässt Licht durch, aber Wärmestrahlung nicht. Die Kamera zeigt die Wärmestrahlung der Scheibe.
-          - text: Das Zimmer genau wie ohne Scheibe, denn Glas ist durchsichtig.
+            info: Glas hält Wärmestrahlung zurück. Die Scheiben lassen mehr Wärme nach außen und werden darum wärmer als die gedämmte Wand.
+          - text: Lisa hat recht, denn Glas ist durchsichtig, also auch für die Kamera.
             correct: false
             info: Durchsichtig ist Glas nur für Licht. Für Wärmestrahlung ist es undurchsichtig.
-          - text: Das Zimmer dahinter, nur etwas dunkler, weil die Scheibe etwas schluckt.
+          - text: Lisa hat recht, die Kamera sieht die Stube nur schwächer, weil Glas etwas schluckt.
             correct: false
-            info: Die Wärmestrahlung des Zimmers kommt durch Glas gar nicht hindurch, nicht einmal abgeschwächt.
-          - text: Nur die Heizkörper, denn nur sie geben Wärmestrahlung ab.
+            info: Die Wärmestrahlung der Stube kommt durch Glas gar nicht hindurch, nicht einmal abgeschwächt.
+          - text: Lisa irrt, die Kamera zeigt nur Heizkörper, denn nur sie geben Wärmestrahlung ab.
             correct: false
-            info: Jeder Körper gibt Wärmestrahlung ab, auch Wände und Möbel.
-        explanation: Ein Stoff kann für einen Bereich der Strahlung durchlässig sein und für einen anderen nicht.
+            info: Jeder Körper gibt Wärmestrahlung ab, auch Wände und Scheiben.
+        explanation: Ein Stoff kann für einen Bereich der Strahlung durchlässig sein und für einen anderen nicht. Glas lässt Licht durch, aber kein Wärme-Infrarot.
       - type: vue-component
         id: sensor-forscherin
         component: SpektrumAufgabe
         props:
-          art: sensor
-          frage: Eine Forscherin will die markierte Strahlung sichtbar machen. Welchen Sensor setzt sie ein?
+          art: quelle
+          frage: Eine Forscherin hat nur einen Sensor dabei. Welche der vier markierten Strahlungen kann sie damit sichtbar machen? Zähle die Zeilen vom Fenster des Auges aus.
         examples:
           accepted:
-            - { answer: handykamera, seed: 1 }
-            - { answer: keiner, seed: 3 }
+            - { answer: "2", seed: 1 }
           rejected:
-            - { answer: uvkarte, seed: 1 }
-            - { answer: handykamera, seed: 3 }
+            - { answer: "1", seed: 1 }
+            - { answer: "3", seed: 1 }

@@ -10,10 +10,14 @@ blocks:
       - type: text
         text: |
           Nach dieser Seite kannst du beschreiben, wie ein Körper Wärmestrahlung abgibt und wie das mit seiner
-          Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der ersten Seite und die Temperatur in °C.
+          Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der Seite „Was nur Sensoren sehen“ und die Temperatur in °C.
+
+          Stell dir vor, du schaltest eine Herdplatte ein. Erst spürst du darüber nur Wärme. Nach einer Weile, bei über 500 °C, glüht die Platte dunkelrot. Sie hat schon vorher gestrahlt, nur
+          unsichtbar. Der **Wärmestrahler** unten zeigt
+          so eine Platte als zwei Skalen; ihre Temperatur stellst du ein.
 
           Für den Vergleich brauchst du die Temperatur in **Kelvin** (K): **K = °C + 273**. Ein Eiswürfel (0 °C) hat
-          273 K, ein Mensch (37 °C) 310 K. Der Regler stellt die Temperatur eines Strahlers ein. Die obere Skala
+          273 K, ein Mensch (37 °C) 310 K. Der Regler und die Knöpfe stellen die Temperatur des Strahlers ein. Die obere Skala
           zeigt, wie viel Leistung je m² er abstrahlt (so viele Watt Strahlung gehen von einem Quadratmeter seiner Oberfläche aus), die untere, bei welcher Wellenlänge die Strahlung am
           stärksten ist. Beide Skalen wachsen in Zehnerschritten: Jeder Strich ist zehnmal so viel wie der davor, an der oberen Skala ist nur jeder zweite beschriftet. Sage vorher, was die
           Leistung tut, wenn du die Temperatur in K verdoppelst, und prüfe es: zum Beispiel von 300 K auf 600 K.
@@ -36,10 +40,11 @@ blocks:
       - type: text
         text: |
           **Jeder Körper gibt Wärmestrahlung ab**, auch ein Eiswürfel. Nur bei 0 K, dem kältesten möglichen Wert
-          (−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, und zwar viel schneller
-          als die Temperatur wächst: Wird die Temperatur in K doppelt so hoch, strahlt der Körper 16-mal so viel,
-          bei dreifacher Temperatur 81-mal so viel. Außerdem rückt die stärkste Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler, der alles abgibt, was er kann.
-          Der Mensch strahlt am stärksten im Wärme-Infrarot, dem äußeren Teil des Infrarots, den die Wärmebildkamera zeigt. Die Sonne strahlt am stärksten im sichtbaren Bereich.
+          (−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, viel schneller als die
+          Temperatur wächst. Die Regel: Nimm das Verhältnis der Temperaturen in K viermal mit sich selbst mal.
+          Doppelte Temperatur: 2 · 2 · 2 · 2 = 16-mal so viel, dreifache: 81-mal so viel. Außerdem rückt die stärkste
+          Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler. Der Mensch strahlt am stärksten im Wärme-Infrarot, die Sonne im sichtbaren
+          Bereich. Im Licht hat Rot die längsten Wellen, Blau kürzere.
 
           Ein Körper nimmt auch Strahlung auf, die seine Umgebung abgibt. Strahlt er mehr ab, als er aufnimmt, kühlt er
           ab. Nur der Unterschied bestimmt, ob er wärmer oder kälter wird.
@@ -73,51 +78,51 @@ blocks:
         explanation: Wärmestrahlung hängt von der Temperatur ab und gibt es bei jedem Körper über 0 K.
       - type: single-choice
         id: heiss-und-kalt
-        text: Körper A hat 300 K, Körper B hat 6000 K. Was ist bei der Strahlung von B anders als bei A?
+        text: Der Stern Beteigeuze leuchtet rötlich, der Stern Rigel bläulich-weiß. Was folgt daraus für ihre Oberflächen?
         options:
-          - text: B strahlt viel mehr ab, und die stärkste Strahlung hat eine längere Wellenlänge.
+          - text: Beteigeuze ist heißer, denn Rot ist die Farbe von Glut und Wärme.
             correct: false
-            info: Die stärkste Strahlung rückt mit steigender Temperatur zu kürzeren Wellen, wie die Sonne zeigt.
-          - text: B strahlt etwa gleich viel ab, nur die Wellenlänge der Strahlung ist anders.
-            correct: false
-            info: "Die Leistung wächst stark mit der Temperatur: Hier ist sie viele tausendmal so groß."
-          - text: A strahlt gar nicht, denn 300 K ist zu kalt für Wärmestrahlung.
-            correct: false
-            info: Auch bei 300 K strahlt ein Körper, etwa ein Mensch mit 310 K.
-          - text: B strahlt viel mehr ab, und seine stärkste Strahlung hat eine kürzere Welle.
+            info: Rot heißt lange Wellen. Die stärkste Strahlung liegt bei kühleren Körpern bei längeren Wellen.
+          - text: Rigel ist heißer und strahlt je m² mehr ab, denn Blau heißt kürzere Wellen.
             correct: true
-            info: Mehr Temperatur heißt mehr Leistung und kürzere Wellen für die stärkste Strahlung.
-        explanation: Temperatur bestimmt zugleich, wie viel ein Körper strahlt und bei welcher Wellenlänge am stärksten.
+            info: Je heißer ein Körper, desto kürzer die Welle seiner stärksten Strahlung und desto mehr Leistung je m².
+          - text: Rigel ist heißer, strahlt je m² aber weniger ab, denn Blau ist schwächer.
+            correct: false
+            info: Mit der Temperatur steigt auch die Leistung je m², und zwar stark.
+          - text: Beide sind gleich heiß, die Farbe hängt nur vom Abstand zur Erde ab.
+            correct: false
+            info: Der Abstand ändert die Helligkeit, nicht die Farbe. Die Farbe zeigt die Wellenlänge der stärksten Strahlung.
+        explanation: Die Farbe eines glühenden Körpers zeigt, wo seine stärkste Strahlung liegt, und damit seine Temperatur.
       - type: generated
         id: kelvin-vergleich
         given:
-          p: { pick: 1, from: { data: kelvinpaare } }
+          p: { pick: 1, from: { data: kelvinkoerper } }
         task:
-          text: "Körper A hat eine Temperatur von {{p.theta}} °C, Körper B von {{p.tb}} K. Welcher strahlt mehr Wärmestrahlung ab?"
-        answer: { value: "p.richtig", compare: { choice: [Körper A, Körper B, beide gleich] } }
+          text: "Körper A hat {{p.a}} {{p.ea}}, Körper B hat {{p.b}} {{p.eb}}, Körper C hat {{p.c}} {{p.ec}}. Alle drei sind gleich große, ideale Strahler. Ordne sie nach der Wärmestrahlung, die sie abgeben: die stärkste zuerst."
+        answer: { value: "p.richtig", compare: order }
         mistakes:
           - {
-              value: "p.fehler",
-              message: "Du hast die Zahlen verglichen, aber eine ist in °C und die andere in K. Rechne beide in K um, dann vergleichst du.",
+              value: "p.roh",
+              message: "Du hast die Zahlen verglichen, aber einige sind in °C und andere in K. Rechne alle in K um, dann vergleichst du.",
             }
-        hint: "Wie rechnest du °C in K um?"
+        hint: "Wie rechnest du °C in K um? Wer die höhere Temperatur in K hat, strahlt mehr ab."
         steps:
-          - "Körper A hat {{p.theta}} °C + 273 = {{p.theta}} + 273 K. Vergleiche das mit {{p.tb}} K. Der Körper mit der höheren Temperatur in K strahlt mehr ab, bei gleicher Temperatur strahlen beide gleich viel."
+          - "In K: Körper A {{p.ka}} K, Körper B {{p.kb}} K, Körper C {{p.kc}} K (°C + 273). Je höher die Temperatur in K, desto mehr Wärmestrahlung."
       - type: ordering
         id: koerper-wellenlaenge
-        text: Ordne die Körper nach der Wellenlänge ihrer stärksten Strahlung, die kürzeste zuerst.
+        text: Vier Körper strahlen am stärksten bei diesen Wellenlängen. Ordne die Körper nach ihrer Temperatur, den heißesten zuerst.
         items:
-          - "Sonne (5800 K)"
-          - "Glühfaden (2800 K)"
-          - "Herdplatte (570 K)"
-          - "Mensch (310 K)"
-        explanation: Je heißer ein Körper, desto kürzer die Wellenlänge seiner stärksten Strahlung.
+          - "Körper mit 500 nm"
+          - "Körper mit 2 µm"
+          - "Körper mit 5 µm"
+          - "Körper mit 10 µm"
+        explanation: Je kürzer die Welle der stärksten Strahlung, desto heißer der Körper. 500 nm sind 0,5 µm, die kürzeste der vier.
       - type: vue-component
         id: leistung-vorhersage
         component: WaermeAufgabe
         props:
           art: vorhersage
-          frage: Zusatz für Schnelle. Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab?
+          frage: Zusatz für Schnelle. Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab? Auf zwei Stellen nach dem Komma.
         examples:
           accepted:
             - { answer: 16, seed: 1 }

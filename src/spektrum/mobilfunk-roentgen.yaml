@@ -94,14 +94,14 @@ blocks:
       - type: generated
         id: sar-prozent
         given:
-          s: { decimal: [0.3, 1.7], step: 0.1 }
+          s: { decimal: [0.3, 1.7], step: 0.02 }
         task:
           text: "Ein Handy hat einen SAR-Wert von {{s}} W/kg. Wie viel Prozent des Grenzwerts für Handys sind das?"
         answer: { value: "s * 50", compare: { number: { format: integer, unit: "%" } } }
         mistakes:
           - {
               value: "s * 100",
-              message: "Du hast den SAR-Wert mit 100 multipliziert, als wäre der Grenzwert 1 W/kg. Der Grenzwert steht in der Erklärung.",
+              message: "Du hast den SAR-Wert mit 100 multipliziert, als wäre der Grenzwert 1 W/kg. Der Grenzwert steht im Abschnitt „Was die Quellen sagen“.",
             }
           - {
               value: "s * 2",

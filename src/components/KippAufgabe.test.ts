@@ -9,6 +9,7 @@ import {
   generate,
   mistakes,
   naiv,
+  naive,
   params,
   reason,
   show,
@@ -17,6 +18,7 @@ import {
   wrong,
 } from "./KippAufgabe.ts";
 import { KIPP_AB, KIPP_AUF, bahn } from "./Strahlung.ts";
+import { pruefeNaiv } from "../../test/naivPruefung.ts";
 
 const seeds = Array.from({ length: 67 }, (_, i) => i + 1);
 const props = { art: "rueckwaerts" as const, frage: "Frage?" };
@@ -34,20 +36,26 @@ test("die Lösung besteht, die falsche Antwort fällt durch, jede Aufgabe steht 
   }
 });
 
-test("der naive Löser („die Kugel folgt dem Regler“) liegt auf den meisten Aufgaben falsch", () => {
-  const falsch = seeds.filter((s) => !check(generate(s, props), naiv(generate(s, props)))).length;
-  expect(falsch / seeds.length).toBeGreaterThanOrEqual(0.7);
+// Jede Regel ohne die Seite und jede feste Folge der Zustände liegt auf mindestens 70 % falsch
+const A = "links" as const;
+const B = "rechts" as const;
+const folgen = [A, B].flatMap((x) => [A, B].flatMap((y) => [A, B].map((z) => [x, y, z])));
+pruefeNaiv("Kugel", (s) => generate(s, props), check, naive, folgen);
+
+test("mindestens 67 verschiedene Verläufe", () => {
+  const viele = Array.from({ length: 400 }, (_, i) => i + 1);
+  expect(new Set(viele.map((s) => generate(s, props).verlauf.join())).size).toBeGreaterThanOrEqual(67);
 });
 
 test("die Lösung stimmt mit der Rechnung der Landschaft überein: Die Kugel rollt über die Zeit, nicht schneller", () => {
   for (const seed of seeds) {
     const t = generate(seed, props);
     let x = -1;
-    for (const r of t.verlauf) {
+    t.verlauf.forEach((r, i) => {
       const b = bahn(x, r);
       x = b[b.length - 1] as number;
-    }
-    expect(x < 0 ? "links" : "rechts").toBe(t.richtig);
+      expect(x < 0 ? "links" : "rechts").toBe(t.richtig[i]);
+    });
     for (const r of t.verlauf) {
       // keine Stellung liegt genau auf einer Schwelle
       expect(r).not.toBe(KIPP_AUF);
@@ -75,11 +83,11 @@ test("die Rückmeldung nennt die Lösung nicht, die Tutor-Tabelle passt zur Prü
   }
 });
 
-test("die Anzeige rendert die Skala mit drei Stellungen und zwei Optionen, ohne die Landschaft", async () => {
+test("die Anzeige rendert die Skala mit drei Stellungen und je Stellung zwei Optionen, ohne die Landschaft", async () => {
   const { default: KippAufgabe } = await import(/* @vite-ignore */ datei);
   const html: string = await renderToString(createSSRApp(KippAufgabe, { ...props, seed: 1, checked: false }));
-  expect(html).toContain("Wo liegt die Kugel");
-  expect((html.match(/type="radio"/g) ?? []).length).toBe(2);
+  expect(html).toContain("Nach Stellung 3");
+  expect((html.match(/type="radio"/g) ?? []).length).toBe(6);
   expect((html.match(/<circle/g) ?? []).length).toBe(3);
   expect(html).not.toContain("Die Kipplandschaft");
 });

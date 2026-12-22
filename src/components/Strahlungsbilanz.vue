@@ -115,8 +115,9 @@ const pfeile = computed(() => {
   });
 });
 // Thermometer: −30 °C bis 40 °C, 320 px
-const TX = (c: number): number => 20 + ((Math.max(-30, Math.min(40, c)) + 30) / 70) * 320;
-const tickC = Array.from({ length: 15 }, (_, i) => -30 + i * 5);
+// Skala von −60 °C bis 40 °C: Auch eine helle Erde ohne Lufthülle (Albedo bis 0,7) liegt noch auf der Skala
+const TX = (c: number): number => 20 + ((Math.max(-60, Math.min(40, c)) + 60) / 100) * 320;
+const tickC = Array.from({ length: 21 }, (_, i) => -60 + i * 5);
 
 const beschreibung = computed(
   () =>
@@ -168,7 +169,7 @@ const beschreibung = computed(
       <path :d="`M${TX(celsius)},324 l-6,-9 h12 z`" class="pfeilkopf" />
       <g v-for="c in tickC" :key="c">
         <line :x1="TX(c)" y1="332" :x2="TX(c)" :y2="c % 10 === 0 ? 340 : 337" class="strich" />
-        <text v-if="c % 20 === 0 || c === -30" :x="TX(c)" y="352" text-anchor="middle" class="text">{{ c }}</text>
+        <text v-if="c % 20 === 0" :x="TX(c)" y="352" text-anchor="middle" class="text">{{ c }}</text>
       </g>
     </svg>
 
@@ -187,7 +188,7 @@ const beschreibung = computed(
       </div>
       <div>
         <dt>zurück</dt>
-        <dd>der Teil, den Wolken, Eis und Land zurückwerfen (die Albedo von heute)</dd>
+        <dd>der Teil, den Wolken, Eis und Land zurückwerfen (so viel, wie die Albedo sagt)</dd>
       </div>
       <div v-if="!luft">
         <dt>Erde</dt>

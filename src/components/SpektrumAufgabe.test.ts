@@ -16,10 +16,11 @@ import {
   wrong,
 } from "./SpektrumAufgabe.ts";
 import type { Art } from "./SpektrumAufgabe.ts";
-import { SENSOREN, erfasst, geraet } from "./Strahlung.ts";
-import type { GeraetId } from "./Strahlung.ts";
+import { SENSOREN, geraet, zeile } from "./Strahlung.ts";
+import type { BandId, GeraetId } from "./Strahlung.ts";
+import { pruefeNaiv, verschiedene } from "../../test/naivPruefung.ts";
 
-const ARTEN: Art[] = ["sensor", "messen", "faktor", "energie", "ordnen"];
+const ARTEN: Art[] = ["sensor", "quelle", "messen", "faktor", "energie", "ordnen"];
 const seeds = Array.from({ length: 67 }, (_, i) => i + 1);
 const props = (art: Art) => ({ art, frage: "Frage?" });
 const gen = (art: Art, seed: number) => generate(seed, props(art));
@@ -33,11 +34,6 @@ for (const art of ARTEN) {
       expect(check(task, wrong(task))).toBe(false);
       expect(check(task, Number.NaN)).toBe(false);
     }
-  });
-
-  test(`${art}: der naive Löser liegt auf den meisten Aufgaben falsch`, () => {
-    const falsch = seeds.filter((seed) => !check(gen(art, seed), naiv(gen(art, seed)))).length;
-    expect(falsch / seeds.length).toBeGreaterThanOrEqual(0.7);
   });
 
   test(`${art}: die Rückmeldung nennt die Lösung nicht, die Tutor-Tabelle passt zur Prüfung`, () => {
@@ -70,14 +66,48 @@ for (const art of ARTEN) {
   });
 }
 
-test("sensor: die Lösung folgt aus den Bereichen, jede Quelle hat genau den Sensor der Aufgabe", () => {
+// Naive Strategien ohne die Seite, je mindestens 70 % falsch
+const g = (art: Art) => (seed: number) => gen(art, seed);
+pruefeNaiv("sensor", g("sensor"), check, { naiv }, ["handykamera", "waermebild", "uvkarte", "roentgenfilm", "keiner"]);
+pruefeNaiv("quelle", g("quelle"), check, { naiv }, ["1", "2", "3", "4"]);
+pruefeNaiv("messen", g("messen"), check, {
+  naiv,
+  "Abstand zum Nachbarpunkt": (t) => t.welle!.laenge / 2,
+  "Lage des ersten Bergs": (t) => t.welle!.start,
+});
+pruefeNaiv("faktor", g("faktor"), check, { naiv, "zehn mal Striche": (t) => 10 * Number(t.daten["k"]) });
+pruefeNaiv("energie", g("energie"), check, { naiv, "Striche gezählt": (t) => Number(t.daten["k"]) });
+pruefeNaiv("ordnen", g("ordnen"), check, { naiv, "wie angezeigt": (t) => t.optionen.map((o) => o.id) });
+
+test("sensor, messen, ordnen: mindestens 67 verschiedene Aufgaben", () => {
+  const viele = Array.from({ length: 400 }, (_, i) => i + 1);
+  expect(new Set(viele.map((s) => JSON.stringify(gen("sensor", s)))).size).toBeGreaterThanOrEqual(67);
+  expect(new Set(viele.map((s) => JSON.stringify(gen("quelle", s)))).size).toBeGreaterThanOrEqual(67);
+  expect(verschiedene(g("messen"), (t) => JSON.stringify(t.welle))).toBeGreaterThanOrEqual(67);
+  expect(verschiedene(g("ordnen"), (t) => JSON.stringify(t.optionen))).toBeGreaterThanOrEqual(60);
+});
+
+test("sensor: die Lösung folgt aus der Tabelle der Seite, die Leiste nennt den Bereich nicht", () => {
   const vier = ["handykamera", "waermebild", "uvkarte", "roentgenfilm"];
   for (const seed of seeds) {
     const t = gen("sensor", seed);
-    const quelle = t.marken[0]!;
-    const treffer = SENSOREN.filter((s) => vier.includes(s.id)).filter((s) => erfasst(s, quelle.lambda));
-    expect(treffer.map((s) => s.id)).toEqual(t.richtig === "keiner" ? [] : [t.richtig]);
+    const band = t.daten["band"] as BandId;
+    const treffer = SENSOREN.filter((s) => vier.includes(s.id) && s.baender.includes(band)).map((s) => s.id);
+    expect(treffer).toEqual(t.richtig === "keiner" ? [] : [t.richtig]);
+    expect(t.marken[0]!.name).toBe("Strahlung X");
     expect(t.optionen).toHaveLength(5);
+  }
+});
+
+test("quelle: genau eine der vier Strahlungen liegt im Bereich des Sensors, die richtige Nummer wechselt", () => {
+  for (const seed of seeds) {
+    const t = gen("quelle", seed);
+    const baender = String(t.daten["baender"]).split(",") as BandId[];
+    expect(new Set(baender).size).toBe(4);
+    const s = SENSOREN.find((x) => x.name === t.daten["sensor"])!;
+    const treffer = baender.map((b, i) => (s.baender.includes(b) ? String(i + 1) : "")).filter((x) => x !== "");
+    expect(treffer).toEqual([t.richtig]);
+    expect(baender.map(zeile).every((z) => z >= 0)).toBe(true);
   }
 });
 
@@ -99,6 +129,7 @@ test("messen: das Lineal reicht für alle Berge, die Wellenlänge liegt auf halb
     expect(w.start + w.zahl * w.laenge).toBeLessThanOrEqual(15);
     expect(w.zahl).toBeGreaterThanOrEqual(2);
     expect((w.laenge * 2) % 1).toBe(0);
+    expect((w.start * 4) % 1).toBe(0);
     expect(t.richtig).toBe(w.laenge);
   }
 });
@@ -138,4 +169,9 @@ test("liesZahl liest Komma, Punkt und Tausendertrennung", () => {
   expect(liesZahl("2.5")).toBe(2.5);
   expect(liesZahl("")).toBeUndefined();
   expect(liesZahl("abc")).toBeUndefined();
+  expect(liesZahl("+6")).toBe(6);
+  expect(liesZahl("\u22122")).toBe(-2);
+  expect(liesZahl("238 W/m²")).toBe(238);
+  expect(liesZahl("6,3 K")).toBe(6.3);
+  expect(liesZahl("1000 mal")).toBe(1000);
 });

@@ -12,6 +12,11 @@ blocks:
           Nach dieser Seite kannst du beschreiben, wie viel Energie die Erde von der Sonne aufnimmt und wie viel sie
           abgibt, und was das Rückstrahlvermögen damit zu tun hat. Du kennst Wärmestrahlung und das Spektrum.
 
+          Stell dir die Erde wie ein Konto vor. Die Sonne zahlt jede Sekunde Energie ein, die Erde gibt Energie als
+          Wärmestrahlung aus. Kommt mehr herein als hinaus, wächst der Kontostand: Die Erde wird wärmer. Geht mehr
+          hinaus, wird sie kälter. Die **Strahlungsbilanz** unten zeigt dieses Konto mit Pfeilen: Je dicker der
+          Pfeil, desto mehr Energie. Das Thermometer zeigt den Kontostand, die Temperatur.
+
           Die Sonne strahlt im Mittel **340 W/m²** auf die Erde (gemittelt über die ganze Kugel, Tag und Nacht). Ein
           Teil wird zurückgeworfen. Das **Rückstrahlvermögen** (**Albedo**) sagt, welcher Anteil: 0,30 heißt 30 %. Den
           Rest nimmt die Erde auf, und sie strahlt Wärme ab. Im **Gleichgewicht** gibt sie genauso viel ab, wie sie
@@ -38,6 +43,10 @@ blocks:
           **Aufgenommen = Sonne · (1 − Albedo).** Nimmt die Erde mehr auf, als sie abgibt, wird sie wärmer und strahlt
           dadurch mehr ab, bis beides gleich ist. Nimmt sie weniger auf, kühlt sie ab. Helle Flächen werfen viel
           zurück, dunkle nehmen viel auf.
+
+          Ein Beispiel mit einer Fläche: Auf ein Feld treffen 500 W/m², seine Albedo ist 0,2. Es nimmt
+          500 · (1 − 0,2) = 400 W/m² auf. Gibt es gerade 380 W/m² ab, nimmt es 20 W/m² mehr auf, als es abgibt, und
+          wird wärmer. Im Gleichgewicht gibt es genau die 400 W/m² ab, die es aufnimmt.
       - type: table
         caption: Rückstrahlvermögen einiger Flächen
         header: [Fläche, Albedo]
@@ -75,44 +84,52 @@ blocks:
         component: BilanzAufgabe
         props:
           art: lesen
-          frage: Die Zeichnung zeigt, wie viel die Sonne einstrahlt, was zurückgeworfen wird und was die Erde abgibt. Was geschieht danach mit der Temperatur der Erde?
+          frage: Die Zeichnung zeigt, wie viel die Sonne einstrahlt, welcher Anteil zurückgeworfen wird und was die Erde abgibt. Um wie viel W/m² nimmt die Erde mehr auf, als sie abgibt?
         examples:
           accepted:
-            - { answer: sinkt, seed: 1 }
-            - { answer: steigt, seed: 2 }
+            - { answer: 5, seed: 1 }
+            - { answer: -15, seed: 2 }
           rejected:
-            - { answer: steigt, seed: 1 }
-            - { answer: gleich, seed: 2 }
+            - { answer: 124, seed: 1 }
+            - { answer: 15, seed: 2 }
       - type: generated
         id: flaechen-vergleich
         given:
-          p: { pick: 1, from: { data: flaechenpaare } }
+          p: { pick: 1, from: { data: flaechentripel } }
         task:
-          text: "Fläche A hat das Rückstrahlvermögen {{p.aA}} und wird von {{p.eA}} W/m² getroffen. Fläche B hat {{p.aB}} und wird von {{p.eB}} W/m² getroffen. Welche Fläche nimmt mehr Strahlung auf?"
-        answer: { value: "p.richtig", compare: { choice: [Fläche A, Fläche B] } }
+          text: "Fläche A hat das Rückstrahlvermögen {{p.aA}} und wird von {{p.eA}} W/m² getroffen, Fläche B hat {{p.aB}} und {{p.eB}} W/m², Fläche C hat {{p.aC}} und {{p.eC}} W/m². Ordne die Flächen nach der Strahlung, die sie aufnehmen: die größte zuerst."
+        answer: { value: "p.richtig", compare: order }
         mistakes:
           - {
-              value: "p.naiv",
-              message: "Du hast nur auf das Rückstrahlvermögen geachtet. Wie viel aufgenommen wird, hängt auch davon ab, wie viel auf die Fläche trifft. Rechne für beide: Einstrahlung mal der Anteil, der bleibt.",
+              value: "p.nachE",
+              message: "Du hast nur darauf geachtet, wie viel auf die Flächen trifft. Ein Teil davon wird zurückgeworfen. Rechne für jede Fläche: Einstrahlung mal der Anteil, der bleibt.",
             }
-        hint: "Wie viel Prozent bleiben bei jeder Fläche, und wie viele W/m² sind das?"
+          - {
+              value: "p.nachA",
+              message: "Du hast nur auf das Rückstrahlvermögen geachtet. Wie viel aufgenommen wird, hängt auch davon ab, wie viel auf die Fläche trifft. Rechne für jede Fläche: Einstrahlung mal der Anteil, der bleibt.",
+            }
+        hint: "Wie viel bleibt bei jeder Fläche, und wie viele W/m² sind das?"
         steps:
-          - "Aufgenommen wird Strahlung mal (1 minus Albedo): A nimmt {{p.eA}} · (1 − {{p.aA}}) auf, B nimmt {{p.eB}} · (1 − {{p.aB}}) auf. Die größere Zahl gewinnt."
+          - "Aufgenommen wird Einstrahlung mal (1 − Albedo): A nimmt {{p.aufA}} W/m² auf, B {{p.aufB}} W/m², C {{p.aufC}} W/m²."
       - type: generated
         id: schmelzen-aufnahme
         given:
           p: { pick: 1, from: { data: schmelzpaare } }
         task:
-          text: "Eine Eisfläche hat das Rückstrahlvermögen {{p.a1}}. Sie schmilzt, danach ist das Rückstrahlvermögen {{p.a2}}. Wievielmal so viel Strahlung nimmt die Fläche danach auf?"
-        answer: { value: "p.f", compare: { number: { format: decimal, decimals: 2, tolerance: 0.05 } } }
+          text: "Eine Eisfläche hat das Rückstrahlvermögen {{p.a1}}. Sie schmilzt, danach ist das Rückstrahlvermögen {{p.a2}}. Wievielmal so viel Strahlung nimmt die Fläche danach auf? Auf zwei Stellen nach dem Komma."
+        answer: { value: "p.f", compare: { number: { format: decimal, decimals: 2, tolerance: 0.02 } } }
         mistakes:
           - {
               value: "p.naiv",
               message: "Du hast die Rückstrahlvermögen durcheinander geteilt. Aufgenommen wird nicht das Rückstrahlvermögen, sondern der Rest. Vergleiche, wie viel vorher und nachher aufgenommen wird.",
             }
-        hint: "Wie viel Prozent der Strahlung werden vorher aufgenommen, wie viel nachher?"
+          - {
+              value: "p.kehr",
+              message: "Gefragt ist, wievielmal so viel die Fläche danach aufnimmt. Nach dem Schmelzen wirft sie weniger zurück: Nimmt sie dann mehr oder weniger auf als vorher?",
+            }
+        hint: "Welcher Anteil der Strahlung wird vorher aufgenommen, welcher nachher?"
         steps:
-          - "Vorher werden 1 − {{p.a1}} aufgenommen, nachher 1 − {{p.a2}}. Das Verhältnis ist der Faktor: {{answer}}."
+          - "Vorher werden 1 − {{p.a1}} aufgenommen, nachher 1 − {{p.a2}}. Nachher durch vorher ist der Faktor: {{answer}}."
       - type: generated
         id: albedo-temperatur
         given:
@@ -123,7 +140,7 @@ blocks:
         mistakes:
           - {
               value: "p.naiv",
-              message: "So klein ist die Änderung nicht. Prüfe am Regler der Seite, um wie viel K sich die Erde ändert, wenn du das Rückstrahlvermögen um 0,1 änderst.",
+              message: "Du hast je Hundertstel des Rückstrahlvermögens ein Kelvin gerechnet. So einfach ist es nicht: Stelle am Regler der Seite beide Werte ein und lies die Temperaturen ab.",
             }
         hint: "Stelle am Regler der Seite die beiden Werte ein und lies die Temperaturen am Thermometer ab. Die Änderung ist der Unterschied."
         steps:
@@ -133,10 +150,10 @@ blocks:
         component: BilanzAufgabe
         props:
           art: albedo
-          frage: Das Rückstrahlvermögen ändert sich von „vorher“ auf „nachher“. Die Sonne strahlt gleich stark. Was passiert mit der Erde?
+          frage: Das Rückstrahlvermögen der Erde ändert sich von „vorher“ auf „nachher“, die Sonne strahlt weiter 340 W/m² ein. Wie viel W/m² gibt die Erde ab, wenn sie wieder im Gleichgewicht ist?
         examples:
           accepted:
-            - { answer: richtig, seed: 1 }
+            - { answer: 238, seed: 1 }
           rejected:
-            - { answer: umgekehrt, seed: 1 }
-            - { answer: gleich, seed: 1 }
+            - { answer: 187, seed: 1 }
+            - { answer: 340, seed: 1 }

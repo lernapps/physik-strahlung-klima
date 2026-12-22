@@ -146,3 +146,125 @@ Bleibt, mit Begründung:
 - **Dauer der Kugel in der Übung** (etwa 16 s mit zwei Stellungswechseln und dem Rollen): Sie wird einmal nach einer richtigen Antwort abgespielt und bleibt dann stehen.
 
 Echtzeit (laut Prüfer gemessen): Strahlungsbilanz in Einstieg und Übung 12,0 s (6 Runden zu 2 s), Thermometer läuft gleichmäßig und bleibt am Ende stehen; Strahler 4 s; Kugel im Einstieg etwa 4 s.
+
+# Runde 2
+
+Auftrag: schwerere Übungen, Komponenten mit Geschichte einführen, gleich nutzen, nichts Ungenutztes. Prüfer: frische
+Sub-Agenten ohne Kontext. Der Laie bekam nur Adresse, Klassenstufe und die Brief-Vorlage (`lernapps-learner-check`,
+`page.md`), dazu die Regel: erst die Übungen lösen (5 Nummern je Übung), dann die Seite lesen, kein Quelltext. Die
+Fachprüfung bekam die Vorlage `subject.md`.
+
+## Naiver Löser (vor dem Laientest)
+
+Jeder Generator hat mehrere naive Strategien (Alltagsregel, feste Antwort jeder Option, größte und erste Zahl des
+Textes); jede liegt auf mindestens 70 % der Nummern 1 bis 67 falsch (`test/naivPruefung.ts`, `test/naiv.test.ts`).
+Folge: Auswahl mit zwei oder drei Antworten geht nicht (eine feste Antwort trifft mindestens ein Drittel). Darum:
+Bilanz lesen und Albedo-Vorhersage sind Zahlen, Kelvin und Flächen sind Ordnen von drei, die Kugel hat eine Antwort je
+Stellung (acht Folgen), der Sensor fünf gleich verteilte Antworten.
+
+## Kapitel 1, Musterseite `spektrum/sensoren`
+
+Ohne die Seite gelöst (von 5): `sensor-waehlen` 1 (geraten), `sensor-forscherin` 3 (UV „neben dem Licht“ und Röntgen
+„ganz oben“ aus dem Alltag), `herdplatte-handykamera` ja (Alltag), Mehrfachwahl nein, Fenster nein.
+
+| Fund | Maßnahme |
+|---|---|
+| Laie: `sensor-forscherin` mit UV und Röntgen aus dem Alltag lösbar. Fach: Röntgenfilm wird auch von Licht und UV geschwärzt. | Röntgenfilm raus aus der Umkehraufgabe; Handykamera und Wärmebildkamera doppelt so oft wie die UV-Testkarte. Tabelle: „Röntgenfilm (in lichtdichter Hülle)“. |
+| Fach: Wärmestrahlung „nur im äußeren Teil“ widerspricht der eigenen Definition. | Info neu: Die Wärmebildkamera erfasst das Wärme-Infrarot, in dem Körper bei Alltagstemperatur strahlen. |
+| Fach: Eine eben ausgeschaltete Platte glüht vielleicht noch. Laie: ohne Seite lösbar. | Platte „seit einer Viertelstunde aus, noch warm“; neue Optionen mit echten Verwechslungen („Infrarot wie die Fernbedienung, nur zu schwach“, „Kamera zeigt Infrarot nur im Dunkeln“). |
+| Laie und Fach: Fenster-Aufgabe steht wörtlich im Text. | Neue Aufgabe „Fehler finden“: Im Winter leuchten die Fenster im Wärmebild heller; Lisa meint, die Kamera sehe die Stube. |
+| Laie: Hinweis „Zeilen zählen“ nur im Text; bei 1280 px fehlt die Leiste in der Übung, die Rückmeldung sagt „oben“. | Hinweis steht in beiden Fragen; Rückmeldung verweist auf „die Leiste im Abschnitt Ausprobieren“. |
+| Laie: Gamma, Radio und das Fenster des Auges ohne Quelle; Nachtsicht-Lampe unbekannt; warum strahlt ein kalter Eiswürfel? | Sonnenlicht und UKW-Radiosender auf der Leiste und im Text; Gamma im Text („keiner der vier Sensoren“); Nachtsicht-Lampe erklärt; „Kalt heißt nur kälter als wir, auch Eis hat eine Temperatur.“ |
+| Laie: Vorhersage ohne Ort. | „Überlege zuerst …, dann schalte sie ein.“ Die Vorhersage bleibt im Kopf: Die Seite hat kein Feld dafür. |
+| Laie: Text und Merke wiederholen sich (Bereich, Bienen). | Merke gekürzt; die Bienen-Option der Mehrfachwahl ersetzt durch die Nachtsicht-Lampe. |
+| Fach: Marke im Wärme-Infrarot bei 37 µm liegt außerhalb der Kamera (8–14 µm). | Die Marke liegt bei 10 µm. |
+
+Bleibt, mit Begründung:
+
+- **`sensor-waehlen` hat je Antwort nur eine Zeile** (fünf Aufgaben, die sich in der Reihenfolge der Optionen
+  unterscheiden). Das ist der Kern der Seite (Bereich → Sensor); mehr Zeilen gibt die Leiste nicht her. Ohne die Seite
+  1 von 5.
+- **`unsichtbare-strahlung` (Mehrfachwahl)** ist eine Einstiegsfrage zum Wiedergeben, an Alltagssätzen teilweise
+  lösbar; die falsche Option „Infrarot ist immer Wärmestrahlung“ fängt die Fehlvorstellung der Seite.
+- **Rückmeldung nach „Richtig!“ bei nummerierten Aufgaben** und „Prüfe jede Antwort noch einmal“ bei Mehrfachwahl:
+  Laufzeit des Explainers.
+- **„Worum geht es?“** nennt die ganze App (Strahlungsbilanz, CO₂): Text der Startseite, gehört nicht zur Seite.
+- Anteil über Wiederholen (Fachprüfung): vorher 1 von 5; nach der Überarbeitung Herdplatte, Fenster (Fehler finden)
+  und beide Leisten-Aufgaben anwenden, die Mehrfachwahl wiederholt.
+
+Messung 360 px: je Übung Nummern 1 bis 5, Seite mit eingeschalteter Handykamera bei 360 und 1280 px: kein
+waagerechtes Scrollen (scrollWidth = Breite), nichts überlappt.
+
+## Kapitel 2, erste Seite `klima/waermestrahlung`, und Fachprüfung aller Klima-Seiten
+
+Der Laie las beim ersten Abruf versehentlich versteckte Inhalte des Abschnitts „Übung“ (Rückmeldungen, Daten); seine
+Zahlen „ohne Seite“ für die Auswahlfragen zählen darum nur schwach. Ohne die Seite: Kelvin-Ordnen 0 von 5,
+Leistung 0 von 5; „heiss-und-kalt“ und „koerper-wellenlaenge“ gelöst (Alltag: Glut erst rot, dann weiß; Liste schon
+nach K geordnet).
+
+| Fund | Maßnahme |
+|---|---|
+| Laie: Nach einer falschen Antwort waren Eingabe und Auswahl gesperrt (alle Übungskomponenten), neu versuchen ging nicht. | Gesperrt wird nur nach einer richtigen Antwort, in `SpektrumAufgabe`, `BilanzAufgabe`, `WaermeAufgabe`, `KippAufgabe`. |
+| Laie und Fach: „heiss-und-kalt“ und „koerper-wellenlaenge“ ohne Seite lösbar. | Neu: Sterne Beteigeuze (rötlich) und Rigel (bläulich) mit der Fehlvorstellung „Rot ist warm“; Körper nach der Wellenlänge der stärksten Strahlung (500 nm bis 10 µm, gemischte Einheiten) nach Temperatur ordnen. |
+| Laie: Für die Faktoren 1,5 und 2,5 fehlte die Regel, die Seite nannte nur 16 und 81; „5“ falsch, Lösung zeigte „5-mal“. | Regel im Text („viermal mit sich selbst mal“), Frage „auf zwei Stellen nach dem Komma“, Lösung mit zwei Stellen; Rückmeldung nennt den Abschnitt „Strahlung und Temperatur“. |
+| Laie: Marken bei 150 K und 250 K zwischen den Strichen. | Striche alle 50 K, längere alle 100 K. |
+| Laie: „logarithmisch“ unerklärt; „der Wärmestrahler unten ist so eine Platte“, aber keine Platte zu sehen. | „wächst in Zehnerschritten“; „zeigt so eine Platte als zwei Skalen“. |
+| Fach: Herdplatte „glüht dunkelrot“, der Knopf zeigt 570 K (glüht nicht). | „bei über 500 °C glüht die Platte dunkelrot“. |
+| Fach: „Ordne nach der Wärmestrahlung“ nur bei gleicher Größe eindeutig. | „Alle drei sind gleich große, ideale Strahler.“ |
+| Fach: „Nur die FCKW gehören zu beidem“ (Lachgas, Halone auch). | „Vor allem die FCKW …“. |
+| Fach: Meereis ohne Schwelle gilt nur für das arktische Sommer-Meereis. | „arktische Sommer-Meereis“. |
+| Fach: Spanne Grönland, Option „unter 0,8 K ungefähr ausgeschlossen“ vertretbar; Option „Jahre“ ein Strohmann. | Neue falsche Optionen: „unter 0,8 K sicher ausgeschlossen, über 3 K wohl sicher“ und „Spanne so groß, dass man sie nicht beachten muss“. |
+| Fach: −19 °C und −18 °C uneinheitlich. | „etwa −18 °C (im Modell −19 °C)“. |
+| Fach: „kette-co2“ steht im Text (Wiederholen). | Neu: Was geschieht nach einem Sprung von 280 auf 560 ppm mit dem Pfeil „ins All“? Er wird erst kleiner und wächst dann wieder auf den alten Wert (Gleichgewicht). |
+| Fach: Zuordnung Kippelemente an Stichwörtern lösbar; bei 360 px schnitt die Auswahl lange rechte Seiten ab. | Rechte Seiten kurz (höchstens 34 Zeichen); die vollen Sätze stehen in der Erklärung. |
+
+Bleibt, mit Begründung:
+
+- **Laufzeit:** Ordnen, wenn die Startreihenfolge schon die richtige ist, meldet „Bringe zuerst die Einträge in die
+  richtige Reihenfolge“ (Laie verwirrt). Die Mischung macht die Laufzeit des Explainers, nicht die App; gemeldet an den
+  Orchestrator.
+- **Ketten ordnen** (`ausgleich-schritte`, `kette-permafrost`) und **Zuordnung Kippelemente:** Erklär-Bausteine, mit
+  Sprachlogik teilweise lösbar (wie Runde 1); Grönland und Westantarktis trennt nur die Seite.
+- **`spanne-sensitivitaet`:** Die richtige Option ist die vorsichtige; die Aufgabe prüft das Lesen einer Spanne, das
+  der Baustein verlangt.
+- **`albedo-temperatur`:** Ablesen am Regler; der naive Löser „1 K je Hundertstel“ liegt auf allen Nummern um mehr als
+  die Toleranz daneben.
+- **Wärmestrahler-Aufgabe:** 45 ablesbare Paare, nicht 67 (Skala in 50-K-Schritten).
+- **Kelvin-Vergleich:** braucht nur die Umrechnung in K; dass mehr Temperatur mehr Strahlung heißt, ist Alltag. Der
+  Baustein verlangt genau den Vergleich mit K.
+
+Anteil über Wiederholen (Fachprüfung, vor der Überarbeitung): waermestrahlung 40 %, strahlungshaushalt 83 %,
+treibhauseffekt 40 %, kippelemente 40 %. Danach: waermestrahlung 4 von 5 (Sterne, Ordnen nach Wellenlänge, Kelvin,
+Leistung), treibhauseffekt 3 von 5 (Pfeil „ins All“, Spanne, CO₂).
+
+## Ganze App (fremder Laientest, alle zehn Seiten in der Reihenfolge)
+
+Ohne die Seiten lösbar waren nur Wiederholungsfragen, einzelne Aussagen in Mehrfachwahlen und die Spannen-Fragen; alle
+Aufgaben mit Nummer brauchten die Seite. Die Schwierigkeit steigt innerhalb der Seiten.
+
+| Fund | Maßnahme |
+|---|---|
+| Sterne Beteigeuze/Rigel: „Blau hat kürzere Wellen als Rot“ stand nirgends. | Satz auf `waermestrahlung`: „Im Licht hat Rot die längsten Wellen, Blau kürzere.“ |
+| `waermestrahlung` nannte „die erste Seite“ (das ist die Wiederholung). | „von der Seite „Was nur Sensoren sehen““. |
+| `albedo-temperatur`: Temperaturen bis −58 °C, das Thermometer reichte nur bis −30 °C. | Thermometer der Strahlungsbilanz von −60 °C bis 40 °C. |
+| `kippelemente` knüpfte als einzige Seite nicht an die vorige an. | Einstieg nennt das schmelzende Eis und die Albedo vom Strahlungshaushalt. |
+| Zuordnung Kippelemente: nur Grönland stand auf der Seite. | Zweite Tabelle mit den Rückkopplungen von Westantarktis, Amazonas und Atlantikströmung (die Zuordnung prüft jetzt das Lesen der Seite). |
+| Murmel und Kugel; „das Grönland-Eisschild“ und „der Eisschild“. | Überall „Kugel“ und „der Eisschild“. |
+| Herdplatte: „weiter außen“, die Leiste sagt „weiter unten“. | „auf der Leiste weiter unten“. |
+
+Bleibt, mit Begründung:
+
+- **Recap-Seiten „Das brauchst du hier“** zeigen die Bausteine anderer Apps als Link und haben keinen eigenen Text;
+  gleicher Titel in beiden Kapiteln. So legt die Laufzeit Recap-Seiten an (Runde 1); kein Inhalt dieser Runde.
+- **Personen** (Ben, Nele, Lisa, Lena, Marie, Mia) erscheinen nur in einzelnen Aufgaben als Lernende im Alltag, ohne
+  durchgehende Geschichte (Entscheidung Runde 1: keine Geschichte); die Geschichten der Runde 2 sind die Einführungen der
+  Komponenten.
+- **Strahlungsbilanz und Strahlungshaushalt:** „Strahlungsbilanz“ ist der Name der Zeichnung (Konto aus Ein- und
+  Ausgaben), „Strahlungshaushalt“ der Baustein der Karte.
+- **9,35 µm und 9,4 µm** für den Menschen: berechneter Wert am Strahler, gerundeter Wert auf der Leiste.
+- **Kipplandschaft:** Nahe an 8 und 2 rollt die Kugel erst nach einigen Sekunden los (das Modell wird an der Schwelle
+  langsam); die Aufgaben nutzen nur Stellungen, bei denen das Kippen eindeutig ist (Test gegen die Rechnung der
+  Landschaft).
+- **Laufzeit:** „Lies dazu noch einmal auf dieser Seite nach“ bei Ordnen und Zuordnen, „(erlaubte Abweichung: 0,01)“
+  in der Lösung, Abschnittsweise Anzeige bei 1280 px.
+- **Mobilfunk `energie-ablesen`** nutzt dieselbe Skala wie `skala-faktor` (Runde 1, Begründung oben).

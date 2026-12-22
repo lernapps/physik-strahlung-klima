@@ -2,7 +2,7 @@
 // „lesen“ (Pfeile der Bilanz lesen: wird die Erde wärmer oder kälter), „albedo“ (Vorhersage mit Begründung, wenn sich das
 // Rückstrahlvermögen ändert) und „verdopplung“ (Vorhersage der Erwärmung, wenn sich der CO₂-Gehalt ändert).
 // Die Zahlen stehen in der Zeichnung, nicht im Aufgabentext.
-import { PPM0, SONNE, gleichgewicht, mische, rund, zahl, zufall } from "./Strahlung.ts";
+import { PPM0, SONNE, gleichgewicht, rund, wahl, zahl, zufall } from "./Strahlung.ts";
 
 export type Art = "lesen" | "albedo" | "verdopplung";
 
@@ -12,7 +12,7 @@ export interface Props {
   frage: string;
 }
 
-/** Eine Option-Id (lesen, albedo) oder eine Zahl in K (verdopplung). */
+/** Eine Zahl: W/m² (lesen, albedo) oder K (verdopplung). Texte aus älteren Ständen gelten als falsch. */
 export type Answer = string | number;
 
 export interface Option {
@@ -31,87 +31,56 @@ export interface Task {
 }
 
 // ---------------------------------------------------------------------------------------------------------------
-// Pfeile lesen: aufgenommen = Sonne − zurück, abgegeben = Wert am Pfeil „Erde“
+// Pfeile lesen: aufgenommen = Sonne · (1 − Albedo), abgegeben = Wert am Pfeil „Erde“. Gefragt ist der Überschuss
+// aufgenommen − abgegeben in W/m² (negativ, wenn die Erde mehr abgibt).
 
-type Richtung = "steigt" | "sinkt" | "gleich";
-const LESEN_OPTIONEN: Option[] = [
-  { id: "steigt", text: "Sie steigt." },
-  { id: "sinkt", text: "Sie sinkt." },
-  { id: "gleich", text: "Sie bleibt gleich." },
-];
-
-/** Drei von zwölf steigen, sechs sinken, drei bleiben gleich: „die Sonne scheint, also wird es wärmer“ löst nur ein Viertel. */
-const LESEN: readonly { albedo: number; d: number; wohin: Richtung }[] = [
-  { albedo: 0.2, d: 20, wohin: "sinkt" },
-  { albedo: 0.3, d: 10, wohin: "steigt" },
-  { albedo: 0.4, d: 20, wohin: "sinkt" },
-  { albedo: 0.3, d: 0, wohin: "gleich" },
-  { albedo: 0.4, d: 10, wohin: "sinkt" },
-  { albedo: 0.2, d: 30, wohin: "steigt" },
-  { albedo: 0.3, d: 30, wohin: "sinkt" },
-  { albedo: 0.2, d: 0, wohin: "gleich" },
-  { albedo: 0.4, d: 30, wohin: "sinkt" },
-  { albedo: 0.4, d: 20, wohin: "steigt" },
-  { albedo: 0.3, d: 20, wohin: "sinkt" },
-  { albedo: 0.4, d: 0, wohin: "gleich" },
-];
+/** Vorzeichen des Überschusses je Nummer, im Takt von 8: drei mehr, drei weniger, zwei gleich (0 trifft ein Viertel). */
+const LESEN_TAKT = [1, -1, 0, 1, -1, 1, -1, 0] as const;
+const LESEN_ALBEDO = [0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45];
+const LESEN_D = [5, 10, 15, 20, 25, 30, 35, 40];
 
 function lesenAufgabe(seed: number): Task {
   const next = zufall(seed);
-  const e = LESEN[(seed - 1) % LESEN.length] as (typeof LESEN)[number];
-  const aufgenommen = rund(SONNE * (1 - e.albedo), 0);
-  // steigt: die Erde gibt weniger ab, als sie aufnimmt; sinkt: mehr
-  const abgabe = e.wohin === "steigt" ? aufgenommen - e.d : e.wohin === "sinkt" ? aufgenommen + e.d : aufgenommen;
+  const vz = LESEN_TAKT[(seed - 1) % LESEN_TAKT.length] as number;
+  const albedo = wahl(next, LESEN_ALBEDO);
+  const d = vz * wahl(next, LESEN_D);
+  const aufgenommen = rund(SONNE * (1 - albedo), 0);
+  const abgabe = aufgenommen - d;
   return {
     art: "lesen",
-    form: e.wohin,
-    optionen: mische(next, LESEN_OPTIONEN),
-    richtig: e.wohin,
-    toleranz: 0,
-    daten: { ein: SONNE, albedo: e.albedo, zurueck: rund(SONNE * e.albedo, 0), aufgenommen, abgabe },
+    form: vz > 0 ? "mehr" : vz < 0 ? "weniger" : "gleich",
+    optionen: [],
+    richtig: d,
+    toleranz: 1,
+    daten: { ein: SONNE, albedo, zurueck: rund(SONNE * albedo, 0), aufgenommen, abgabe },
   };
 }
 
 // ---------------------------------------------------------------------------------------------------------------
-// Vorhersage bei Änderung der Albedo
+// Vorhersage bei Änderung der Albedo: Wie viel gibt die Erde im neuen Gleichgewicht ab? (= Sonne · (1 − Albedo nachher))
 
-const ALBEDO_PAARE: readonly [number, number][] = [
-  [0.3, 0.2],
-  [0.3, 0.4],
-  [0.4, 0.3],
-  [0.2, 0.35],
-  [0.35, 0.25],
-  [0.25, 0.4],
-  [0.3, 0.15],
-  [0.45, 0.3],
-];
-
-function albedoOptionen(waermer: boolean): Option[] {
-  const x = waermer ? "Wärmer" : "Kälter";
-  const y = waermer ? "Kälter" : "Wärmer";
-  const mehr = waermer ? "mehr" : "weniger";
-  const weniger = waermer ? "weniger" : "mehr";
-  return [
-    { id: "richtig", text: `${x}: Die Erde nimmt ${mehr} auf, als sie abgibt, bis beides wieder gleich ist.` },
-    { id: "umgekehrt", text: `${y}: Die Erde nimmt ${weniger} auf, als sie abgibt, bis beides wieder gleich ist.` },
-    { id: "gleich", text: "Gleich: Die Sonne strahlt gleich stark, darum bleibt die Temperatur gleich." },
-    { id: "endlos", text: `${x}: Die Erde bleibt im Ungleichgewicht, die Temperatur ändert sich immer weiter.` },
-  ];
-}
+/** Paare vorher → nachher auf der Skala in Schritten von 5 %, mindestens 10 % auseinander, beide Richtungen. */
+const ALBEDO_PAARE: readonly [number, number][] = Array.from({ length: 14 }, (_, i) => 0.05 + i * 0.05).flatMap((v) =>
+  Array.from({ length: 14 }, (_, k) => 0.05 + k * 0.05)
+    .filter((n) => Math.abs(n - v) >= 0.099 && Math.abs(n - v) <= 0.251)
+    .map((n): [number, number] => [rund(v, 2), rund(n, 2)]),
+);
 
 function albedoAufgabe(seed: number): Task {
   const next = zufall(seed);
-  const [vorher, nachher] = ALBEDO_PAARE[(seed - 1) % ALBEDO_PAARE.length] as [number, number];
-  const waermer = nachher < vorher;
+  const [vorher, nachher] = ALBEDO_PAARE[
+    (seed - 1 + Math.floor(next() * ALBEDO_PAARE.length)) % ALBEDO_PAARE.length
+  ] as [number, number];
   return {
     art: "albedo",
-    form: waermer ? "waermer" : "kaelter",
-    optionen: mische(next, albedoOptionen(waermer)),
-    richtig: "richtig",
-    toleranz: 0,
+    form: nachher < vorher ? "waermer" : "kaelter",
+    optionen: [],
+    richtig: rund(SONNE * (1 - nachher), 0),
+    toleranz: 4,
     daten: {
       vorher,
       nachher,
+      abgabeVorher: rund(SONNE * (1 - vorher), 0),
       von: rund(gleichgewicht({ albedo: vorher, luft: false, ppm: PPM0 }) - 273.15, 1),
       nach: rund(gleichgewicht({ albedo: nachher, luft: false, ppm: PPM0 }) - 273.15, 1),
     },
@@ -121,20 +90,14 @@ function albedoAufgabe(seed: number): Task {
 // ---------------------------------------------------------------------------------------------------------------
 // Vorhersage bei Änderung des CO₂-Gehalts
 
-/** Vorher in ppm und der Faktor; nachher liegt zwischen 140 und 1120 ppm. Der Faktor 2 kommt in zwei von acht vor. */
-const PPM_PAARE: readonly [number, number][] = [
-  [280, 2],
-  [140, 4],
-  [140, 8],
-  [560, 0.5],
-  [1120, 0.25],
-  [280, 4],
-  [1120, 0.5],
-  [140, 2],
-];
+/** Alle Paare auf den Marken 140, 280, 560 und 1120 ppm: Der Faktor 2 kommt in drei von zwölf vor. */
+const MARKEN = [140, 280, 560, 1120];
+const PPM_PAARE: readonly [number, number][] = MARKEN.flatMap((v) =>
+  MARKEN.filter((n) => n !== v).map((n): [number, number] => [v, n / v]),
+);
 
 function verdopplungAufgabe(seed: number): Task {
-  const [vorher, f] = PPM_PAARE[(seed - 1) % PPM_PAARE.length] as [number, number];
+  const [vorher, f] = PPM_PAARE[(seed * 5) % PPM_PAARE.length] as [number, number];
   const nachher = vorher * f;
   const dT =
     gleichgewicht({ albedo: 0.3, luft: true, ppm: nachher }) - gleichgewicht({ albedo: 0.3, luft: true, ppm: vorher });
@@ -181,18 +144,35 @@ interface Fehler {
   antwort: (t: Task) => Answer;
 }
 const FEHLER: Fehler[] = [
-  { art: "lesen", text: "Nur die Sonne beachtet: Sie scheint, also wird es wärmer.", antwort: () => "steigt" },
-  { art: "lesen", text: "Nur die Abgabe beachtet: Die Erde strahlt, also wird sie kälter.", antwort: () => "sinkt" },
   {
-    art: "albedo",
-    text: "Gemeint, eine hellere Fläche nehme mehr Sonne auf, und umgekehrt.",
-    antwort: () => "umgekehrt",
+    art: "lesen",
+    text: "Das Zurückwerfen vergessen: die ganze Sonne als Aufnahme genommen.",
+    antwort: (t) => num(t, "ein") - num(t, "abgabe"),
   },
-  { art: "albedo", text: "Gemeint, die Sonne sei gleich, also bleibe die Temperatur gleich.", antwort: () => "gleich" },
+  {
+    art: "lesen",
+    text: "Das Vorzeichen vertauscht: abgegeben minus aufgenommen gerechnet.",
+    antwort: (t) => -Number(t.richtig),
+  },
+  {
+    art: "lesen",
+    text: "Das Rückstrahlvermögen als aufgenommenen Anteil genommen.",
+    antwort: (t) => rund(num(t, "ein") * num(t, "albedo"), 0) - num(t, "abgabe"),
+  },
   {
     art: "albedo",
-    text: "Gemeint, die Erde gleiche nie aus, die Temperatur ändere sich immer weiter.",
-    antwort: () => "endlos",
+    text: "Gemeint, die Abgabe bleibe wie vorher, weil die Sonne gleich stark strahlt.",
+    antwort: (t) => num(t, "abgabeVorher"),
+  },
+  {
+    art: "albedo",
+    text: "Gemeint, im Gleichgewicht gebe die Erde so viel ab, wie die Sonne einstrahlt.",
+    antwort: (t) => num(t, "ein"),
+  },
+  {
+    art: "albedo",
+    text: "Das Rückstrahlvermögen als aufgenommenen Anteil genommen.",
+    antwort: (t) => rund(SONNE * num(t, "nachher"), 0),
   },
   {
     art: "verdopplung",
@@ -206,44 +186,64 @@ const FEHLER: Fehler[] = [
   },
 ];
 
-/** Die Alltagsregel: „die Sonne scheint, also wird es wärmer“; „hell nimmt mehr auf“; „doppelt so viel, doppelt so warm“. */
+/** Die Alltagsregel: „was die Sonne schickt, nimmt die Erde auf“; „gleiche Sonne, gleiche Abgabe“; „doppelt so viel, doppelt so warm“. */
 export function naiv(task: Task): Answer {
   switch (task.art) {
     case "lesen":
-      return "steigt";
+      return num(task, "ein") - num(task, "abgabe");
     case "albedo":
-      return "gleich";
+      return num(task, "abgabeVorher");
     default:
       return rund(JE_VERDOPPLUNG * (num(task, "f") - 1), 1);
   }
 }
 
+/** Weitere Regeln ohne die Seite, für den Test: je Art die typischen Fehler und feste Zahlen. */
+export const naive: Record<Art, Record<string, (t: Task) => Answer>> = {
+  lesen: {
+    "ganze Sonne aufgenommen": naiv,
+    "Albedo als Aufnahme": (t) => rund(num(t, "ein") * num(t, "albedo"), 0) - num(t, "abgabe"),
+    "Abgabe minus Sonne": (t) => num(t, "abgabe") - num(t, "ein"),
+  },
+  albedo: {
+    "Abgabe wie vorher": naiv,
+    "Abgabe wie die Sonne": (t) => num(t, "ein"),
+    "Albedo als Aufnahme": (t) => rund(SONNE * num(t, "nachher"), 0),
+  },
+  verdopplung: {
+    proportional: naiv,
+    "drei K mal Faktor": (t) => 3 * num(t, "f"),
+  },
+};
+
 export function wrong(task: Task): Answer {
   const n = naiv(task);
   if (!check(task, n)) return n;
-  if (task.art === "lesen") return "sinkt";
-  if (task.art === "albedo") return "gleich";
-  return Number(task.richtig) + 5;
+  return Number(task.richtig) + 50;
 }
 
 export function reason(task: Task, answer: Answer, _props?: Props, _lang?: string): string | undefined {
   if (check(task, answer)) return undefined;
   switch (task.art) {
-    case "lesen":
-      return answer === "steigt"
-        ? "Du hast nur beachtet, dass die Sonne scheint. Rechne: Das Rückstrahlvermögen sagt, welcher Anteil zurückgeworfen wird. Wie viel nimmt die Erde dann auf, und wie viel gibt sie ab? Vergleiche beide Zahlen."
-        : answer === "sinkt"
-          ? "Du hast vielleicht nur die Abgabe beachtet. Entscheidend ist der Unterschied: Wie viel nimmt die Erde auf (der Rest nach dem Zurückwerfen), und wie viel gibt sie ab? Vergleiche beide Zahlen."
-          : "Rechne nach: Wie viel nimmt die Erde nach dem Zurückwerfen auf, und wie viel gibt sie ab? Nur wenn beide Zahlen gleich sind, bleibt die Temperatur gleich.";
-    case "albedo":
-      return answer === "umgekehrt"
-        ? "Das Rückstrahlvermögen sagt, wie viel zurückgeworfen wird, nicht wie viel aufgenommen wird. Aufgenommen wird der Rest. Lies an der Skala ab, ob die Albedo steigt oder sinkt."
-        : answer === "gleich"
-          ? "Die Sonne strahlt gleich, aber die Erde nimmt nicht mehr gleich viel davon auf, wenn sich das Rückstrahlvermögen ändert. Vergleiche Aufnahme und Abgabe."
-          : "Die Temperatur ändert sich nicht ewig: Wird mehr abgestrahlt, steigt auch die Abgabe, bis beides gleich ist. Wie ändert sich die Abgabe, wenn die Erde wärmer wird?";
+    case "lesen": {
+      if (typeof answer !== "number") return "Gib eine Zahl in W/m² an, mit Minus, wenn die Erde mehr abgibt.";
+      if (Math.abs(answer - (num(task, "ein") - num(task, "abgabe"))) <= 1)
+        return "Du hast die ganze Strahlung der Sonne als aufgenommen gezählt. Ein Teil wird zurückgeworfen: Das Rückstrahlvermögen sagt, welcher Anteil. Rechne zuerst aus, wie viel die Erde aufnimmt.";
+      if (Math.abs(answer + Number(task.richtig)) <= 1 && Number(task.richtig) !== 0)
+        return "Gefragt ist aufgenommen minus abgegeben, in dieser Reihenfolge. Rechne beide Zahlen aus und ziehe die Abgabe von der Aufnahme ab.";
+      return "Rechne in zwei Schritten: Aufgenommen wird Sonne mal (1 − Rückstrahlvermögen). Davon ziehst du ab, was die Erde abgibt.";
+    }
+    case "albedo": {
+      if (typeof answer !== "number") return "Gib eine Zahl in W/m² an.";
+      if (Math.abs(answer - num(task, "abgabeVorher")) <= task.toleranz)
+        return "Die Sonne strahlt gleich, aber die Erde nimmt mit dem neuen Rückstrahlvermögen nicht mehr gleich viel auf. Im neuen Gleichgewicht gibt sie ab, was sie dann aufnimmt.";
+      if (Math.abs(answer - num(task, "ein")) <= task.toleranz)
+        return "Ein Teil der Sonnenstrahlung wird zurückgeworfen und kommt gar nicht in die Bilanz. Im Gleichgewicht gibt die Erde nur ab, was sie aufnimmt.";
+      return "Lies das Rückstrahlvermögen „nachher“ an der Skala ab. Im Gleichgewicht gibt die Erde so viel ab, wie sie aufnimmt: Sonne mal (1 − Rückstrahlvermögen), mit 340 W/m² für die Sonne.";
+    }
     default: {
       if (typeof answer === "number" && Math.abs(answer + Number(task.richtig)) < 0.05)
-        return "Das Vorzeichen stimmt nicht: Steigt der CO₂-Gehalt, wird es wärmer, sinkt er, wird es kälter.";
+        return "Lies an der Skala ab, ob der CO₂-Gehalt von „vorher“ nach „nachher“ steigt oder sinkt. Mehr CO₂ hält mehr Wärmestrahlung zurück, weniger CO₂ weniger: Daraus folgt das Vorzeichen.";
       if (typeof answer === "number" && Math.abs(answer - rund(JE_VERDOPPLUNG * (num(task, "f") - 1), 1)) < 0.05)
         return "Du hast wie bei einer Geraden gerechnet. Die Erwärmung hängt nicht von der Zahl der ppm ab, sondern davon, wie oft sich der CO₂-Gehalt verdoppelt oder halbiert hat. Lies an der Skala ab, wie viele Schritte es sind.";
       return "Zähle an der Skala, wie oft sich der CO₂-Gehalt verdoppelt (oder halbiert) hat. Jede Verdopplung bringt dieselbe Erwärmung, nämlich die auf der Seite genannte. Beachte das Vorzeichen.";
@@ -254,21 +254,23 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
 export function angaben(task: Task): string {
   switch (task.art) {
     case "lesen":
-      return `Die Zeichnung zeigt: Sonne ${num(task, "ein")} W/m², Rückstrahlvermögen ${zahl(num(task, "albedo"), 2)}, Erde (abgegeben) ${num(task, "abgabe")} W/m². Zur Wahl: ${task.optionen.map((o) => o.text).join(" ")}`;
+      return `Die Zeichnung zeigt: Sonne ${num(task, "ein")} W/m², Rückstrahlvermögen ${zahl(num(task, "albedo"), 2)}, Erde (abgegeben) ${num(task, "abgabe")} W/m². Gib an, um wie viel W/m² die Erde mehr aufnimmt, als sie abgibt.`;
     case "albedo":
-      return `Die Skala zeigt das Rückstrahlvermögen vorher ${zahl(num(task, "vorher") * 100, 0)} % und nachher ${zahl(num(task, "nachher") * 100, 0)} %. Zur Wahl: ${task.optionen.map((o) => o.text).join(" ")}`;
+      return `Die Skala zeigt das Rückstrahlvermögen vorher ${zahl(num(task, "vorher") * 100, 0)} % und nachher ${zahl(num(task, "nachher") * 100, 0)} %. Gib an, wie viel W/m² die Erde im neuen Gleichgewicht abgibt.`;
     default:
       return `Die Skala zeigt den CO₂-Gehalt vorher bei ${zahl(num(task, "vorher"), 0)} ppm und nachher bei ${zahl(num(task, "nachher"), 0)} ppm. Gib die Änderung der Temperatur in K an.`;
   }
 }
 
 export function show(answer: Answer, task?: Task, _props?: Props, _lang?: string): string {
-  if (typeof answer === "string") return task?.optionen.find((o) => o.id === answer)?.text ?? answer;
-  return `${zahl(answer, 1)} K`;
+  if (typeof answer === "string") return answer;
+  return task?.art === "verdopplung" ? `${zahl(answer, 1)} K` : `${zahl(answer, 0)} W/m²`;
 }
 
 export function frageText(task: Task, props: Props): string {
-  return task.art === "verdopplung" ? `${props.frage} Gib die Änderung in K an, mit Vorzeichen.` : props.frage;
+  if (task.art === "verdopplung") return `${props.frage} Gib die Änderung in K an, mit Vorzeichen.`;
+  if (task.art === "lesen") return `${props.frage} Gib die Zahl in W/m² an, mit Minus, wenn die Erde mehr abgibt.`;
+  return `${props.frage} Gib die Zahl in W/m² an.`;
 }
 
 export function describe(task: Task, props: Props, _lang: string): { task: string; solution: string } {
@@ -291,18 +293,17 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
 
 const ABOUT: Record<Art, string> = {
   lesen:
-    "Eine Zeichnung der Erde mit Pfeilen: Sonne in W/m², Rückstrahlvermögen als Zahl, abgegeben in W/m². Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt.",
+    "Eine Zeichnung der Erde mit Pfeilen: Sonne in W/m², Rückstrahlvermögen als Zahl, abgegeben in W/m². Das Kind rechnet aus, um wie viel W/m² die Erde mehr aufnimmt, als sie abgibt (negativ, wenn weniger).",
   albedo:
-    "Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind wählt aus vier Aussagen mit Begründung. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit.",
+    "Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind sagt vorher, wie viel W/m² die Erde im neuen Gleichgewicht abgibt. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit.",
   verdopplung:
     "Eine Skala des CO₂-Gehalts mit den Marken vorher und nachher. Das Kind gibt die Änderung der Temperatur im Gleichgewicht in K an, mit Vorzeichen. Nach einer richtigen Antwort läuft die Änderung in Echtzeit.",
 };
 
 export const about = {
   task: Object.values(ABOUT).join(" Oder: "),
-  answer:
-    "Je nach Aufgabe: eine Option wählen oder eine Zahl in K eingeben (Komma oder Punkt, mit Vorzeichen); danach „Prüfen“.",
+  answer: "Eine Zahl eingeben, in W/m² oder in K (Komma oder Punkt, mit Vorzeichen); danach „Prüfen“.",
   correct:
-    "Richtig ist: aufgenommen größer als abgegeben heißt wärmer, kleiner heißt kälter, gleich heißt gleich; bei der Albedo die Richtung mit der Begründung „mehr oder weniger aufgenommen als abgegeben“; beim CO₂ die Zahl der Verdopplungen mal die Erwärmung je Verdopplung, auf einen halben Kelvin genau.",
+    "Richtig ist: Sonne mal (1 − Albedo) minus Abgabe (auf 1 W/m² genau); bei der Albedo die Abgabe im neuen Gleichgewicht, Sonne mal (1 − Albedo nachher), auf 4 W/m² genau; beim CO₂ die Zahl der Verdopplungen mal die Erwärmung je Verdopplung, auf einen halben Kelvin genau.",
   mistakes: FEHLER.map((f) => f.text),
 };

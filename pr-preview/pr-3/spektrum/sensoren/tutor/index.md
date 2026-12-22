@@ -217,7 +217,7 @@ Nr. | angaben | Lösung | F1 | F2 | F3
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Platte strahlt Infrarot wie die Fernbedienung, nur zu schwach für die Kamera. – Die Fernbedienung sendet nahes Infrarot. Eine warme Platte strahlt vor allem im Wärme-Infrarot, weiter außen.
-  - ✓ Die Platte strahlt im Wärme-Infrarot, und diesen Bereich erfasst die Kamera nicht. – Die Handykamera erfasst Licht und nahes Infrarot. Das Wärme-Infrarot liegt weiter außen.
+  - ✓ Die Platte strahlt im Wärme-Infrarot, und diesen Bereich erfasst die Kamera nicht. – Die Handykamera erfasst Licht und nahes Infrarot. Das Wärme-Infrarot liegt auf der Leiste weiter unten.
   - ✗ Die Platte strahlt nichts mehr ab, weil sie schon ausgeschaltet worden ist. – Jeder Körper gibt Wärmestrahlung ab, solange er eine Temperatur hat, auch eine ausgeschaltete Platte.
   - ✗ Die Kamera zeigt Infrarot nur im Dunkeln, darum sieht man jetzt nichts. – Die Kamera zeigt das nahe Infrarot auch im Hellen, wie bei der Fernbedienung. Hier liegt die Strahlung in einem anderen Bereich.
 - Lösung: Die Platte strahlt im Wärme-Infrarot, und diesen Bereich erfasst die Kamera nicht.

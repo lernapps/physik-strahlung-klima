@@ -44,7 +44,7 @@ Wärmestrahlung beschreiben und erklären, wie sie mit der Temperatur eines Kör
 ### Ausprobieren
 
 Nach dieser Seite kannst du beschreiben, wie ein Körper Wärmestrahlung abgibt und wie das mit seiner
-Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der ersten Seite und die Temperatur in °C.
+Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der Seite „Was nur Sensoren sehen“ und die Temperatur in °C.
 
 Stell dir vor, du schaltest eine Herdplatte ein. Erst spürst du darüber nur Wärme. Nach einer Weile, bei über 500 °C, glüht die Platte dunkelrot. Sie hat schon vorher gestrahlt, nur
 unsichtbar. Der **Wärmestrahler** unten zeigt
@@ -64,9 +64,8 @@ Interaktiv: Ein Strahler mit der Temperatur in K. Eiswürfel 273 K: 315 W/m², s
 (−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, viel schneller als die
 Temperatur wächst. Die Regel: Nimm das Verhältnis der Temperaturen in K viermal mit sich selbst mal.
 Doppelte Temperatur: 2 · 2 · 2 · 2 = 16-mal so viel, dreifache: 81-mal so viel. Außerdem rückt die stärkste
-Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler, der so viel abgibt, wie bei
-seiner Temperatur möglich ist. Der Mensch strahlt am stärksten im Wärme-Infrarot, die Sonne im sichtbaren
-Bereich.
+Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler. Der Mensch strahlt am stärksten im Wärme-Infrarot, die Sonne im sichtbaren
+Bereich. Im Licht hat Rot die längsten Wellen, Blau kürzere.
 
 Ein Körper nimmt auch Strahlung auf, die seine Umgebung abgibt. Strahlt er mehr ab, als er aufnimmt, kühlt er
 ab. Nur der Unterschied bestimmt, ob er wärmer oder kälter wird.

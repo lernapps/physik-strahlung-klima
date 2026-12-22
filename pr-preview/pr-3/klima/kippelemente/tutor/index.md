@@ -43,11 +43,12 @@ Erklären, was Kippelemente im Klimasystem sind, und ein Beispiel beschreiben.
 
 ### Ausprobieren
 
-Nach dieser Seite kannst du erklären, was Kippelemente im Klimasystem sind, und ein Beispiel beschreiben.
+Nach dieser Seite kannst du erklären, was Kippelemente sind. Du kennst vom Strahlungshaushalt, wie
+schmelzendes Eis die Albedo senkt.
 
-Stell dir eine Eierschachtel mit zwei Mulden vor, in der linken liegt eine Murmel. Hebst du die Schachtel
-links etwas an, bleibt die Murmel in ihrer Mulde. Hebst du weiter, wird die Mulde so flach, dass sie
-hinüberrollt. Senkst du sie wieder, bleibt die Murmel drüben.
+Stell dir eine Eierschachtel mit zwei Mulden vor, in der linken liegt eine Kugel. Hebst du die Schachtel
+links etwas an, bleibt die Kugel in ihrer Mulde. Hebst du weiter, wird die Mulde so flach, dass sie
+hinüberrollt. Senkst du sie wieder, bleibt die Kugel drüben.
 
 Die **Kipplandschaft** ist so eine Schachtel: linke Mulde Zustand A, rechte Mulde Zustand B. Der Regler
 steht für den Antrieb, zum Beispiel die Erwärmung. Sage vorher, wann die Kugel nach B rollt, und schiebe ihn
@@ -59,8 +60,7 @@ Interaktiv: Eine Landschaft mit zwei Mulden: Zustand A links und Zustand B recht
 
 Ein **Kippelement** ist ein Teil des Klimasystems, der ab einer **Schwelle** in einen anderen Zustand kippt,
 weil sich die Änderung dann selbst verstärkt. Bei etwa 8 verschwindet die Mulde A, und die Kugel rollt nach
-B. **Zurück** rollt sie erst bei etwa 2. Beim Klima kehrt
-sich eine Folge nicht einfach um, wenn die Erwärmung wieder sinkt. Bei mehreren Stellungen gehst du Stellung
+B. **Zurück** rollt sie erst bei etwa 2. Bei mehreren Stellungen gehst du Stellung
 für Stellung vor: Wo liegt die Kugel gerade, und verschwindet jetzt ihre Mulde?
 
 **Beispiel Grönland-Eisschild:** Taut die Oberfläche, liegt sie tiefer, und tiefer ist die Luft wärmer. Dadurch
@@ -74,6 +74,12 @@ Kippelemente, Schwelle der Erwärmung und Spanne (Schätzungen):
 - Westantarktis | 1,5 K | 1 bis 3 K
 - Amazonas-Regenwald | 3,5 K | 2 bis 6 K
 - Atlantik­strömung | 4 K | 1,4 bis 8 K
+
+Was jedes Kippelement selbst verstärkt:
+- Kippelement | Rückkopplung
+- Westantarktis | Warmes Meerwasser taut das Eis von unten, das Eis rutscht schneller ins Meer.
+- Amazonas | Weniger Bäume geben weniger Wasserdampf ab, es regnet weniger, noch mehr Bäume sterben.
+- Atlantik­strömung | Süßwasser macht das Wasser leichter, die Strömung bringt weniger Salz nach Norden.
 
 Die Zahlen sind die Erwärmung gegenüber der Zeit vor der Industrie, ab der ein Kippen möglich wird (Armstrong
 McKay u. a., Science 2022). Sie sind **Schätzungen mit großer Spanne**: Niemand kennt die Schwelle genau.
@@ -130,7 +136,7 @@ Weg hin. Die Schwellen sind unsicher: Das spricht für eine möglichst niedrige 
 
 ### Aufgabe spanne-groenland
 
-- Aufgabe: Für das Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
+- Aufgabe: Für den Grönland-Eisschild nennt die Forschung 1,5 K, mit einer Spanne von 0,8 bis 3 K. Was sagt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Eisschild kippt wohl ungefähr bei 1,5 K und ist danach nach wenigen Jahren verschwunden. – Eine Schätzung ist kein genauer Wert, und das Kippen dauert beim Eisschild Jahrtausende.

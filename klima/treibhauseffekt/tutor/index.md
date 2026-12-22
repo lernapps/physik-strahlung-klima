@@ -46,23 +46,24 @@ Den natürlichen und den menschengemachten Treibhauseffekt erklären und vom Ozo
 Nach dieser Seite kannst du erklären, wie die Lufthülle die Erde wärmer macht und was der Mensch daran
 ändert. Du kennst die Bilanz aus Sonne, Albedo und Wärmestrahlung der Erde.
 
-Jetzt hat die Erde eine Lufthülle. Sonnenstrahlung ist kurzwellig und kommt fast ungehindert durch. Der Boden
-gibt langwellige Wärmestrahlung ab. **Treibhausgase** wie Wasserdampf und CO₂ halten einen Teil davon zurück
-und strahlen die Hälfte davon zum Boden zurück: die **Gegenstrahlung**. Stelle den CO₂-Gehalt ein (ppm heißt: Teile pro Million, 280 ppm sind 280 von einer Million Teilchen der Luft). Das Bild
-ist ein vereinfachtes Modell mit einer einzigen Schicht Luft. Sage vorher, wie warm es bei 560 ppm wird, und
+Jetzt hat die Erde eine Lufthülle. Kurzwellige Sonnenstrahlung kommt fast ungehindert durch. Der Boden gibt
+langwellige Wärmestrahlung ab. **Treibhausgase** wie Wasserdampf und CO₂ halten einen Teil davon zurück
+und strahlen die Hälfte davon zum Boden zurück: die **Gegenstrahlung**. Im Bild des Kontos: Ein Teil der
+Ausgaben des Bodens kommt zurück aufs Konto. Damit trotzdem so viel ins All geht, wie die Sonne einzahlt,
+muss der Kontostand höher sein: Der Boden wird wärmer. Stelle den CO₂-Gehalt ein (ppm: Teile pro Million).
+Das Bild ist ein vereinfachtes Modell mit einer Schicht Luft. Sage vorher, wie warm es bei 560 ppm wird, und
 sieh nach.
 
 Interaktiv: Bei 280 ppm CO₂ und einer Albedo von 0,30 nimmt die Erde 238 W/m² auf. Der Boden strahlt 384 W/m² ab, die Lufthülle hält 292 W/m² davon zurück und strahlt 146 W/m² zum Boden zurück. Ins All gehen 238 W/m². Die Oberfläche hat 13,7 °C, ohne Lufthülle wären es −19 °C. Bei 560 ppm hat sie etwa 16,7 °C.
 
 ### Natürlich und menschengemacht
 
-**Natürlicher Treibhauseffekt:** Ohne Lufthülle hätte die Erde etwa −18 °C, mit ihr sind es rund 15 °C. Die
-Lufthülle macht sie um etwa 33 K wärmer. Er macht Leben möglich. (Das einfachere Modell der Zeichnung
-zeigt etwa 14 °C und −19 °C.)
+**Natürlicher Treibhauseffekt:** Ohne Lufthülle hätte die Erde etwa −18 °C (im Modell −19 °C), mit ihr sind es rund 15 °C. Die
+Lufthülle macht sie um etwa 33 K wärmer. Er macht Leben möglich.
 
 **Menschengemachter Treibhauseffekt:** Der Mensch bringt durch Kohle, Öl und Gas zusätzliches CO₂ in die Luft.
-Es stieg von etwa 280 ppm vor der Industrie auf über 420 ppm. Im Modell bringt jede Verdopplung etwa 3 K. Dieser Wert ist im Modell so eingestellt, dass er zur Forschung
-passt. Das echte Klima hat weitere Rückkopplungen, und die gemessene Gegenstrahlung ist größer als im Bild.
+Es stieg von etwa 280 ppm vor der Industrie auf über 420 ppm. Im Modell bringt jede Verdopplung etwa 3 K,
+so eingestellt, dass es zur Forschung passt. Das echte Klima hat weitere Rückkopplungen, und die gemessene Gegenstrahlung ist größer als im Bild.
 Der Weltklimarat (IPCC) nennt für die echte Erde 3 K als besten Wert, wahrscheinlich zwischen 2,5 und 4 K:
 So genau ist es nicht bekannt. Im Mittel 2011 bis 2020 war es etwa 1,1 K wärmer als 1850 bis 1900, 2024 etwa 1,5 K.
 Das Gleichgewicht ist noch nicht erreicht, denn die Ozeane erwärmen sich langsam: In Wirklichkeit dauert die
@@ -78,7 +79,7 @@ Treibhauseffekt und Ozonloch sind verschieden:
 
 Treibhausgase erzeugen keine Wärme, sie halten Wärmestrahlung zurück. Der Name kommt vom Gewächshaus. Dort
 hält das Glas aber vor allem warme Luft fest, die Vorgänge sind nicht dieselben. Das Ozonloch ist ein
-anderes Problem: Es lässt mehr UV durch und erwärmt die Erde nicht. Nur die FCKW gehören zu beidem, denn
+anderes Problem: Es lässt mehr UV durch und erwärmt die Erde nicht. Vor allem die FCKW gehören zu beidem, denn
 sie zerstören Ozon und sind auch Treibhausgase.
 
 ### Übung
@@ -108,10 +109,10 @@ sie zerstören Ozon und sind auch Treibhausgase.
 
 ### Aufgabe kette-co2
 
-- Aufgabe: Ordne die Kette der Folgen, wenn der CO₂-Gehalt steigt.
+- Aufgabe: Der CO₂-Gehalt springt von 280 auf 560 ppm. Ordne, was danach mit dem Pfeil „ins All“ und der Temperatur geschieht.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der CO₂-Gehalt der Luft steigt., 2. Die Luft hält mehr Wärmestrahlung der Erde zurück., 3. Die Gegenstrahlung zum Boden wird größer., 4. Die Erdoberfläche wird wärmer., 5. Die Erde strahlt mehr ab, bis ein neues Gleichgewicht erreicht ist.
-- Erklärung: Mehr Treibhausgas heißt mehr Gegenstrahlung. Der Boden wird wärmer, bis er genug abstrahlt.
+- Lösung: 1. Der Pfeil „ins All“ wird kleiner, die Luft hält mehr zurück., 2. Die Erde gibt weniger ins All ab, als sie von der Sonne aufnimmt., 3. Der Boden wird wärmer und strahlt mehr ab., 4. Der Pfeil „ins All“ wächst, bis er wieder so groß ist wie vorher.
+- Erklärung: Im neuen Gleichgewicht geht wieder so viel ins All, wie die Erde aufnimmt, wie vor dem Sprung. Nur der Boden ist jetzt wärmer.
 - Link: [../?via=tutor#kette-co2](../?via=tutor#kette-co2)
 
 ### Aufgabe treibhaus-oder-ozon
@@ -142,29 +143,34 @@ sie zerstören Ozon und sind auch Treibhausgase.
 
 ### Aufgabe co2-vorhersage
 
-- Was zu tun ist: Eine Zeichnung der Erde mit Pfeilen: Sonne in W/m², Rückstrahlvermögen als Zahl, abgegeben in W/m². Das Kind wählt, ob die Temperatur der Erde steigt, sinkt oder gleich bleibt. Oder: Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind wählt aus vier Aussagen mit Begründung. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit. Oder: Eine Skala des CO₂-Gehalts mit den Marken vorher und nachher. Das Kind gibt die Änderung der Temperatur im Gleichgewicht in K an, mit Vorzeichen. Nach einer richtigen Antwort läuft die Änderung in Echtzeit.
+- Was zu tun ist: Eine Zeichnung der Erde mit Pfeilen: Sonne in W/m², Rückstrahlvermögen als Zahl, abgegeben in W/m². Das Kind rechnet aus, um wie viel W/m² die Erde mehr aufnimmt, als sie abgibt (negativ, wenn weniger). Oder: Eine Skala des Rückstrahlvermögens mit den Marken vorher und nachher. Das Kind sagt vorher, wie viel W/m² die Erde im neuen Gleichgewicht abgibt. Nach einer richtigen Antwort läuft die Erwärmung oder Abkühlung in Echtzeit. Oder: Eine Skala des CO₂-Gehalts mit den Marken vorher und nachher. Das Kind gibt die Änderung der Temperatur im Gleichgewicht in K an, mit Vorzeichen. Nach einer richtigen Antwort läuft die Änderung in Echtzeit.
 - Aufgabe: „Der CO₂-Gehalt der Luft ändert sich von „vorher“ auf „nachher“. Um wie viel Kelvin ändert sich die Temperatur der Erde im Gleichgewicht, nach dem Modell der Seite? {angaben}“
-- Antwortformat: Je nach Aufgabe: eine Option wählen oder eine Zahl in K eingeben (Komma oder Punkt, mit Vorzeichen); danach „Prüfen“.
-- Was als richtig zählt: Richtig ist: aufgenommen größer als abgegeben heißt wärmer, kleiner heißt kälter, gleich heißt gleich; bei der Albedo die Richtung mit der Begründung „mehr oder weniger aufgenommen als abgegeben“; beim CO₂ die Zahl der Verdopplungen mal die Erwärmung je Verdopplung, auf einen halben Kelvin genau.
+- Antwortformat: Eine Zahl eingeben, in W/m² oder in K (Komma oder Punkt, mit Vorzeichen); danach „Prüfen“.
+- Was als richtig zählt: Richtig ist: Sonne mal (1 − Albedo) minus Abgabe (auf 1 W/m² genau); bei der Albedo die Abgabe im neuen Gleichgewicht, Sonne mal (1 − Albedo nachher), auf 4 W/m² genau; beim CO₂ die Zahl der Verdopplungen mal die Erwärmung je Verdopplung, auf einen halben Kelvin genau.
 - Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Nur die Sonne beachtet: Sie scheint, also wird es wärmer.
-  - F2: Nur die Abgabe beachtet: Die Erde strahlt, also wird sie kälter.
-  - F3: Gemeint, eine hellere Fläche nehme mehr Sonne auf, und umgekehrt.
-  - F4: Gemeint, die Sonne sei gleich, also bleibe die Temperatur gleich.
-  - F5: Gemeint, die Erde gleiche nie aus, die Temperatur ändere sich immer weiter.
-  - F6: Proportional gerechnet: doppelt so viel CO₂, doppelt so viel Erwärmung, vierfach vierfach.
-  - F7: Das Vorzeichen vertauscht: Bei weniger CO₂ wird es nicht wärmer.
+  - F1: Das Zurückwerfen vergessen: die ganze Sonne als Aufnahme genommen.
+  - F2: Das Vorzeichen vertauscht: abgegeben minus aufgenommen gerechnet.
+  - F3: Das Rückstrahlvermögen als aufgenommenen Anteil genommen.
+  - F4: Gemeint, die Abgabe bleibe wie vorher, weil die Sonne gleich stark strahlt.
+  - F5: Gemeint, im Gleichgewicht gebe die Erde so viel ab, wie die Sonne einstrahlt.
+  - F6: Das Rückstrahlvermögen als aufgenommenen Anteil genommen.
+  - F7: Proportional gerechnet: doppelt so viel CO₂, doppelt so viel Erwärmung, vierfach vierfach.
+  - F8: Das Vorzeichen vertauscht: Bei weniger CO₂ wird es nicht wärmer.
 - Link zu Nummer n: `../?co2-vorhersage=n&via=tutor#co2-vorhersage`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | angaben | Lösung | F6 | F7
-1 | Die Skala zeigt den CO₂-Gehalt vorher bei 280 ppm und nachher bei 560 ppm. Gib die Änderung der Temperatur in K an. | 3 K | – | -3 K
-2 | Die Skala zeigt den CO₂-Gehalt vorher bei 140 ppm und nachher bei 560 ppm. Gib die Änderung der Temperatur in K an. | 5,9 K | 9 K | -5,9 K
-3 | Die Skala zeigt den CO₂-Gehalt vorher bei 140 ppm und nachher bei 1120 ppm. Gib die Änderung der Temperatur in K an. | 9,2 K | 21 K | -9,2 K
-4 | Die Skala zeigt den CO₂-Gehalt vorher bei 560 ppm und nachher bei 280 ppm. Gib die Änderung der Temperatur in K an. | -3 K | -1,5 K | 3 K
-5 | Die Skala zeigt den CO₂-Gehalt vorher bei 1120 ppm und nachher bei 280 ppm. Gib die Änderung der Temperatur in K an. | -6,3 K | -2,2 K | 6,3 K
-6 | Die Skala zeigt den CO₂-Gehalt vorher bei 280 ppm und nachher bei 1120 ppm. Gib die Änderung der Temperatur in K an. | 6,3 K | 9 K | -6,3 K
+Nr. | angaben | Lösung | F7 | F8
+1 | Die Skala zeigt den CO₂-Gehalt vorher bei 280 ppm und nachher bei 1120 ppm. Gib die Änderung der Temperatur in K an. | 6,3 K | 9 K | -6,3 K
+2 | Die Skala zeigt den CO₂-Gehalt vorher bei 1120 ppm und nachher bei 280 ppm. Gib die Änderung der Temperatur in K an. | -6,3 K | -2,2 K | 6,3 K
+3 | Die Skala zeigt den CO₂-Gehalt vorher bei 280 ppm und nachher bei 140 ppm. Gib die Änderung der Temperatur in K an. | -2,9 K | -1,5 K | 2,9 K
+4 | Die Skala zeigt den CO₂-Gehalt vorher bei 560 ppm und nachher bei 1120 ppm. Gib die Änderung der Temperatur in K an. | 3,2 K | – | -3,2 K
+5 | Die Skala zeigt den CO₂-Gehalt vorher bei 140 ppm und nachher bei 560 ppm. Gib die Änderung der Temperatur in K an. | 5,9 K | 9 K | -5,9 K
+6 | Die Skala zeigt den CO₂-Gehalt vorher bei 560 ppm und nachher bei 140 ppm. Gib die Änderung der Temperatur in K an. | -5,9 K | -2,2 K | 5,9 K
 7 | Die Skala zeigt den CO₂-Gehalt vorher bei 1120 ppm und nachher bei 560 ppm. Gib die Änderung der Temperatur in K an. | -3,2 K | -1,5 K | 3,2 K
-8 | Die Skala zeigt den CO₂-Gehalt vorher bei 140 ppm und nachher bei 280 ppm. Gib die Änderung der Temperatur in K an. | 2,9 K | – | -2,9 K
+8 | Die Skala zeigt den CO₂-Gehalt vorher bei 280 ppm und nachher bei 560 ppm. Gib die Änderung der Temperatur in K an. | 3 K | – | -3 K
+9 | Die Skala zeigt den CO₂-Gehalt vorher bei 1120 ppm und nachher bei 140 ppm. Gib die Änderung der Temperatur in K an. | -9,2 K | -2,6 K | 9,2 K
+10 | Die Skala zeigt den CO₂-Gehalt vorher bei 140 ppm und nachher bei 1120 ppm. Gib die Änderung der Temperatur in K an. | 9,2 K | 21 K | -9,2 K
+11 | Die Skala zeigt den CO₂-Gehalt vorher bei 560 ppm und nachher bei 280 ppm. Gib die Änderung der Temperatur in K an. | -3 K | -1,5 K | 3 K
+12 | Die Skala zeigt den CO₂-Gehalt vorher bei 140 ppm und nachher bei 280 ppm. Gib die Änderung der Temperatur in K an. | 2,9 K | – | -2,9 K
 ```

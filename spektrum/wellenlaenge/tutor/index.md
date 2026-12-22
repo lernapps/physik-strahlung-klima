@@ -46,24 +46,31 @@ Strahlung mit der Wellenlänge beschreiben: Wellenbild, Lineal und die Skala der
 Nach dieser Seite kannst du Strahlung mit ihrer Wellenlänge beschreiben. Du weißt schon, dass jeder Sensor
 nur einen Bereich erfasst. Jetzt fragst du, was die Bereiche unterscheidet.
 
-Strahlung breitet sich als Welle aus. Die **Wellenlänge** ist der Abstand von einem Wellenberg bis zum
-nächsten Wellenberg. Hier misst du sie an einem Lineal: Die Punkte markieren Berge und Täler.
+Stell dir vor, du schwingst das Ende eines langen Seils auf und ab. Über das Seil laufen Berge und Täler.
+Schwingst du schneller, liegen die Berge enger. Ein Foto friert die Welle ein, und mit einem Lineal daneben
+misst du den Abstand von einem Berg zum nächsten: die **Wellenlänge**. Auch Strahlung breitet sich als
+Welle aus. Das Bild zeigt so ein Foto über einem Lineal in cm, die Punkte markieren Berge und Täler.
 
 Interaktiv: Ein Wellenbild über einem Lineal in cm mit drei Bergen und drei Tälern. Die Berge liegen bei 1 cm, 4 cm und 7 cm, die Täler bei 2,5 cm, 5,5 cm und 8,5 cm. Der Abstand von Berg zu Berg ist 3 cm, das ist die Wellenlänge.
 
-Die Wellen der Strahlung sind sehr verschieden lang: von Bruchteilen eines Atoms bis zu Kilometern. Für die
-kurzen gibt es kleine Einheiten: 1 µm (Mikrometer) ist ein Tausendstel mm, 1 nm (Nanometer) ein Tausendstel
-µm und 1 pm (Pikometer) ein Tausendstel nm. Die Leiste hat jetzt eine **Skala**. Die Striche sind keine
-gleichen Längen: **Von Strich zu Strich wird die Wellenlänge zehnmal so lang.** Beschriftet ist nur jeder dritte Strich: Von einer Beschriftung zur nächsten wird die Welle 1000-mal so lang. Stelle den Regler: Die Marke „dein Wert“ wandert, der Bereich wechselt, das
-Wellenbild wird enger oder weiter.
+Die Wellen der Strahlung sind sehr verschieden lang: von Bruchteilen eines Atoms bis zu Kilometern. Stell dir
+vor, du willst eine Ameise, ein Haus und einen Berg auf ein Blatt zeichnen, alle im selben Maßstab: Die
+Ameise wäre unsichtbar klein. Darum hat die Leiste jetzt eine **Skala**, auf der gleiche Abstände nicht gleiche
+Längen sind: **Von Strich zu Strich wird die Wellenlänge zehnmal so lang.** Für die kurzen Wellen gibt es
+kleine Einheiten: 1 µm (Mikrometer), 1 nm (Nanometer) und 1 pm (Pikometer). Beschriftet ist jeder dritte
+Strich: Von einer Beschriftung zur nächsten wird die Welle 1000-mal so lang. Die Rauten zeigen die
+Fernbedienung, den WLAN-Router und die Wärmestrahlung des Menschen. Stelle den Regler: Die Marke „dein Wert“
+wandert, der Bereich wechselt, das Wellenbild wird enger oder weiter.
 
 Interaktiv: Die Skala der Wellenlänge von 1 pm bis 1 km, kurze Wellen oben. Von Strich zu Strich wird die Wellenlänge zehnmal so lang. Beschriftet sind 1 pm, 1 nm, 1 µm, 1 mm, 1 m und 1 km. Die Fernbedienung liegt bei 940 nm, der WLAN-Router bei 12 cm, die Wärmestrahlung des Menschen bei 9,4 µm.
 
 ### Einheiten und Skala
 
-Jede der kleinen Einheiten ist tausendmal so klein wie die vorige: 1 mm sind 1000 µm, 1 µm sind 1000 nm, 1 nm
-sind 1000 pm. Licht hat Wellenlängen von einigen hundert nm. Das Wellenbild der Leiste ist gestaucht: Es zeigt
-nur, dass kürzere Wellen enger liegen.
+Die Einheiten bilden eine **Leiter**: m, mm, µm, nm, pm. Jede Stufe ist ein Faktor 1000: 1 m sind
+1000 mm, 1 mm sind 1000 µm, 1 µm sind 1000 nm, 1 nm sind 1000 pm. Gehst du zur kleineren Einheit,
+wird die Zahl größer (3 µm = 3000 nm), zur größeren kleiner. Über zwei Stufen ist der Faktor
+1000 · 1000 = 1 000 000. Das Wellenbild der Leiste ist gestaucht: Kürzere
+Wellen liegen enger.
 
 **Merke: Merke**
 
@@ -98,109 +105,212 @@ Berg, nicht von Berg zu Tal und nicht über das ganze Bild.
 
 ### Aufgabe wellenlaenge-messen
 
-- Was zu tun ist: Auf der Leiste steht eine Quelle im Bereich ihrer Strahlung. Das Kind wählt den Sensor (Handykamera, Wärmebildkamera, UV-Karte, Röntgenfilm oder keiner), der diese Strahlung sichtbar macht. Oder: Ein Wellenbild über einem Lineal in cm, Berge und Täler sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal länger die längere Welle ist als die kürzere. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal mehr Energie je Teilchen die Strahlung mit der kürzeren Welle hat als die mit der längeren. Oder: Vier Quellen zum Ordnen nach Wellenlänge oder Energie je Teilchen. Das Kind tippt sie in der Reihenfolge an.
+- Was zu tun ist: Auf der Leiste mit Bereichen ohne Namen (nur das Fenster des Auges ist benannt) ist eine Strahlung X markiert. Das Kind findet den Bereich über die Lage zum Fenster des Auges und wählt den Sensor (Handykamera, Wärmebildkamera, UV-Testkarte, Röntgenfilm in Hülle oder keiner), der sie erfasst. Oder: Ein Sensor ist gegeben, auf der Leiste mit Bereichen ohne Namen liegen vier Strahlungen. Das Kind wählt die eine, die der Sensor erfasst. Oder: Ein Wellenbild über einem Lineal in cm, Berge und Täler sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal länger die längere Welle ist als die kürzere. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal mehr Energie je Teilchen die Strahlung mit der kürzeren Welle hat als die mit der längeren. Oder: Vier Quellen zum Ordnen nach Wellenlänge oder Energie je Teilchen. Das Kind tippt sie in der Reihenfolge an.
 - Aufgabe: „Miss die Wellenlänge der Welle. {angaben}“
 - Antwortformat: Je nach Aufgabe: eine Option wählen, eine Zahl eingeben (Komma oder Punkt) oder die Quellen in der Reihenfolge antippen; danach „Prüfen“.
-- Was als richtig zählt: Richtig ist der Sensor, dessen Bereich die Strahlung erfasst, die Wellenlänge von Berg zu Berg (auf 1,5 mm genau), der Faktor 10 hoch Zahl der Striche zwischen den Marken, oder die Reihenfolge nach Wellenlänge, bei Energie umgekehrt.
+- Was als richtig zählt: Richtig ist der Sensor, dessen Bereich die Strahlung erfasst (oder die Strahlung im Bereich des Sensors), die Wellenlänge von Berg zu Berg (auf 1,5 mm genau), der Faktor 10 hoch Zahl der Striche zwischen den Marken, oder die Reihenfolge nach Wellenlänge, bei Energie umgekehrt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Infrarot mit Wärme gleichgesetzt: Die Wärmebildkamera zeigt jedes Infrarot.
+  - F1: Infrarot mit Wärme gleichgesetzt: unter dem Fenster des Auges die Wärmebildkamera, darüber die UV-Testkarte.
   - F2: Gemeint, die Handykamera zeige jede unsichtbare Strahlung.
-  - F3: Gemeint, was man nicht sehe, strahle nicht: keiner der Sensoren.
-  - F4: Von Berg zu Tal gemessen: halbe Wellenlänge.
-  - F5: Die Länge des ganzen Wellenbilds gemessen.
-  - F6: Die Striche gezählt und die Zahl der Striche als Faktor genommen.
-  - F7: Mal 10 je Strich gerechnet, aber addiert (10 mal die Strichzahl).
-  - F8: Beide Marken mitgezählt: einen Strich zu viel.
-  - F9: Gemeint, die kürzere Welle trage weniger Energie: der Kehrwert.
-  - F10: Die Striche gezählt und die Zahl als Faktor genommen.
-  - F11: Einen Strich zu viel gezählt.
-  - F12: Nach dem Gefühl geordnet, wie stark oder gefährlich die Quelle wirkt.
-  - F13: Die Reihenfolge umgekehrt: kurz und lang vertauscht.
+  - F3: Gemeint, was man nicht sehe, erfasse kein Sensor: keiner der vier.
+  - F4: Die Strahlung gewählt, die dem Fenster des Auges am nächsten liegt.
+  - F5: Die Strahlung auf der anderen Seite des Fensters gewählt: Bereiche über und unter dem Fenster verwechselt.
+  - F6: Von Berg zu Tal gemessen: halbe Wellenlänge.
+  - F7: Die Länge des ganzen Wellenbilds gemessen.
+  - F8: Die Striche gezählt und die Zahl der Striche als Faktor genommen.
+  - F9: Mal 10 je Strich gerechnet, aber addiert (10 mal die Strichzahl).
+  - F10: Beide Marken mitgezählt: einen Strich zu viel.
+  - F11: Gemeint, die kürzere Welle trage weniger Energie: der Kehrwert.
+  - F12: Die Striche gezählt und die Zahl als Faktor genommen.
+  - F13: Einen Strich zu viel gezählt.
+  - F14: Nach dem Gefühl geordnet, wie stark oder gefährlich die Quelle wirkt.
+  - F15: Die Reihenfolge umgekehrt: kurz und lang vertauscht.
 - Link zu Nummer n: `../?wellenlaenge-messen=n&via=tutor#wellenlaenge-messen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | angaben | Lösung | F4 | F5
-1 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 2,25 cm. | 1,5 cm | 0,75 cm | 6 cm
-2 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 2,5 cm. | 2 cm | 1 cm | 8 cm
-3 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 2,75 cm. | 2,5 cm | 1,25 cm | 10 cm
-4 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 3,5 cm. | 3 cm | 1,5 cm | 12 cm
-5 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 3,25 cm. | 3,5 cm | 1,75 cm | 10,5 cm
-6 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 3,5 cm. | 4 cm | 2 cm | 12 cm
+Nr. | angaben | Lösung | F6 | F7
+1 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 1,25 cm. | 1,5 cm | 0,75 cm | 6 cm
+2 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 1,5 cm. | 2 cm | 1 cm | 8 cm
+3 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 1,75 cm. | 2,5 cm | 1,25 cm | 10 cm
+4 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 2 cm. | 3 cm | 1,5 cm | 12 cm
+5 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 2,25 cm. | 3,5 cm | 1,75 cm | 10,5 cm
+6 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 2,5 cm. | 4 cm | 2 cm | 12 cm
 7 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 2,75 cm. | 4,5 cm | 2,25 cm | 13,5 cm
-8 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 1,25 cm. | 1,5 cm | 0,75 cm | 6 cm
-9 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 1,5 cm. | 2 cm | 1 cm | 8 cm
-10 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 3 cm. | 3 cm | 1,5 cm | 12 cm
-11 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 2,75 cm. | 3,5 cm | 1,75 cm | 10,5 cm
-12 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 3,25 cm. | 4,5 cm | 2,25 cm | 9 cm
-13 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 2,5 cm. | 3 cm | 1,5 cm | 12 cm
-14 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 2,25 cm. | 3,5 cm | 1,75 cm | 10,5 cm
-15 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 4 cm. | 4 cm | 2 cm | 12 cm
-16 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 2,25 cm. | 2,5 cm | 1,25 cm | 10 cm
-17 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 3 cm. | 4 cm | 2 cm | 12 cm
-18 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 3 cm. | 2 cm | 1 cm | 8 cm
-19 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 2,75 cm. | 1,5 cm | 0,75 cm | 6 cm
-20 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 2 cm. | 3 cm | 1,5 cm | 12 cm
-21 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 3,75 cm. | 4,5 cm | 2,25 cm | 9 cm
-22 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 1,75 cm. | 2,5 cm | 1,25 cm | 10 cm
-23 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 2 cm. | 2 cm | 1 cm | 8 cm
-24 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 4,25 cm. | 4,5 cm | 2,25 cm | 9 cm
-25 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 3,25 cm. | 2,5 cm | 1,25 cm | 10 cm
-26 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 3,75 cm. | 3,5 cm | 1,75 cm | 10,5 cm
-27 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 1,75 cm. | 1,5 cm | 0,75 cm | 6 cm
-28 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,5 cm, das erste Tal bei 2,5 cm. | 4 cm | 2 cm | 12 cm
+8 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,8 cm, das erste Tal bei 1,5 cm. | 1,5 cm | 0,75 cm | 6 cm
+9 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,8 cm, das erste Tal bei 1,75 cm. | 2 cm | 1 cm | 8 cm
+10 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,8 cm, das erste Tal bei 2 cm. | 2,5 cm | 1,25 cm | 10 cm
+11 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,8 cm, das erste Tal bei 2,25 cm. | 3 cm | 1,5 cm | 12 cm
+12 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,8 cm, das erste Tal bei 2,5 cm. | 3,5 cm | 1,75 cm | 10,5 cm
+13 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,8 cm, das erste Tal bei 2,75 cm. | 4 cm | 2 cm | 12 cm
+14 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 0,8 cm, das erste Tal bei 3 cm. | 4,5 cm | 2,25 cm | 9 cm
+15 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 1,75 cm. | 1,5 cm | 0,75 cm | 6 cm
+16 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 2 cm. | 2 cm | 1 cm | 8 cm
+17 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 2,25 cm. | 2,5 cm | 1,25 cm | 10 cm
+18 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 2,5 cm. | 3 cm | 1,5 cm | 12 cm
+19 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 2,75 cm. | 3,5 cm | 1,75 cm | 10,5 cm
+20 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 3 cm. | 4 cm | 2 cm | 12 cm
+21 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1 cm, das erste Tal bei 3,25 cm. | 4,5 cm | 2,25 cm | 9 cm
+22 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,3 cm, das erste Tal bei 2 cm. | 1,5 cm | 0,75 cm | 6 cm
+23 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,3 cm, das erste Tal bei 2,25 cm. | 2 cm | 1 cm | 8 cm
+24 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,3 cm, das erste Tal bei 2,5 cm. | 2,5 cm | 1,25 cm | 10 cm
+25 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,3 cm, das erste Tal bei 2,75 cm. | 3 cm | 1,5 cm | 12 cm
+26 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,3 cm, das erste Tal bei 3 cm. | 3,5 cm | 1,75 cm | 10,5 cm
+27 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,3 cm, das erste Tal bei 3,25 cm. | 4 cm | 2 cm | 12 cm
+28 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,3 cm, das erste Tal bei 3,5 cm. | 4,5 cm | 2,25 cm | 9 cm
+29 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 2,25 cm. | 1,5 cm | 0,75 cm | 6 cm
+30 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 2,5 cm. | 2 cm | 1 cm | 8 cm
+31 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 2,75 cm. | 2,5 cm | 1,25 cm | 10 cm
+32 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 3 cm. | 3 cm | 1,5 cm | 12 cm
+33 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 3,25 cm. | 3,5 cm | 1,75 cm | 10,5 cm
+34 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 3,5 cm. | 4 cm | 2 cm | 12 cm
+35 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,5 cm, das erste Tal bei 3,75 cm. | 4,5 cm | 2,25 cm | 9 cm
+36 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,8 cm, das erste Tal bei 2,5 cm. | 1,5 cm | 0,75 cm | 6 cm
+37 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,8 cm, das erste Tal bei 2,75 cm. | 2 cm | 1 cm | 8 cm
+38 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,8 cm, das erste Tal bei 3 cm. | 2,5 cm | 1,25 cm | 10 cm
+39 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,8 cm, das erste Tal bei 3,25 cm. | 3 cm | 1,5 cm | 12 cm
+40 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,8 cm, das erste Tal bei 3,5 cm. | 3,5 cm | 1,75 cm | 10,5 cm
+41 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,8 cm, das erste Tal bei 3,75 cm. | 4 cm | 2 cm | 12 cm
+42 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 1,8 cm, das erste Tal bei 4 cm. | 4,5 cm | 2,25 cm | 9 cm
+43 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 2,75 cm. | 1,5 cm | 0,75 cm | 6 cm
+44 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 3 cm. | 2 cm | 1 cm | 8 cm
+45 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 3,25 cm. | 2,5 cm | 1,25 cm | 10 cm
+46 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 3,5 cm. | 3 cm | 1,5 cm | 12 cm
+47 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 3,75 cm. | 3,5 cm | 1,75 cm | 10,5 cm
+48 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 4 cm. | 4 cm | 2 cm | 12 cm
+49 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2 cm, das erste Tal bei 4,25 cm. | 4,5 cm | 2,25 cm | 9 cm
+50 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,3 cm, das erste Tal bei 3 cm. | 1,5 cm | 0,75 cm | 6 cm
+51 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,3 cm, das erste Tal bei 3,25 cm. | 2 cm | 1 cm | 8 cm
+52 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,3 cm, das erste Tal bei 3,5 cm. | 2,5 cm | 1,25 cm | 10 cm
+53 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,3 cm, das erste Tal bei 3,75 cm. | 3 cm | 1,5 cm | 9 cm
+54 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,3 cm, das erste Tal bei 4 cm. | 3,5 cm | 1,75 cm | 10,5 cm
+55 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,3 cm, das erste Tal bei 4,25 cm. | 4 cm | 2 cm | 8 cm
+56 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,3 cm, das erste Tal bei 4,5 cm. | 4,5 cm | 2,25 cm | 9 cm
+57 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,5 cm, das erste Tal bei 3,25 cm. | 1,5 cm | 0,75 cm | 6 cm
+58 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,5 cm, das erste Tal bei 3,5 cm. | 2 cm | 1 cm | 8 cm
+59 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,5 cm, das erste Tal bei 3,75 cm. | 2,5 cm | 1,25 cm | 10 cm
+60 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,5 cm, das erste Tal bei 4 cm. | 3 cm | 1,5 cm | 9 cm
+61 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,5 cm, das erste Tal bei 4,25 cm. | 3,5 cm | 1,75 cm | 10,5 cm
+62 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,5 cm, das erste Tal bei 4,5 cm. | 4 cm | 2 cm | 8 cm
+63 | Ein Wellenbild mit 2 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,5 cm, das erste Tal bei 4,75 cm. | 4,5 cm | 2,25 cm | 9 cm
+64 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,8 cm, das erste Tal bei 3,5 cm. | 1,5 cm | 0,75 cm | 6 cm
+65 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,8 cm, das erste Tal bei 3,75 cm. | 2 cm | 1 cm | 8 cm
+66 | Ein Wellenbild mit 4 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,8 cm, das erste Tal bei 4 cm. | 2,5 cm | 1,25 cm | 10 cm
+67 | Ein Wellenbild mit 3 Bergen steht über einem Lineal in cm. Berge und Täler sind mit Punkten markiert. Der erste Berg liegt bei 2,8 cm, das erste Tal bei 4,25 cm. | 3 cm | 1,5 cm | 9 cm
 ```
 
 ### Aufgabe einheit-umrechnen
 
-- Aufgabe: „Eine Welle der Wärmestrahlung ist {x} µm lang. Wie viele Nanometer sind das?“
-- Antwortformat: eine Zahl eintippen (nm)
-- Tipp der App: „Von µm zu nm: Wie viele nm passen in 1 µm?“
+- Aufgabe: „Eine Welle ist {p.x} {p.von} lang. Wie viel {p.nach} sind das?“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Wie viele Stufen liegen auf der Leiter m, mm, µm, nm, pm zwischen den beiden Einheiten, und wird die Zahl größer oder kleiner?“
 - Lösungsweg:
-  - {x} µm = {x} · 1000 nm = {answer} nm, denn 1 µm sind 1000 nm.
+  - Jede Stufe der Leiter m, mm, µm, nm, pm ist ein Faktor 1000. Von {p.von} zu {p.nach}: {p.x} {p.von} = {answer} {p.nach}.
 - Typische Fehler und was die App sagt:
-  - F1: „Du hast mit 10 gerechnet wie von Zentimeter zu Millimeter. Von µm zu nm geht es aber in Tausenderschritten.“
-  - F2: „Zwischen µm und nm liegt mehr als der Faktor 100. Jede dieser Einheiten ist tausendmal so klein wie die vorige.“
-  - F3: „Du hast in die falsche Richtung umgerechnet. Ein nm ist kleiner als ein µm, es sind also mehr nm als µm.“
+  - F1: „Du hast in die falsche Richtung gerechnet. In der kleineren Einheit ist die Zahl größer, in der größeren kleiner.“
+  - F2: „Die Zahl der Tausenderschritte stimmt nicht. Zähle die Stufen auf der Leiter m, mm, µm, nm, pm zwischen den beiden Einheiten.“
+  - F3: „Du hast mit 10 je Stufe gerechnet wie von Zentimeter zu Millimeter. Zwischen m, mm, µm, nm und pm ist jede Stufe ein Faktor 1000.“
 - Link zu Nummer n: `../?einheit-umrechnen=n&via=tutor#einheit-umrechnen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | x | Lösung | F1 | F2 | F3
-1 | 14 | 14 000 nm | 140 | 1400 | 0,014
-2 | 8 | 8000 nm | 80 | 800 | 0,008
-3 | 11 | 11 000 nm | 110 | 1100 | 0,011
-4 | 10 | 10 000 nm | 100 | 1000 | 0,01
-5 | 12 | 12 000 nm | 120 | 1200 | 0,012
-6 | 13 | 13 000 nm | 130 | 1300 | 0,013
-7 | 9 | 9000 nm | 90 | 900 | 0,009
+Nr. | p.x | p.von | p.nach | Lösung | F1 | F2 | F3
+1 | 20 000 | µm | m | 0,02 | 20 000 000 000 | 20 | 200
+2 | 500 | pm | nm | 0,5 | 500 000 | 0,0005 | 50
+3 | 1200 | pm | nm | 1,2 | 1 200 000 | 0,0012 | 120
+4 | 0,004 | mm | nm | 4000 | 0 | 4 | 0,4
+5 | 0,01 | mm | nm | 10 000 | 0 | 10 | 1
+6 | 400 000 | pm | µm | 0,4 | 400 000 000 000 | 400 | 4000
+7 | 250 000 | pm | µm | 0,25 | 250 000 000 000 | 250 | 2500
+8 | 0,03 | m | µm | 30 000 | 0 | 30 | 3
+9 | 9000 | µm | mm | 9 | 9 000 000 | 0,009 | 900
+10 | 0,002 | µm | pm | 2000 | 0 | 2 | 0,2
+11 | 0,01 | µm | pm | 10 000 | 0 | 10 | 1
+12 | 50 000 | µm | m | 0,05 | 50 000 000 000 | 50 | 500
+13 | 150 000 | µm | m | 0,15 | 150 000 000 000 | 150 | 1500
+14 | 30 000 | nm | mm | 0,03 | 30 000 000 000 | 30 | 300
+15 | 2500 | pm | nm | 2,5 | 2 500 000 | 0,0025 | 250
+16 | 0,5 | m | µm | 500 000 | 0 | 500 | 50
+17 | 400 000 | nm | mm | 0,4 | 400 000 000 000 | 400 | 4000
+18 | 0,03 | mm | nm | 30 000 | 0 | 30 | 3
+19 | 9000 | mm | m | 9 | 9 000 000 | 0,009 | 900
+20 | 0,002 | mm | nm | 2000 | 0 | 2 | 0,2
+21 | 0,005 | mm | nm | 5000 | 0 | 5 | 0,5
+22 | 0,005 | m | µm | 5000 | 0 | 5 | 0,5
+23 | 0,05 | mm | nm | 50 000 | 0 | 50 | 5
+24 | 50 000 | pm | µm | 0,05 | 50 000 000 000 | 50 | 500
+25 | 1500 | µm | mm | 1,5 | 1 500 000 | 0,0015 | 150
+26 | 400 | µm | mm | 0,4 | 400 000 | 0,0004 | 40
+27 | 600 000 | nm | mm | 0,6 | 600 000 000 000 | 600 | 6000
+28 | 80 000 | pm | µm | 0,08 | 80 000 000 000 | 80 | 800
+29 | 0,004 | µm | pm | 4000 | 0 | 4 | 0,4
+30 | 250 | pm | nm | 0,25 | 250 000 | 0,00025 | 25
+31 | 80 000 | µm | m | 0,08 | 80 000 000 000 | 80 | 800
+32 | 30 000 | µm | m | 0,03 | 30 000 000 000 | 30 | 300
+33 | 0,05 | m | µm | 50 000 | 0 | 50 | 5
+34 | 150 000 | pm | µm | 0,15 | 150 000 000 000 | 150 | 1500
+35 | 400 | mm | m | 0,4 | 400 000 | 0,0004 | 40
+36 | 400 | nm | µm | 0,4 | 400 000 | 0,0004 | 40
+37 | 250 | mm | m | 0,25 | 250 000 | 0,00025 | 25
+38 | 1200 | nm | µm | 1,2 | 1 200 000 | 0,0012 | 120
+39 | 600 000 | µm | m | 0,6 | 600 000 000 000 | 600 | 6000
+40 | 4000 | nm | µm | 4 | 4 000 000 | 0,004 | 400
+41 | 30 000 | pm | µm | 0,03 | 30 000 000 000 | 30 | 300
+42 | 800 | nm | µm | 0,8 | 800 000 | 0,0008 | 80
+43 | 250 000 | nm | mm | 0,25 | 250 000 000 000 | 250 | 2500
+44 | 150 000 | nm | mm | 0,15 | 150 000 000 000 | 150 | 1500
+45 | 0,05 | µm | pm | 50 000 | 0 | 50 | 5
+46 | 50 000 | nm | mm | 0,05 | 50 000 000 000 | 50 | 500
+47 | 250 | nm | µm | 0,25 | 250 000 | 0,00025 | 25
+48 | 0,03 | µm | pm | 30 000 | 0 | 30 | 3
+49 | 600 000 | pm | µm | 0,6 | 600 000 000 000 | 600 | 6000
+50 | 0,2 | m | µm | 200 000 | 0 | 200 | 20
+51 | 0,004 | m | µm | 4000 | 0 | 4 | 0,4
+52 | 0,005 | µm | pm | 5000 | 0 | 5 | 0,5
+53 | 20 000 | nm | mm | 0,02 | 20 000 000 000 | 20 | 200
+54 | 0,002 | m | µm | 2000 | 0 | 2 | 0,2
+55 | 1500 | pm | nm | 1,5 | 1 500 000 | 0,0015 | 150
+56 | 0,5 | µm | pm | 500 000 | 0 | 500 | 50
+57 | 0,2 | mm | nm | 200 000 | 0 | 200 | 20
+58 | 0,5 | mm | nm | 500 000 | 0 | 500 | 50
+59 | 750 | µm | mm | 0,75 | 750 000 | 0,00075 | 75
+60 | 250 000 | µm | m | 0,25 | 250 000 000 000 | 250 | 2500
+61 | 400 000 | µm | m | 0,4 | 400 000 000 000 | 400 | 4000
+62 | 250 | µm | mm | 0,25 | 250 000 | 0,00025 | 25
+63 | 80 000 | nm | mm | 0,08 | 80 000 000 000 | 80 | 800
+64 | 750 | mm | m | 0,75 | 750 000 | 0,00075 | 75
+65 | 0,01 | m | µm | 10 000 | 0 | 10 | 1
+66 | 20 000 | pm | µm | 0,02 | 20 000 000 000 | 20 | 200
+67 | 0,2 | µm | pm | 200 000 | 0 | 200 | 20
 ```
 
 ### Aufgabe skala-faktor
 
-- Was zu tun ist: Auf der Leiste steht eine Quelle im Bereich ihrer Strahlung. Das Kind wählt den Sensor (Handykamera, Wärmebildkamera, UV-Karte, Röntgenfilm oder keiner), der diese Strahlung sichtbar macht. Oder: Ein Wellenbild über einem Lineal in cm, Berge und Täler sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal länger die längere Welle ist als die kürzere. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal mehr Energie je Teilchen die Strahlung mit der kürzeren Welle hat als die mit der längeren. Oder: Vier Quellen zum Ordnen nach Wellenlänge oder Energie je Teilchen. Das Kind tippt sie in der Reihenfolge an.
+- Was zu tun ist: Auf der Leiste mit Bereichen ohne Namen (nur das Fenster des Auges ist benannt) ist eine Strahlung X markiert. Das Kind findet den Bereich über die Lage zum Fenster des Auges und wählt den Sensor (Handykamera, Wärmebildkamera, UV-Testkarte, Röntgenfilm in Hülle oder keiner), der sie erfasst. Oder: Ein Sensor ist gegeben, auf der Leiste mit Bereichen ohne Namen liegen vier Strahlungen. Das Kind wählt die eine, die der Sensor erfasst. Oder: Ein Wellenbild über einem Lineal in cm, Berge und Täler sind mit Punkten markiert. Das Kind gibt die Wellenlänge in cm an. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal länger die längere Welle ist als die kürzere. Oder: Zwei Marken auf der Skala der Wellenlänge, die auf Zehnerstrichen liegen, ein Strich ist beschriftet. Das Kind gibt an, wievielmal mehr Energie je Teilchen die Strahlung mit der kürzeren Welle hat als die mit der längeren. Oder: Vier Quellen zum Ordnen nach Wellenlänge oder Energie je Teilchen. Das Kind tippt sie in der Reihenfolge an.
 - Aufgabe: „Wievielmal so lang ist die längere der beiden Wellen wie die kürzere? {angaben}“
 - Antwortformat: Je nach Aufgabe: eine Option wählen, eine Zahl eingeben (Komma oder Punkt) oder die Quellen in der Reihenfolge antippen; danach „Prüfen“.
-- Was als richtig zählt: Richtig ist der Sensor, dessen Bereich die Strahlung erfasst, die Wellenlänge von Berg zu Berg (auf 1,5 mm genau), der Faktor 10 hoch Zahl der Striche zwischen den Marken, oder die Reihenfolge nach Wellenlänge, bei Energie umgekehrt.
+- Was als richtig zählt: Richtig ist der Sensor, dessen Bereich die Strahlung erfasst (oder die Strahlung im Bereich des Sensors), die Wellenlänge von Berg zu Berg (auf 1,5 mm genau), der Faktor 10 hoch Zahl der Striche zwischen den Marken, oder die Reihenfolge nach Wellenlänge, bei Energie umgekehrt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Infrarot mit Wärme gleichgesetzt: Die Wärmebildkamera zeigt jedes Infrarot.
+  - F1: Infrarot mit Wärme gleichgesetzt: unter dem Fenster des Auges die Wärmebildkamera, darüber die UV-Testkarte.
   - F2: Gemeint, die Handykamera zeige jede unsichtbare Strahlung.
-  - F3: Gemeint, was man nicht sehe, strahle nicht: keiner der Sensoren.
-  - F4: Von Berg zu Tal gemessen: halbe Wellenlänge.
-  - F5: Die Länge des ganzen Wellenbilds gemessen.
-  - F6: Die Striche gezählt und die Zahl der Striche als Faktor genommen.
-  - F7: Mal 10 je Strich gerechnet, aber addiert (10 mal die Strichzahl).
-  - F8: Beide Marken mitgezählt: einen Strich zu viel.
-  - F9: Gemeint, die kürzere Welle trage weniger Energie: der Kehrwert.
-  - F10: Die Striche gezählt und die Zahl als Faktor genommen.
-  - F11: Einen Strich zu viel gezählt.
-  - F12: Nach dem Gefühl geordnet, wie stark oder gefährlich die Quelle wirkt.
-  - F13: Die Reihenfolge umgekehrt: kurz und lang vertauscht.
+  - F3: Gemeint, was man nicht sehe, erfasse kein Sensor: keiner der vier.
+  - F4: Die Strahlung gewählt, die dem Fenster des Auges am nächsten liegt.
+  - F5: Die Strahlung auf der anderen Seite des Fensters gewählt: Bereiche über und unter dem Fenster verwechselt.
+  - F6: Von Berg zu Tal gemessen: halbe Wellenlänge.
+  - F7: Die Länge des ganzen Wellenbilds gemessen.
+  - F8: Die Striche gezählt und die Zahl der Striche als Faktor genommen.
+  - F9: Mal 10 je Strich gerechnet, aber addiert (10 mal die Strichzahl).
+  - F10: Beide Marken mitgezählt: einen Strich zu viel.
+  - F11: Gemeint, die kürzere Welle trage weniger Energie: der Kehrwert.
+  - F12: Die Striche gezählt und die Zahl als Faktor genommen.
+  - F13: Einen Strich zu viel gezählt.
+  - F14: Nach dem Gefühl geordnet, wie stark oder gefährlich die Quelle wirkt.
+  - F15: Die Reihenfolge umgekehrt: kurz und lang vertauscht.
 - Link zu Nummer n: `../?skala-faktor=n&via=tutor#skala-faktor`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | angaben | Lösung | F6 | F7 | F8
+Nr. | angaben | Lösung | F8 | F9 | F10
 1 | Auf der Leiste liegt Strahlung A bei 10 µm und Strahlung B bei 10 cm. | 10000 | 4 | 40 | 100000
 2 | Auf der Leiste liegt Strahlung A bei 10 m und Strahlung B bei 100 µm. | 100000 | 5 | 50 | 1000000
 3 | Auf der Leiste liegt Strahlung A bei 1 cm und Strahlung B bei 10 m. | 1000 | 3 | 30 | 10000

@@ -44,10 +44,14 @@ Wärmestrahlung beschreiben und erklären, wie sie mit der Temperatur eines Kör
 ### Ausprobieren
 
 Nach dieser Seite kannst du beschreiben, wie ein Körper Wärmestrahlung abgibt und wie das mit seiner
-Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der ersten Seite und die Temperatur in °C.
+Temperatur zusammenhängt. Du kennst die Wärmebildkamera von der Seite „Was nur Sensoren sehen“ und die Temperatur in °C.
+
+Stell dir vor, du schaltest eine Herdplatte ein. Erst spürst du darüber nur Wärme. Nach einer Weile, bei über 500 °C, glüht die Platte dunkelrot. Sie hat schon vorher gestrahlt, nur
+unsichtbar. Der **Wärmestrahler** unten zeigt
+so eine Platte als zwei Skalen; ihre Temperatur stellst du ein.
 
 Für den Vergleich brauchst du die Temperatur in **Kelvin** (K): **K = °C + 273**. Ein Eiswürfel (0 °C) hat
-273 K, ein Mensch (37 °C) 310 K. Der Regler stellt die Temperatur eines Strahlers ein. Die obere Skala
+273 K, ein Mensch (37 °C) 310 K. Der Regler und die Knöpfe stellen die Temperatur des Strahlers ein. Die obere Skala
 zeigt, wie viel Leistung je m² er abstrahlt (so viele Watt Strahlung gehen von einem Quadratmeter seiner Oberfläche aus), die untere, bei welcher Wellenlänge die Strahlung am
 stärksten ist. Beide Skalen wachsen in Zehnerschritten: Jeder Strich ist zehnmal so viel wie der davor, an der oberen Skala ist nur jeder zweite beschriftet. Sage vorher, was die
 Leistung tut, wenn du die Temperatur in K verdoppelst, und prüfe es: zum Beispiel von 300 K auf 600 K.
@@ -57,10 +61,11 @@ Interaktiv: Ein Strahler mit der Temperatur in K. Eiswürfel 273 K: 315 W/m², s
 ### Strahlung und Temperatur
 
 **Jeder Körper gibt Wärmestrahlung ab**, auch ein Eiswürfel. Nur bei 0 K, dem kältesten möglichen Wert
-(−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, und zwar viel schneller
-als die Temperatur wächst: Wird die Temperatur in K doppelt so hoch, strahlt der Körper 16-mal so viel,
-bei dreifacher Temperatur 81-mal so viel. Außerdem rückt die stärkste Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler, der alles abgibt, was er kann.
-Der Mensch strahlt am stärksten im Wärme-Infrarot, dem äußeren Teil des Infrarots, den die Wärmebildkamera zeigt. Die Sonne strahlt am stärksten im sichtbaren Bereich.
+(−273 °C), strahlt nichts. Je heißer der Körper, desto mehr Leistung strahlt er ab, viel schneller als die
+Temperatur wächst. Die Regel: Nimm das Verhältnis der Temperaturen in K viermal mit sich selbst mal.
+Doppelte Temperatur: 2 · 2 · 2 · 2 = 16-mal so viel, dreifache: 81-mal so viel. Außerdem rückt die stärkste
+Strahlung zu kürzeren Wellen. Die Zahlen gelten für einen idealen Strahler. Der Mensch strahlt am stärksten im Wärme-Infrarot, die Sonne im sichtbaren
+Bereich. Im Licht hat Rot die längsten Wellen, Blau kürzere.
 
 Ein Körper nimmt auch Strahlung auf, die seine Umgebung abgibt. Strahlt er mehr ab, als er aufnimmt, kühlt er
 ab. Nur der Unterschied bestimmt, ob er wärmer oder kälter wird.
@@ -97,59 +102,112 @@ gegen 293 K.
 
 ### Aufgabe heiss-und-kalt
 
-- Aufgabe: Körper A hat 300 K, Körper B hat 6000 K. Was ist bei der Strahlung von B anders als bei A?
+- Aufgabe: Der Stern Beteigeuze leuchtet rötlich, der Stern Rigel bläulich-weiß. Was folgt daraus für ihre Oberflächen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ B strahlt viel mehr ab, und die stärkste Strahlung hat eine längere Wellenlänge. – Die stärkste Strahlung rückt mit steigender Temperatur zu kürzeren Wellen, wie die Sonne zeigt.
-  - ✗ B strahlt etwa gleich viel ab, nur die Wellenlänge der Strahlung ist anders. – Die Leistung wächst stark mit der Temperatur: Hier ist sie viele tausendmal so groß.
-  - ✗ A strahlt gar nicht, denn 300 K ist zu kalt für Wärmestrahlung. – Auch bei 300 K strahlt ein Körper, etwa ein Mensch mit 310 K.
-  - ✓ B strahlt viel mehr ab, und seine stärkste Strahlung hat eine kürzere Welle. – Mehr Temperatur heißt mehr Leistung und kürzere Wellen für die stärkste Strahlung.
-- Lösung: B strahlt viel mehr ab, und seine stärkste Strahlung hat eine kürzere Welle.
-- Erklärung: Temperatur bestimmt zugleich, wie viel ein Körper strahlt und bei welcher Wellenlänge am stärksten.
+  - ✗ Beteigeuze ist heißer, denn Rot ist die Farbe von Glut und Wärme. – Rot heißt lange Wellen. Die stärkste Strahlung liegt bei kühleren Körpern bei längeren Wellen.
+  - ✓ Rigel ist heißer und strahlt je m² mehr ab, denn Blau heißt kürzere Wellen. – Je heißer ein Körper, desto kürzer die Welle seiner stärksten Strahlung und desto mehr Leistung je m².
+  - ✗ Rigel ist heißer, strahlt je m² aber weniger ab, denn Blau ist schwächer. – Mit der Temperatur steigt auch die Leistung je m², und zwar stark.
+  - ✗ Beide sind gleich heiß, die Farbe hängt nur vom Abstand zur Erde ab. – Der Abstand ändert die Helligkeit, nicht die Farbe. Die Farbe zeigt die Wellenlänge der stärksten Strahlung.
+- Lösung: Rigel ist heißer und strahlt je m² mehr ab, denn Blau heißt kürzere Wellen.
+- Erklärung: Die Farbe eines glühenden Körpers zeigt, wo seine stärkste Strahlung liegt, und damit seine Temperatur.
 - Link: [../?via=tutor#heiss-und-kalt](../?via=tutor#heiss-und-kalt)
 
 ### Aufgabe kelvin-vergleich
 
-- Aufgabe: „Körper A hat eine Temperatur von {p.theta} °C, Körper B von {p.tb} K. Welcher strahlt mehr Wärmestrahlung ab?“
-- Antwortformat: eine Antwort wählen
-- Tipp der App: „Wie rechnest du °C in K um?“
+- Aufgabe: „Körper A hat {p.a} {p.ea}, Körper B hat {p.b} {p.eb}, Körper C hat {p.c} {p.ec}. Alle drei sind gleich große, ideale Strahler. Ordne sie nach der Wärmestrahlung, die sie abgeben: die stärkste zuerst.“
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Tipp der App: „Wie rechnest du °C in K um? Wer die höhere Temperatur in K hat, strahlt mehr ab.“
 - Lösungsweg:
-  - Körper A hat {p.theta} °C + 273 = {p.theta} + 273 K. Vergleiche das mit {p.tb} K. Der Körper mit der höheren Temperatur in K strahlt mehr ab, bei gleicher Temperatur strahlen beide gleich viel.
+  - In K: Körper A {p.ka} K, Körper B {p.kb} K, Körper C {p.kc} K (°C + 273). Je höher die Temperatur in K, desto mehr Wärmestrahlung.
 - Typische Fehler und was die App sagt:
-  - F1: „Du hast die Zahlen verglichen, aber eine ist in °C und die andere in K. Rechne beide in K um, dann vergleichst du.“
+  - F1: „Du hast die Zahlen verglichen, aber einige sind in °C und andere in K. Rechne alle in K um, dann vergleichst du.“
 - Link zu Nummer n: `../?kelvin-vergleich=n&via=tutor#kelvin-vergleich`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | p.theta | p.tb | Zur Wahl | Lösung | F1
-1 | 50 | 310 | Körper A; Körper B; beide gleich | Körper A | Körper B
-2 | 47 | 320 | Körper A; Körper B; beide gleich | beide gleich | Körper B
-3 | 30 | 310 | Körper A; Körper B; beide gleich | Körper B | beide gleich
-4 | 10 | 290 | Körper A; Körper B; beide gleich | Körper B | beide gleich
-5 | 37 | 310 | Körper A; Körper B; beide gleich | beide gleich | Körper B
-6 | 40 | 300 | Körper A; Körper B; beide gleich | Körper A | Körper B
-7 | 20 | 300 | Körper A; Körper B; beide gleich | Körper B | beide gleich
-8 | 27 | 300 | Körper A; Körper B; beide gleich | beide gleich | Körper B
-9 | 25 | 290 | Körper A; Körper B; beide gleich | Körper A | Körper B
-10 | 0 | 280 | Körper A; Körper B; beide gleich | Körper B | beide gleich
-11 | 80 | 350 | Körper A; Körper B; beide gleich | Körper A | Körper B
-12 | 40 | 320 | Körper A; Körper B; beide gleich | Körper B | beide gleich
-13 | 60 | 320 | Körper A; Körper B; beide gleich | Körper A | Körper B
-14 | 30 | 290 | Körper A; Körper B; beide gleich | Körper A | Körper B
+Nr. | p.a | p.ea | p.b | p.eb | p.c | p.ec | p.ka | p.kb | p.kc | Lösung | F1
+1 | 265 | K | 52 | °C | 285 | K | 265 | 325 | 285 | 1. Körper B, 2. Körper C, 3. Körper A | Körper C, Körper A, Körper B
+2 | 37 | °C | 265 | K | 320 | K | 310 | 265 | 320 | 1. Körper C, 2. Körper A, 3. Körper B | Körper C, Körper B, Körper A
+3 | 280 | K | 305 | K | 97 | °C | 280 | 305 | 370 | 1. Körper C, 2. Körper B, 3. Körper A | Körper B, Körper A, Körper C
+4 | 2 | °C | 12 | °C | 260 | K | 275 | 285 | 260 | 1. Körper B, 2. Körper A, 3. Körper C | Körper C, Körper B, Körper A
+5 | 82 | °C | 310 | K | 260 | K | 355 | 310 | 260 | 1. Körper A, 2. Körper B, 3. Körper C | Körper B, Körper C, Körper A
+6 | 47 | °C | 295 | K | 52 | °C | 320 | 295 | 325 | 1. Körper C, 2. Körper A, 3. Körper B | Körper B, Körper C, Körper A
+7 | −23 | °C | 52 | °C | 260 | K | 250 | 325 | 260 | 1. Körper B, 2. Körper C, 3. Körper A | Körper C, Körper B, Körper A
+8 | 77 | °C | −3 | °C | 285 | K | 350 | 270 | 285 | 1. Körper A, 2. Körper C, 3. Körper B | Körper C, Körper A, Körper B
+9 | 2 | °C | 82 | °C | 330 | K | 275 | 355 | 330 | 1. Körper B, 2. Körper C, 3. Körper A | Körper C, Körper B, Körper A
+10 | 290 | K | 315 | K | 82 | °C | 290 | 315 | 355 | 1. Körper C, 2. Körper B, 3. Körper A | Körper B, Körper A, Körper C
+11 | 97 | °C | 335 | K | 285 | K | 370 | 335 | 285 | 1. Körper A, 2. Körper B, 3. Körper C | Körper B, Körper C, Körper A
+12 | 102 | °C | 345 | K | −23 | °C | 375 | 345 | 250 | 1. Körper A, 2. Körper B, 3. Körper C | Körper B, Körper A, Körper C
+13 | 22 | °C | 355 | K | 102 | °C | 295 | 355 | 375 | 1. Körper C, 2. Körper B, 3. Körper A | Körper B, Körper C, Körper A
+14 | 77 | °C | 290 | K | 270 | K | 350 | 290 | 270 | 1. Körper A, 2. Körper B, 3. Körper C | Körper B, Körper C, Körper A
+15 | 52 | °C | 92 | °C | 270 | K | 325 | 365 | 270 | 1. Körper B, 2. Körper A, 3. Körper C | Körper C, Körper B, Körper A
+16 | 37 | °C | 250 | K | 260 | K | 310 | 250 | 260 | 1. Körper A, 2. Körper C, 3. Körper B | Körper C, Körper B, Körper A
+17 | 97 | °C | 250 | K | 62 | °C | 370 | 250 | 335 | 1. Körper A, 2. Körper C, 3. Körper B | Körper B, Körper A, Körper C
+18 | 32 | °C | 355 | K | 270 | K | 305 | 355 | 270 | 1. Körper B, 2. Körper A, 3. Körper C | Körper B, Körper C, Körper A
+19 | 255 | K | 52 | °C | 335 | K | 255 | 325 | 335 | 1. Körper C, 2. Körper B, 3. Körper A | Körper C, Körper A, Körper B
+20 | 2 | °C | 265 | K | 17 | °C | 275 | 265 | 290 | 1. Körper C, 2. Körper A, 3. Körper B | Körper B, Körper C, Körper A
+21 | 47 | °C | 265 | K | 17 | °C | 320 | 265 | 290 | 1. Körper A, 2. Körper C, 3. Körper B | Körper B, Körper A, Körper C
+22 | 255 | K | 87 | °C | 57 | °C | 255 | 360 | 330 | 1. Körper B, 2. Körper C, 3. Körper A | Körper A, Körper B, Körper C
+23 | 82 | °C | 330 | K | 300 | K | 355 | 330 | 300 | 1. Körper A, 2. Körper B, 3. Körper C | Körper B, Körper C, Körper A
+24 | 290 | K | 47 | °C | 270 | K | 290 | 320 | 270 | 1. Körper B, 2. Körper A, 3. Körper C | Körper A, Körper C, Körper B
+25 | 250 | K | 335 | K | 27 | °C | 250 | 335 | 300 | 1. Körper B, 2. Körper C, 3. Körper A | Körper B, Körper A, Körper C
+26 | 260 | K | −18 | °C | 250 | K | 260 | 255 | 250 | 1. Körper A, 2. Körper B, 3. Körper C | Körper A, Körper C, Körper B
+27 | 37 | °C | 300 | K | 97 | °C | 310 | 300 | 370 | 1. Körper C, 2. Körper A, 3. Körper B | Körper B, Körper C, Körper A
+28 | 260 | K | 280 | K | 72 | °C | 260 | 280 | 345 | 1. Körper C, 2. Körper B, 3. Körper A | Körper B, Körper A, Körper C
+29 | 365 | K | −23 | °C | 102 | °C | 365 | 250 | 375 | 1. Körper C, 2. Körper A, 3. Körper B | Körper A, Körper C, Körper B
+30 | 285 | K | 57 | °C | 335 | K | 285 | 330 | 335 | 1. Körper C, 2. Körper B, 3. Körper A | Körper C, Körper A, Körper B
+31 | 370 | K | 72 | °C | 320 | K | 370 | 345 | 320 | 1. Körper A, 2. Körper B, 3. Körper C | Körper A, Körper C, Körper B
+32 | 17 | °C | 260 | K | 375 | K | 290 | 260 | 375 | 1. Körper C, 2. Körper A, 3. Körper B | Körper C, Körper B, Körper A
+33 | 97 | °C | 265 | K | 375 | K | 370 | 265 | 375 | 1. Körper C, 2. Körper A, 3. Körper B | Körper C, Körper B, Körper A
+34 | 290 | K | 260 | K | 12 | °C | 290 | 260 | 285 | 1. Körper A, 2. Körper C, 3. Körper B | Körper A, Körper B, Körper C
+35 | 365 | K | 285 | K | 77 | °C | 365 | 285 | 350 | 1. Körper A, 2. Körper C, 3. Körper B | Körper A, Körper B, Körper C
+36 | 62 | °C | 260 | K | 97 | °C | 335 | 260 | 370 | 1. Körper C, 2. Körper A, 3. Körper B | Körper B, Körper C, Körper A
+37 | 92 | °C | 250 | K | 32 | °C | 365 | 250 | 305 | 1. Körper A, 2. Körper C, 3. Körper B | Körper B, Körper A, Körper C
+38 | −23 | °C | 32 | °C | 275 | K | 250 | 305 | 275 | 1. Körper B, 2. Körper C, 3. Körper A | Körper C, Körper B, Körper A
+39 | 27 | °C | 32 | °C | 285 | K | 300 | 305 | 285 | 1. Körper B, 2. Körper A, 3. Körper C | Körper C, Körper B, Körper A
+40 | 310 | K | 2 | °C | 52 | °C | 310 | 275 | 325 | 1. Körper C, 2. Körper A, 3. Körper B | Körper A, Körper C, Körper B
+41 | 275 | K | −3 | °C | 250 | K | 275 | 270 | 250 | 1. Körper A, 2. Körper B, 3. Körper C | Körper A, Körper C, Körper B
+42 | 375 | K | 92 | °C | 285 | K | 375 | 365 | 285 | 1. Körper A, 2. Körper B, 3. Körper C | Körper A, Körper C, Körper B
+43 | 305 | K | 67 | °C | −3 | °C | 305 | 340 | 270 | 1. Körper B, 2. Körper A, 3. Körper C | Körper A, Körper B, Körper C
+44 | 260 | K | 77 | °C | 102 | °C | 260 | 350 | 375 | 1. Körper C, 2. Körper B, 3. Körper A | Körper A, Körper C, Körper B
+45 | 32 | °C | 325 | K | 72 | °C | 305 | 325 | 345 | 1. Körper C, 2. Körper B, 3. Körper A | Körper B, Körper C, Körper A
+46 | 32 | °C | 300 | K | 7 | °C | 305 | 300 | 280 | 1. Körper A, 2. Körper B, 3. Körper C | Körper B, Körper A, Körper C
+47 | 350 | K | 290 | K | 92 | °C | 350 | 290 | 365 | 1. Körper C, 2. Körper A, 3. Körper B | Körper A, Körper B, Körper C
+48 | 280 | K | 340 | K | 57 | °C | 280 | 340 | 330 | 1. Körper B, 2. Körper C, 3. Körper A | Körper B, Körper A, Körper C
+49 | 77 | °C | 12 | °C | 310 | K | 350 | 285 | 310 | 1. Körper A, 2. Körper C, 3. Körper B | Körper C, Körper A, Körper B
+50 | 325 | K | 17 | °C | 57 | °C | 325 | 290 | 330 | 1. Körper C, 2. Körper A, 3. Körper B | Körper A, Körper C, Körper B
+51 | −8 | °C | 360 | K | 97 | °C | 265 | 360 | 370 | 1. Körper C, 2. Körper B, 3. Körper A | Körper B, Körper C, Körper A
+52 | 360 | K | 102 | °C | 370 | K | 360 | 375 | 370 | 1. Körper B, 2. Körper C, 3. Körper A | Körper C, Körper A, Körper B
+53 | 62 | °C | 315 | K | −3 | °C | 335 | 315 | 270 | 1. Körper A, 2. Körper B, 3. Körper C | Körper B, Körper A, Körper C
+54 | 72 | °C | 275 | K | 97 | °C | 345 | 275 | 370 | 1. Körper C, 2. Körper A, 3. Körper B | Körper B, Körper C, Körper A
+55 | 285 | K | 72 | °C | 350 | K | 285 | 345 | 350 | 1. Körper C, 2. Körper B, 3. Körper A | Körper C, Körper A, Körper B
+56 | 72 | °C | −13 | °C | 270 | K | 345 | 260 | 270 | 1. Körper A, 2. Körper C, 3. Körper B | Körper C, Körper A, Körper B
+57 | 42 | °C | 22 | °C | 300 | K | 315 | 295 | 300 | 1. Körper A, 2. Körper C, 3. Körper B | Körper C, Körper A, Körper B
+58 | 87 | °C | 280 | K | 290 | K | 360 | 280 | 290 | 1. Körper A, 2. Körper C, 3. Körper B | Körper C, Körper B, Körper A
+59 | 320 | K | 300 | K | 97 | °C | 320 | 300 | 370 | 1. Körper C, 2. Körper A, 3. Körper B | Körper A, Körper B, Körper C
+60 | 47 | °C | 275 | K | 17 | °C | 320 | 275 | 290 | 1. Körper A, 2. Körper C, 3. Körper B | Körper B, Körper A, Körper C
+61 | 102 | °C | 355 | K | 360 | K | 375 | 355 | 360 | 1. Körper A, 2. Körper C, 3. Körper B | Körper C, Körper B, Körper A
+62 | 290 | K | 27 | °C | 47 | °C | 290 | 300 | 320 | 1. Körper C, 2. Körper B, 3. Körper A | Körper A, Körper C, Körper B
+63 | 97 | °C | 285 | K | 330 | K | 370 | 285 | 330 | 1. Körper A, 2. Körper C, 3. Körper B | Körper C, Körper B, Körper A
+64 | 360 | K | 315 | K | 57 | °C | 360 | 315 | 330 | 1. Körper A, 2. Körper C, 3. Körper B | Körper A, Körper B, Körper C
+65 | 17 | °C | 265 | K | −18 | °C | 290 | 265 | 255 | 1. Körper A, 2. Körper B, 3. Körper C | Körper B, Körper A, Körper C
+66 | 37 | °C | 290 | K | 27 | °C | 310 | 290 | 300 | 1. Körper A, 2. Körper C, 3. Körper B | Körper B, Körper A, Körper C
+67 | 250 | K | 365 | K | 42 | °C | 250 | 365 | 315 | 1. Körper B, 2. Körper C, 3. Körper A | Körper B, Körper A, Körper C
 ```
 
 ### Aufgabe koerper-wellenlaenge
 
-- Aufgabe: Ordne die Körper nach der Wellenlänge ihrer stärksten Strahlung, die kürzeste zuerst.
+- Aufgabe: Vier Körper strahlen am stärksten bei diesen Wellenlängen. Ordne die Körper nach ihrer Temperatur, den heißesten zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Sonne (5800 K), 2. Glühfaden (2800 K), 3. Herdplatte (570 K), 4. Mensch (310 K)
-- Erklärung: Je heißer ein Körper, desto kürzer die Wellenlänge seiner stärksten Strahlung.
+- Lösung: 1. Körper mit 500 nm, 2. Körper mit 2 µm, 3. Körper mit 5 µm, 4. Körper mit 10 µm
+- Erklärung: Je kürzer die Welle der stärksten Strahlung, desto heißer der Körper. 500 nm sind 0,5 µm, die kürzeste der vier.
 - Link: [../?via=tutor#koerper-wellenlaenge](../?via=tutor#koerper-wellenlaenge)
 
 ### Aufgabe leistung-vorhersage
 
-- Was zu tun ist: Ein Strahler wird erhitzt: Auf einer Skala in K stehen zwei Marken, vorher und nachher (Vielfache von 100 K, nachher das Doppelte oder Dreifache). Das Kind gibt als Zahl an, wievielmal so viel Leistung er danach abstrahlt.
-- Aufgabe: „Zusatz für Schnelle. Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab? {angaben}“
+- Was zu tun ist: Ein Strahler wird erhitzt: Auf einer Skala in K stehen zwei Marken, vorher und nachher (Vielfache von 50 K, nachher das 1,5-, 2-, 2,5-, 3- oder 4-Fache). Das Kind gibt als Zahl an, wievielmal so viel Leistung er danach abstrahlt.
+- Aufgabe: „Zusatz für Schnelle. Ein Strahler wird von der Marke „vorher“ auf die Marke „nachher“ erhitzt. Wievielmal so viel Leistung strahlt er danach ab? Auf zwei Stellen nach dem Komma. {angaben}“
 - Antwortformat: Eine Zahl eingeben; danach „Prüfen“. Nach einer richtigen Antwort läuft die Erhitzung in Echtzeit.
 - Was als richtig zählt: Richtig ist das Verhältnis der Leistungen: Das Verhältnis der Temperaturen in K hoch vier.
 - Typische Fehler (die Meldung der App passt zu einem davon):
@@ -161,12 +219,49 @@ Nr. | p.theta | p.tb | Zur Wahl | Lösung | F1
 
 ```
 Nr. | angaben | Lösung | F1 | F2 | F3
-1 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-2 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-3 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-4 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-5 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-6 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
-7 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
-8 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+1 | Die Skala in K zeigt zwei Marken: vorher bei 100 K und nachher bei 200 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+2 | Die Skala in K zeigt zwei Marken: vorher bei 100 K und nachher bei 300 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+3 | Die Skala in K zeigt zwei Marken: vorher bei 100 K und nachher bei 150 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+4 | Die Skala in K zeigt zwei Marken: vorher bei 100 K und nachher bei 400 K. Gib den Faktor als Zahl an. | 256-mal so viel | 4-mal so viel | 16-mal so viel | 64-mal so viel
+5 | Die Skala in K zeigt zwei Marken: vorher bei 100 K und nachher bei 250 K. Gib den Faktor als Zahl an. | 39,06-mal so viel | 2,5-mal so viel | 6,25-mal so viel | 15,63-mal so viel
+6 | Die Skala in K zeigt zwei Marken: vorher bei 150 K und nachher bei 300 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+7 | Die Skala in K zeigt zwei Marken: vorher bei 150 K und nachher bei 450 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+8 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 300 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+9 | Die Skala in K zeigt zwei Marken: vorher bei 150 K und nachher bei 600 K. Gib den Faktor als Zahl an. | 256-mal so viel | 4-mal so viel | 16-mal so viel | 64-mal so viel
+10 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 500 K. Gib den Faktor als Zahl an. | 39,06-mal so viel | 2,5-mal so viel | 6,25-mal so viel | 15,63-mal so viel
+11 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 400 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+12 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 600 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+13 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 450 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+14 | Die Skala in K zeigt zwei Marken: vorher bei 200 K und nachher bei 800 K. Gib den Faktor als Zahl an. | 256-mal so viel | 4-mal so viel | 16-mal so viel | 64-mal so viel
+15 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 750 K. Gib den Faktor als Zahl an. | 39,06-mal so viel | 2,5-mal so viel | 6,25-mal so viel | 15,63-mal so viel
+16 | Die Skala in K zeigt zwei Marken: vorher bei 250 K und nachher bei 500 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+17 | Die Skala in K zeigt zwei Marken: vorher bei 250 K und nachher bei 750 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+18 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 600 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+19 | Die Skala in K zeigt zwei Marken: vorher bei 250 K und nachher bei 1000 K. Gib den Faktor als Zahl an. | 256-mal so viel | 4-mal so viel | 16-mal so viel | 64-mal so viel
+20 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1000 K. Gib den Faktor als Zahl an. | 39,06-mal so viel | 2,5-mal so viel | 6,25-mal so viel | 15,63-mal so viel
+21 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 600 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+22 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 900 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+23 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 750 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+24 | Die Skala in K zeigt zwei Marken: vorher bei 300 K und nachher bei 1200 K. Gib den Faktor als Zahl an. | 256-mal so viel | 4-mal so viel | 16-mal so viel | 64-mal so viel
+25 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1250 K. Gib den Faktor als Zahl an. | 39,06-mal so viel | 2,5-mal so viel | 6,25-mal so viel | 15,63-mal so viel
+26 | Die Skala in K zeigt zwei Marken: vorher bei 350 K und nachher bei 700 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+27 | Die Skala in K zeigt zwei Marken: vorher bei 350 K und nachher bei 1050 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+28 | Die Skala in K zeigt zwei Marken: vorher bei 600 K und nachher bei 900 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+29 | Die Skala in K zeigt zwei Marken: vorher bei 350 K und nachher bei 1400 K. Gib den Faktor als Zahl an. | 256-mal so viel | 4-mal so viel | 16-mal so viel | 64-mal so viel
+30 | Die Skala in K zeigt zwei Marken: vorher bei 600 K und nachher bei 1500 K. Gib den Faktor als Zahl an. | 39,06-mal so viel | 2,5-mal so viel | 6,25-mal so viel | 15,63-mal so viel
+31 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 800 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+32 | Die Skala in K zeigt zwei Marken: vorher bei 400 K und nachher bei 1200 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+33 | Die Skala in K zeigt zwei Marken: vorher bei 700 K und nachher bei 1050 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+34 | Die Skala in K zeigt zwei Marken: vorher bei 450 K und nachher bei 900 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+35 | Die Skala in K zeigt zwei Marken: vorher bei 450 K und nachher bei 1350 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+36 | Die Skala in K zeigt zwei Marken: vorher bei 800 K und nachher bei 1200 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+37 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1000 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+38 | Die Skala in K zeigt zwei Marken: vorher bei 500 K und nachher bei 1500 K. Gib den Faktor als Zahl an. | 81-mal so viel | 3-mal so viel | 9-mal so viel | 27-mal so viel
+39 | Die Skala in K zeigt zwei Marken: vorher bei 900 K und nachher bei 1350 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+40 | Die Skala in K zeigt zwei Marken: vorher bei 550 K und nachher bei 1100 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+41 | Die Skala in K zeigt zwei Marken: vorher bei 1000 K und nachher bei 1500 K. Gib den Faktor als Zahl an. | 5,06-mal so viel | 1,5-mal so viel | 2,25-mal so viel | 3,38-mal so viel
+42 | Die Skala in K zeigt zwei Marken: vorher bei 600 K und nachher bei 1200 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+43 | Die Skala in K zeigt zwei Marken: vorher bei 650 K und nachher bei 1300 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+44 | Die Skala in K zeigt zwei Marken: vorher bei 700 K und nachher bei 1400 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
+45 | Die Skala in K zeigt zwei Marken: vorher bei 750 K und nachher bei 1500 K. Gib den Faktor als Zahl an. | 16-mal so viel | 2-mal so viel | 4-mal so viel | 8-mal so viel
 ```

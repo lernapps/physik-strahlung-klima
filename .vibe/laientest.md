@@ -236,3 +236,35 @@ Bleibt, mit Begründung:
 Anteil über Wiederholen (Fachprüfung, vor der Überarbeitung): waermestrahlung 40 %, strahlungshaushalt 83 %,
 treibhauseffekt 40 %, kippelemente 40 %. Danach: waermestrahlung 4 von 5 (Sterne, Ordnen nach Wellenlänge, Kelvin,
 Leistung), treibhauseffekt 3 von 5 (Pfeil „ins All“, Spanne, CO₂).
+
+## Ganze App (fremder Laientest, alle zehn Seiten in der Reihenfolge)
+
+Ohne die Seiten lösbar waren nur Wiederholungsfragen, einzelne Aussagen in Mehrfachwahlen und die Spannen-Fragen; alle
+Aufgaben mit Nummer brauchten die Seite. Die Schwierigkeit steigt innerhalb der Seiten.
+
+| Fund | Maßnahme |
+|---|---|
+| Sterne Beteigeuze/Rigel: „Blau hat kürzere Wellen als Rot“ stand nirgends. | Satz auf `waermestrahlung`: „Im Licht hat Rot die längsten Wellen, Blau kürzere.“ |
+| `waermestrahlung` nannte „die erste Seite“ (das ist die Wiederholung). | „von der Seite „Was nur Sensoren sehen““. |
+| `albedo-temperatur`: Temperaturen bis −58 °C, das Thermometer reichte nur bis −30 °C. | Thermometer der Strahlungsbilanz von −60 °C bis 40 °C. |
+| `kippelemente` knüpfte als einzige Seite nicht an die vorige an. | Einstieg nennt das schmelzende Eis und die Albedo vom Strahlungshaushalt. |
+| Zuordnung Kippelemente: nur Grönland stand auf der Seite. | Zweite Tabelle mit den Rückkopplungen von Westantarktis, Amazonas und Atlantikströmung (die Zuordnung prüft jetzt das Lesen der Seite). |
+| Murmel und Kugel; „das Grönland-Eisschild“ und „der Eisschild“. | Überall „Kugel“ und „der Eisschild“. |
+| Herdplatte: „weiter außen“, die Leiste sagt „weiter unten“. | „auf der Leiste weiter unten“. |
+
+Bleibt, mit Begründung:
+
+- **Recap-Seiten „Das brauchst du hier“** zeigen die Bausteine anderer Apps als Link und haben keinen eigenen Text;
+  gleicher Titel in beiden Kapiteln. So legt die Laufzeit Recap-Seiten an (Runde 1); kein Inhalt dieser Runde.
+- **Personen** (Ben, Nele, Lisa, Lena, Marie, Mia) erscheinen nur in einzelnen Aufgaben als Lernende im Alltag, ohne
+  durchgehende Geschichte (Entscheidung Runde 1: keine Geschichte); die Geschichten der Runde 2 sind die Einführungen der
+  Komponenten.
+- **Strahlungsbilanz und Strahlungshaushalt:** „Strahlungsbilanz“ ist der Name der Zeichnung (Konto aus Ein- und
+  Ausgaben), „Strahlungshaushalt“ der Baustein der Karte.
+- **9,35 µm und 9,4 µm** für den Menschen: berechneter Wert am Strahler, gerundeter Wert auf der Leiste.
+- **Kipplandschaft:** Nahe an 8 und 2 rollt die Kugel erst nach einigen Sekunden los (das Modell wird an der Schwelle
+  langsam); die Aufgaben nutzen nur Stellungen, bei denen das Kippen eindeutig ist (Test gegen die Rechnung der
+  Landschaft).
+- **Laufzeit:** „Lies dazu noch einmal auf dieser Seite nach“ bei Ordnen und Zuordnen, „(erlaubte Abweichung: 0,01)“
+  in der Lösung, Abschnittsweise Anzeige bei 1280 px.
+- **Mobilfunk `energie-ablesen`** nutzt dieselbe Skala wie `skala-faktor` (Runde 1, Begründung oben).

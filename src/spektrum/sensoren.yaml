@@ -119,7 +119,7 @@ blocks:
             info: Die Fernbedienung sendet nahes Infrarot. Eine warme Platte strahlt vor allem im Wärme-Infrarot, weiter außen.
           - text: Die Platte strahlt im Wärme-Infrarot, und diesen Bereich erfasst die Kamera nicht.
             correct: true
-            info: Die Handykamera erfasst Licht und nahes Infrarot. Das Wärme-Infrarot liegt weiter außen.
+            info: Die Handykamera erfasst Licht und nahes Infrarot. Das Wärme-Infrarot liegt auf der Leiste weiter unten.
           - text: Die Platte strahlt nichts mehr ab, weil sie schon ausgeschaltet worden ist.
             correct: false
             info: Jeder Körper gibt Wärmestrahlung ab, solange er eine Temperatur hat, auch eine ausgeschaltete Platte.
